@@ -1565,9 +1565,9 @@
     {
       "Id": 1581001,
       "AvatarId": 1581,
-      "FirstPriority": [5, 3, 0],
+      "FirstPriority": [5, 3, 0, 6],
       "SecondPriority": [1],
-      "ThirdPriority": [6, 2],
+      "ThirdPriority": [2],
       "PotentialLevels": [0, 1, 2, 3, 4, 5, 6]
     }
   ],

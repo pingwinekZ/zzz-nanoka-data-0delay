@@ -7,6 +7,7 @@
   "WeaponType": { "6": "Rupture" },
   "ElementType": { "205": "Ether" },
   "SpecialElementType": {
+    "Id": 205,
     "Name": "Auric Ink",
     "Title": "Auric Ink",
     "Desc": "<color=#FE437E>Auric Ink</color> DMG and buffs will be calculated based on <color=#FE437E>Ether</color>. Dealing <color=#FE437E>Auric Ink DMG</color> to enemies accumulates <color=#FE437E>Auric Ink Anomaly Buildup</color>, which triggers the <color=#FE437E>Corruption</color> effect. <color=#FE437E>Corruption</color> causes the target to suffer additional <color=#FE437E>Ether DMG</color> when attacked for a period of time. Inflicting <color=#FE437E>Corruption</color> on enemies weak to <color=#FE437E>Ether</color> can interrupt their actions.",

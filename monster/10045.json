@@ -268,14 +268,14 @@
     }
   },
   "ImagePath": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_EvolvedRifleman.png",
-  "Name": "Special Offensive: Light Jaeger",
-  "Desc": "...",
+  "Name": "Special Offensive - Light Jaeger",
+  "Desc": "",
   "Rarity": 1,
   "GroupId": 205,
   "GroupDesc": "Rebel Soldiers",
   "CardObtain": "[Unidentified] Defeat this monster in Hollow Zero 1 time to obtain its data",
   "CardQuote": "CardQuote_10045",
-  "CardSkillDesc": "During combat, Special Offensive Light Jaeger will provide continual fire support.",
+  "CardSkillDesc": "During combat, Special Offensive: Light Jaeger will provide continual fire support.",
   "ElementAbnormal": {
     "10001": 600,
     "10002": 600,

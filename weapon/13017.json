@@ -2,9 +2,9 @@
   "Id": 13017,
   "CodeName": "Weapon_A_Common_17",
   "Name": "Catty Luck",
-  "Desc": "...",
+  "Desc": "A specially modified W-Engine that's become hugely popular on Inter-Knot. Some functionality was sacrificed for the sake of its appearance, but that hasn't stopped it from becoming a massive hit.\nEven its designer never expected it to be this successful. In an interview, he explained, \"In the ever-changing Hollows, the anxiety brought on by uncertainty can easily overwhelm a person's will. For people trapped in desperate situations, even a small sign of good fortune can be enough to give them hope.\"\n\"Of course, maybe people just like cats.\" He added with a laugh at the end of the interview.",
   "Desc2": "Equip to increase Armorer Agents' combat capabilities",
-  "Desc3": "...",
+  "Desc3": "Meow your way to good luck!",
   "Rarity": 3,
   "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/ItemIconWeapon/UnPacker/Weapon_A_Common_17.png",
   "WeaponType": { "7": "Armorer" },
@@ -95,23 +95,23 @@
   "Talents": {
     "1": {
       "Name": "Lucky Pawpad",
-      "Desc": "DEF increases by <color=#2BAD00>8%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>8%</color> for 40s. Repeated triggers refresh the duration."
+      "Desc": "DEF increases by <color=#2BAD00>8%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>8%</color> for 40s. Repeated triggers reset the duration."
     },
     "2": {
       "Name": "Lucky Pawpad",
-      "Desc": "DEF increases by <color=#2BAD00>9%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>9%</color> for 40s. Repeated triggers refresh the duration."
+      "Desc": "DEF increases by <color=#2BAD00>9%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>9%</color> for 40s. Repeated triggers reset the duration."
     },
     "3": {
       "Name": "Lucky Pawpad",
-      "Desc": "DEF increases by <color=#2BAD00>10%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>10%</color> for 40s. Repeated triggers refresh the duration."
+      "Desc": "DEF increases by <color=#2BAD00>10%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>10%</color> for 40s. Repeated triggers reset the duration."
     },
     "4": {
       "Name": "Lucky Pawpad",
-      "Desc": "DEF increases by <color=#2BAD00>11%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>11%</color> for 40s. Repeated triggers refresh the duration."
+      "Desc": "DEF increases by <color=#2BAD00>11%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>11%</color> for 40s. Repeated triggers reset the duration."
     },
     "5": {
       "Name": "Lucky Pawpad",
-      "Desc": "DEF increases by <color=#2BAD00>12%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>12%</color> for 40s. Repeated triggers refresh the duration."
+      "Desc": "DEF increases by <color=#2BAD00>12%</color>. When using <color=#FFFFFF>EX Special Attack</color>, DEF increases by an additional <color=#2BAD00>12%</color> for 40s. Repeated triggers reset the duration."
     }
   }
 }

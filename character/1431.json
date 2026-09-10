@@ -7,6 +7,7 @@
   "WeaponType": { "1": "Attack" },
   "ElementType": { "200": "Physical" },
   "SpecialElementType": {
+    "Id": 200,
     "Name": "Honed Edge",
     "Title": "Honed Edge",
     "Desc": "The <color=#F0D12B>Honed Edge</color> attribute calculates damage and buff effects based on the <color=#F0D12B>Physical attribute</color>. Miasma purification rate is increased by 50%. Dealing <color=#F0D12B>Honed Edge DMG</color> to enemies accumulates <color=#F0D12B>Honed Edge Anomaly Buildup</color>, which triggers the <color=#F0D12B>Assault</color> and <color=#F0D12B>Flinch</color> effects.\n<color=#F0D12B>Assault</color> interrupts the enemy and deals massive <color=#F0D12B>Physical DMG</color>. <color=#F0D12B>Flinch</color> increases the Daze the target takes for a period of time.",

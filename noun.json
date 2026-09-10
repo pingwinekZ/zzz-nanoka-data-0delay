@@ -188,13 +188,13 @@
   "1000039": {
     "Name": "Wind Energy",
     "Title": "Wind Energy",
-    "Desc": "For every set amount of Energy consumed, gain 1 point of <color=#FFFFFF>Wind Energy</color>. <color=#FFFFFF>EX Special Attack: Kindly Rest in Peace</color> consumes all <color=#FFFFFF>Wind Energy</color> to generate the corresponding number of <Term:1000040>Storm's Eyes</Term>.",
+    "Desc": "For every set amount of Energy consumed, gain 1 point of <color=#FFFFFF>Wind Energy</color>. <color=#FFFFFF>EX Special Attack: Kindly Rest in Peace</color> consumes all <color=#FFFFFF>Wind Energy</color> to generate the corresponding number of <Term:1000040>Eyes of the Storm</Term>.",
     "Skill": "Core Passive: Warm Night's Embrace"
   },
   "1000040": {
-    "Name": "Storm's Eye",
-    "Title": "Storm's Eye",
-    "Desc": "<color=#FFFFFF>[EX Special Attack: Kindly Rest in Peace]</color> consumes all <Term:1000039></Term>, leaving the corresponding number of <color=#FFFFFF>[Storm's Eyes]</color> on the field. When hit by <color=#FFFFFF>[Special Attack: Forgive Me for Not Seeing You Off]</color>, they detonate to generate Miniature Windstorms or Giant Windstorms.",
+    "Name": "Eye of the Storm",
+    "Title": "Eye of the Storm",
+    "Desc": "<color=#FFFFFF>EX Special Attack: Kindly Rest in Peace</color> consumes all <Term:1000039></Term>, leaving the corresponding number of <color=#FFFFFF>Eyes of the Storm</color> on the field. When hit by <color=#FFFFFF>Special Attack: Forgive Me for Not Seeing You Off</color>, they detonate to generate Miniature Windstorms or Giant Windstorms.",
     "Skill": "Core Passive: Warm Night's Embrace"
   },
   "2000001": {

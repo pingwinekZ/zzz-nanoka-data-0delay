@@ -7,7 +7,7 @@
   "WeaponType": { "1": "Attack" },
   "ElementType": { "203": "Electric" },
   "SpecialElementType": {},
-  "HitType": { "103": "Pierce" },
+  "HitType": { "101": "Slash", "103": "Pierce" },
   "Camp": { "6": "Hollow Special Operations Section 6" },
   "Gender": 1,
   "PartnerInfo": {

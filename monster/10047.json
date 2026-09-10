@@ -268,14 +268,14 @@
     }
   },
   "ImagePath": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_EvolvedHeavyJaeger.png",
-  "Name": "Special Offensive: Guard Jaeger",
-  "Desc": "...",
+  "Name": "Special Offensive - Guard Jaeger",
+  "Desc": "",
   "Rarity": 1,
   "GroupId": 205,
   "GroupDesc": "Rebel Soldiers",
   "CardObtain": "[Unidentified] Defeat this monster in Hollow Zero 1 time to obtain its data",
   "CardQuote": "CardQuote_10047",
-  "CardSkillDesc": "During combat, Special Offensive Guard Jaeger uses its shield to both significantly reduce DMG and Daze taken, and also counterattack.",
+  "CardSkillDesc": "During combat, Special Offensive: Guard Jaeger uses its shield to both significantly reduce DMG and Daze taken, and also counterattack.",
   "ElementAbnormal": {
     "10001": 600,
     "10002": 600,

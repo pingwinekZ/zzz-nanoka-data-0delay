@@ -7,7 +7,7 @@
   "WeaponType": { "5": "Defense" },
   "ElementType": { "200": "Physical" },
   "SpecialElementType": {},
-  "HitType": { "101": "Slash" },
+  "HitType": { "101": "Slash", "102": "Strike" },
   "Camp": { "4": "Sons of Calydon" },
   "Gender": 2,
   "PartnerInfo": {

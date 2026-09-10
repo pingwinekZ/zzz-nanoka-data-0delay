@@ -252,14 +252,14 @@
     }
   },
   "ImagePath": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_EvolvedCannoneer.png",
-  "Name": "Special Offensive: Grenadier Jaeger",
-  "Desc": "...",
+  "Name": "Special Offensive - Grenadier Jaeger",
+  "Desc": "",
   "Rarity": 1,
   "GroupId": 205,
   "GroupDesc": "Rebel Soldiers",
   "CardObtain": "[Unidentified] Defeat this monster in Hollow Zero 1 time to obtain its data",
   "CardQuote": "CardQuote_10044",
-  "CardSkillDesc": "During combat, Special Offensive Grenadier Jaeger provides heavy ranged fire support.",
+  "CardSkillDesc": "During combat, Special Offensive: Grenadier Jaeger provides heavy ranged fire support.",
   "ElementAbnormal": {
     "10001": 600,
     "10002": 600,

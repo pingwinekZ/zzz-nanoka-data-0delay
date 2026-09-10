@@ -2,9 +2,9 @@
   "Id": 12016,
   "CodeName": "Weapon_B_Common_16",
   "Name": "[Lunar] Semiluna",
-  "Desc": "...",
+  "Desc": "A W-Engine improved upon the first three generations of the \"Lunar\" series, offering advantages in output power, noise reduction, and energy capacity.\nUnfortunately, each individual metric is slightly weaker than its predecessors, making it a precisely balanced \"jack-of-all-trades\" product that inspires both love and hate.",
   "Desc2": "Equip to increase Armorer Agents' combat capabilities",
-  "Desc3": "...",
+  "Desc3": "A cost-effective choice for newcomers exploring Hollows.",
   "Rarity": 2,
   "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/ItemIconWeapon/UnPacker/Weapon_B_Common_16.png",
   "WeaponType": { "7": "Armorer" },
@@ -95,23 +95,23 @@
   "Talents": {
     "1": {
       "Name": "Crescent Moon",
-      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>18%</color> for 10s. Repeated triggers refresh the duration."
+      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>18%</color> for 10s. Repeated triggers reset the duration."
     },
     "2": {
       "Name": "Crescent Moon",
-      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>21%</color> for 10s. Repeated triggers refresh the duration."
+      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>21%</color> for 10s. Repeated triggers reset the duration."
     },
     "3": {
       "Name": "Crescent Moon",
-      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>24%</color> for 10s. Repeated triggers refresh the duration."
+      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>24%</color> for 10s. Repeated triggers reset the duration."
     },
     "4": {
       "Name": "Crescent Moon",
-      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>27%</color> for 10s. Repeated triggers refresh the duration."
+      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>27%</color> for 10s. Repeated triggers reset the duration."
     },
     "5": {
       "Name": "Crescent Moon",
-      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>30%</color> for 10s. Repeated triggers refresh the duration."
+      "Desc": "When using an <color=#FFFFFF>EX Special Attack</color>, Basic Attack DMG increases by <color=#2BAD00>30%</color> for 10s. Repeated triggers reset the duration."
     }
   }
 }

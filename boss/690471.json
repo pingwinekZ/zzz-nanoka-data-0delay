@@ -158,36 +158,6 @@
     "401313": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401314": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401315": { "Hp": 1000, "Atk": 0, "Points": 100000 },
-    "900101": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900102": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900103": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900104": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900105": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900106": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900107": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900108": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900109": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900110": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900111": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900112": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900113": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900114": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900115": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900116": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900117": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900118": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900119": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900120": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900121": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900122": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900123": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900124": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900125": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900126": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900127": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900128": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900129": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900130": { "Hp": 3000, "Atk": 0, "Points": 3000 },
     "900201": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900202": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900203": { "Hp": 3400, "Atk": 0, "Points": 3400 }
@@ -254,11 +224,11 @@
             },
             "69014702": {
               "Title": "Defense Crusher",
-              "Desc": "· Daze dealt to enemies by Agents <color=#2BAD00>increases by 20%</color>.\n· Agents with the <color=#FFFFFF>Attack</color> specialty have their ATK <color=#2BAD00>increased by 20%</color>. After using <color=#FFFFFF>Ultimate</color>, their CRIT DMG  <color=#2BAD00>increases by 50%</color> for 20s. Repeated triggers reset the duration."
+              "Desc": "· Daze dealt to enemies by Agents <color=#2BAD00>increases by 20%</color>.\n· Agents with the <color=#FFFFFF>Attack</color> specialty have their ATK <color=#2BAD00>increased by 20%</color>. After using <color=#FFFFFF>Ultimate</color>, their CRIT DMG <color=#2BAD00>increases by 50%</color> for 20s. Repeated triggers reset the duration."
             },
             "69014703": {
               "Title": "Knife Edge",
-              "Desc": "· Agent DEF <color=#2BAD00>increases by 15%</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color>.\n· For Agents with the <color=#FFFFFF>[Stun]</color> specialty, Daze dealt by their <color=#FFFFFF>[EX Special Attack]</color> <color=#2BAD00>increases by 20%</color>. After an Agent uses <color=#FFFFFF>[EX Special Attack]</color> or <color=#FFFFFF>[Special Attack]</color>, <color=#2EB6FF>Electric DMG</color> and <color=#A6C5FD>Wind DMG</color> <color=#2BAD00>increase by 30%</color> for 15s. Repeated triggers reset the duration."
+              "Desc": "· Agent DEF <color=#2BAD00>increases by 15%</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color>.\n· For Agents with the <color=#FFFFFF>Stun</color> specialty, Daze dealt by their <color=#FFFFFF>EX Special Attack</color> <color=#2BAD00>increases by 20%</color>. After an Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, <color=#2EB6FF>Electric DMG</color> and <color=#A6C5FD>Wind DMG</color> <color=#2BAD00>increase by 30%</color> for 15s. Repeated triggers reset the duration."
             }
           }
         }
@@ -327,11 +297,11 @@
             },
             "69014702": {
               "Title": "Defense Crusher",
-              "Desc": "· Daze dealt to enemies by Agents <color=#2BAD00>increases by 20%</color>.\n· Agents with the <color=#FFFFFF>Attack</color> specialty have their ATK <color=#2BAD00>increased by 20%</color>. After using <color=#FFFFFF>Ultimate</color>, their CRIT DMG  <color=#2BAD00>increases by 50%</color> for 20s. Repeated triggers reset the duration."
+              "Desc": "· Daze dealt to enemies by Agents <color=#2BAD00>increases by 20%</color>.\n· Agents with the <color=#FFFFFF>Attack</color> specialty have their ATK <color=#2BAD00>increased by 20%</color>. After using <color=#FFFFFF>Ultimate</color>, their CRIT DMG <color=#2BAD00>increases by 50%</color> for 20s. Repeated triggers reset the duration."
             },
             "69014703": {
               "Title": "Knife Edge",
-              "Desc": "· Agent DEF <color=#2BAD00>increases by 15%</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color>.\n· For Agents with the <color=#FFFFFF>[Stun]</color> specialty, Daze dealt by their <color=#FFFFFF>[EX Special Attack]</color> <color=#2BAD00>increases by 20%</color>. After an Agent uses <color=#FFFFFF>[EX Special Attack]</color> or <color=#FFFFFF>[Special Attack]</color>, <color=#2EB6FF>Electric DMG</color> and <color=#A6C5FD>Wind DMG</color> <color=#2BAD00>increase by 30%</color> for 15s. Repeated triggers reset the duration."
+              "Desc": "· Agent DEF <color=#2BAD00>increases by 15%</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color>.\n· For Agents with the <color=#FFFFFF>Stun</color> specialty, Daze dealt by their <color=#FFFFFF>EX Special Attack</color> <color=#2BAD00>increases by 20%</color>. After an Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, <color=#2EB6FF>Electric DMG</color> and <color=#A6C5FD>Wind DMG</color> <color=#2BAD00>increase by 30%</color> for 15s. Repeated triggers reset the duration."
             }
           }
         },
@@ -342,7 +312,7 @@
           "LayerBuff": {
             "69014410": {
               "Title": "",
-              "Desc": "· After Infernal Revenant enters the Infernal state, the Attribute Anomaly DMG it takes is reduced by 30%; every time <Term:2000004></Term> is triggered, the Boss gains 1 stack of <color=#FFFFFF>[Overheat]</color>; triggering <color=#FFAF2C>[Defensive Assist]</color> or <color=#FFAF2C>[Perfect Dodge]</color> 2 times in total applies 1 stack of <color=#FFFFFF>[Overheat]</color> on the Boss, and each stack of <color=#FFFFFF>[Overheat]</color> increases CRIT DMG of the whole squad's Agents by <color=#FFAF2C>25%</color>. Stacks up to 3 times and lasts 20s. Triggering <color=#FFAF2C>[Defensive Assist]</color> or retriggering <color=#FFFFFF>[Overheat]</color> resets the duration."
+              "Desc": "· After Infernal Revenant enters the Infernal state, the Attribute Anomaly DMG it takes is reduced by 30%; every time <Term:2000004></Term> is triggered, the Boss gains 1 stack of <color=#FFFFFF>Overheat</color>; triggering <color=#FFAF2C>Defensive Assist</color> or <color=#FFAF2C>Perfect Dodge</color> 2 times in total applies 1 stack of <color=#FFFFFF>Overheat</color> on the Boss, and each stack of <color=#FFFFFF>Overheat</color> increases CRIT DMG of the whole squad by <color=#FFAF2C>25%</color>, stacking up to 3 times and lasting 20s. Triggering <color=#FFAF2C>Defensive Assist</color> or retriggering <color=#FFFFFF>Overheat</color> resets the duration."
             },
             "69014411": {
               "Title": "",
@@ -390,11 +360,11 @@
             },
             "69014702": {
               "Title": "Defense Crusher",
-              "Desc": "· Daze dealt to enemies by Agents <color=#2BAD00>increases by 20%</color>.\n· Agents with the <color=#FFFFFF>Attack</color> specialty have their ATK <color=#2BAD00>increased by 20%</color>. After using <color=#FFFFFF>Ultimate</color>, their CRIT DMG  <color=#2BAD00>increases by 50%</color> for 20s. Repeated triggers reset the duration."
+              "Desc": "· Daze dealt to enemies by Agents <color=#2BAD00>increases by 20%</color>.\n· Agents with the <color=#FFFFFF>Attack</color> specialty have their ATK <color=#2BAD00>increased by 20%</color>. After using <color=#FFFFFF>Ultimate</color>, their CRIT DMG <color=#2BAD00>increases by 50%</color> for 20s. Repeated triggers reset the duration."
             },
             "69014703": {
               "Title": "Knife Edge",
-              "Desc": "· Agent DEF <color=#2BAD00>increases by 15%</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color>.\n· For Agents with the <color=#FFFFFF>[Stun]</color> specialty, Daze dealt by their <color=#FFFFFF>[EX Special Attack]</color> <color=#2BAD00>increases by 20%</color>. After an Agent uses <color=#FFFFFF>[EX Special Attack]</color> or <color=#FFFFFF>[Special Attack]</color>, <color=#2EB6FF>Electric DMG</color> and <color=#A6C5FD>Wind DMG</color> <color=#2BAD00>increase by 30%</color> for 15s. Repeated triggers reset the duration."
+              "Desc": "· Agent DEF <color=#2BAD00>increases by 15%</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color>.\n· For Agents with the <color=#FFFFFF>Stun</color> specialty, Daze dealt by their <color=#FFFFFF>EX Special Attack</color> <color=#2BAD00>increases by 20%</color>. After an Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, <color=#2EB6FF>Electric DMG</color> and <color=#A6C5FD>Wind DMG</color> <color=#2BAD00>increase by 30%</color> for 15s. Repeated triggers reset the duration."
             }
           }
         },
@@ -409,7 +379,7 @@
             },
             "69014506": {
               "Title": "",
-              "Desc": "· Attribute Anomaly DMG taken by Kusarikku is <color=#FFAF2C>reduced by 40%</color>.\n· When an Agent successfully uses a [Defensive Assist] against Kusarikku's <Term:2000005></Term>, applies 1 stack of [Exposed] to Kusarikku. When Kusarikku becomes Stunned, applies 2 stacks of [Exposed]. Each stack of [Exposed] increases the <color=#FFAF2C>Laceration DMG Kusarikku receives by 10%</color>. [Exposed] can stack up to 4 times and lasts <color=#FFAF2C>30</color>s. Repeated triggers reset the duration."
+              "Desc": "· Attribute Anomaly DMG taken by Kusarikku is <color=#FFAF2C>reduced by 40%</color>.\n· When an Agent successfully uses a Defensive Assist against Kusarikku's <Term:2000005></Term>, applies 1 stack of Exposed to Kusarikku. When Kusarikku becomes Stunned, applies 2 stacks of Exposed. Each stack of Exposed increases the <color=#FFAF2C>Laceration DMG Kusarikku receives by 10%</color>. Exposed can stack up to 4 times and lasts <color=#FFAF2C>30</color>s. Repeated triggers reset the duration."
             },
             "69014507": {
               "Title": "",
@@ -457,17 +427,17 @@
             },
             "69014702": {
               "Title": "Defense Crusher",
-              "Desc": "· Daze dealt to enemies by Agents <color=#2BAD00>increases by 20%</color>.\n· Agents with the <color=#FFFFFF>Attack</color> specialty have their ATK <color=#2BAD00>increased by 20%</color>. After using <color=#FFFFFF>Ultimate</color>, their CRIT DMG  <color=#2BAD00>increases by 50%</color> for 20s. Repeated triggers reset the duration."
+              "Desc": "· Daze dealt to enemies by Agents <color=#2BAD00>increases by 20%</color>.\n· Agents with the <color=#FFFFFF>Attack</color> specialty have their ATK <color=#2BAD00>increased by 20%</color>. After using <color=#FFFFFF>Ultimate</color>, their CRIT DMG <color=#2BAD00>increases by 50%</color> for 20s. Repeated triggers reset the duration."
             },
             "69014703": {
               "Title": "Knife Edge",
-              "Desc": "· Agent DEF <color=#2BAD00>increases by 15%</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color>.\n· For Agents with the <color=#FFFFFF>[Stun]</color> specialty, Daze dealt by their <color=#FFFFFF>[EX Special Attack]</color> <color=#2BAD00>increases by 20%</color>. After an Agent uses <color=#FFFFFF>[EX Special Attack]</color> or <color=#FFFFFF>[Special Attack]</color>, <color=#2EB6FF>Electric DMG</color> and <color=#A6C5FD>Wind DMG</color> <color=#2BAD00>increase by 30%</color> for 15s. Repeated triggers reset the duration."
+              "Desc": "· Agent DEF <color=#2BAD00>increases by 15%</color>, and their Sharp DMG <color=#2BAD00>increases by 15%</color>.\n· For Agents with the <color=#FFFFFF>Stun</color> specialty, Daze dealt by their <color=#FFFFFF>EX Special Attack</color> <color=#2BAD00>increases by 20%</color>. After an Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, <color=#2EB6FF>Electric DMG</color> and <color=#A6C5FD>Wind DMG</color> <color=#2BAD00>increase by 30%</color> for 15s. Repeated triggers reset the duration."
             }
           }
         }
       }
     }
   ],
-  "BeginTime": "2026-07-30 04:00:00",
-  "EndTime": "2026-10-01 03:59:59"
+  "BeginTime": "2026-10-09 04:00:00",
+  "EndTime": "2026-10-23 03:59:59"
 }

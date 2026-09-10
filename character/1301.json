@@ -7,7 +7,7 @@
   "WeaponType": { "1": "Attack" },
   "ElementType": { "201": "Fire" },
   "SpecialElementType": {},
-  "HitType": { "103": "Pierce" },
+  "HitType": { "101": "Slash", "103": "Pierce" },
   "Camp": { "5": "New Eridu Defense Force" },
   "Gender": 2,
   "PartnerInfo": {
