@@ -197,6 +197,48 @@
     "Desc": "<color=#FFFFFF>EX Special Attack: Kindly Rest in Peace</color> consumes all <Term:1000039></Term>, leaving the corresponding number of <color=#FFFFFF>Eyes of the Storm</color> on the field. When hit by <color=#FFFFFF>Special Attack: Forgive Me for Not Seeing You Off</color>, they detonate to generate Miniature Windstorms or Giant Windstorms.",
     "Skill": "Core Passive: Warm Night's Embrace"
   },
+  "1000041": {
+    "Name": "Flow",
+    "Title": "Flow",
+    "Desc": "When Severian hits enemies with specific skills or triggers a Perfect Dodge, he gains <color=#FFFFFF>Flow</color>. <color=#FFFFFF>Flow</color> is capped at 150.\nWhen <color=#FFFFFF>Flow</color> reaches 100, hold <IconMap:Icon_Normal> to consume 100 <color=#FFFFFF>Flow</color> and use <color=#FFFFFF>Basic Attack: Azure Wind's Shadowhunt</color>.",
+    "Skill": "Core Passive: Endless Breeze"
+  },
+  "1000042": {
+    "Name": "Shadowflash",
+    "Title": "Shadowflash",
+    "Desc": "When Severian enters the battlefield, he gains 2 stacks of <color=#FFFFFF>Shadowflash</color>. This effect can trigger once every 180s in Investigation Zone mode.\nWhen Severian has <color=#FFFFFF>Shadowflash</color> and is not Invulnerable, if he is hit by a non-Control Skill attack from an enemy and fails to actively dodge or parry the attack, Severian consumes 1 stack of <color=#FFFFFF>Shadowflash</color> to automatically dodge the attack and use <color=#FFFFFF>Basic Attack: Raging Whirlwind</color>.\n<color=#FFFFFF>Shadowflash</color> can stack up to 2 times. If Severian gains <color=#FFFFFF>Shadowflash</color> while possessing max stacks, he gains 1 stack of <Term:1000043></Term> instead, and his next <color=#FFFFFF>Basic Attack: Swift Edge</color> is upgraded to <color=#FFFFFF>Basic Attack: Raging Whirlwind</color>.",
+    "Skill": "Core Passive: Endless Breeze"
+  },
+  "1000043": {
+    "Name": "Windborne",
+    "Title": "Windborne",
+    "Desc": "Each time Severian triggers a Perfect Dodge, he gains 1 stack of <color=#FFFFFF>Windborne</color>. When Severian has <color=#FFFFFF>Windborne</color>, switching to Severian or having Severian enter via a Quick Assist consumes this effect and automatically uses his <color=#FFFFFF>Entry Skill</color>.",
+    "Skill": "Core Passive: Endless Breeze"
+  },
+  "1000046": {
+    "Name": "Combustion Attack",
+    "Title": "Combustion Attack",
+    "Desc": "Some of Phoenix's skills count as Combustion Attacks. While performing a Combustion Attack, her Anti-Interrupt Level is increased, and dealing DMG restores <Term:1000047></Term>. Phoenix can have up to 120 points of Pyre.\nAfter performing a Combustion Attack, press <IconMap:Icon_Special> to skip the retreat portion of Special Attack: Fire Sweep and EX Special Attack: Blazing Slash, and immediately follow up with an upward slash.",
+    "Skill": "Core Passive: Nirvana"
+  },
+  "1000047": {
+    "Name": "Pyre",
+    "Title": "Pyre",
+    "Desc": "When a <Term:1000046></Term> deals DMG, it generates Pyre. Phoenix can have up to 120 Pyre. With enough Pyre, hold <IconMap:Icon_Normal> to activate <color=#FFFFFF>Basic Attack: Purifying Flame</color>.",
+    "Skill": "Core Passive: Nirvana"
+  },
+  "1000048": {
+    "Name": "Sear",
+    "Title": "Sear",
+    "Desc": "When any squad member deals Anomaly DMG to an enemy, the enemy enters the Sear state. While in the Sear state, Anomaly DMG taken by the enemy has a chance to CRIT.",
+    "Skill": "Core Passive: Nirvana"
+  },
+  "1000049": {
+    "Name": "Ascension",
+    "Title": "Ascension",
+    "Desc": "Using EX Special Attack: Falling Sun grants 1 point of Ascension. Phoenix can have up to 1 point of Ascension. While Phoenix has Ascension, press <IconMap:Icon_Special> to use <color=#FFFFFF>EX Special Attack: Blazing Slash</color>.",
+    "Skill": "EX Special Attack: Falling Sun"
+  },
   "2000001": {
     "Name": "Corruptive Barrier",
     "Title": "Corruptive Barrier",
@@ -232,6 +274,246 @@
     "Title": "Counter Assist",
     "Desc": "When an enemy uses a <color=#FFAF2C>Control Skill</color> to attack, if a specific Agent is in your squad, a <color=#FFAF2C>golden flash</color> prompt will appear. Press <IconMap:Icon_Switch> within a short window to switch to that specific Agent and trigger <color=#FFAF2C>Counter Assist</color>. Then press <IconMap:Icon_Normal> to engage in a tug-of-war with the enemy. Succeed, and you'll break free from the enemy's <color=#FFAF2C>Control Skill</color>.",
     "Skill": "Enemy Intelligence"
+  },
+  "3000001": {
+    "Name": "Ether Veil",
+    "Title": "Ether Veil",
+    "Desc": "A special domain created by certain skills.\nWhile active, characters or enemies on the field gain its corresponding effects, such as enhancing characters, weakening enemies, or triggering Special Attacks.",
+    "Skill": ""
+  },
+  "3000002": {
+    "Name": "Abloom",
+    "Title": "Abloom",
+    "Desc": "An additional damage effect triggered when certain skills hit enemies affected by an Attribute Anomaly.\nWhen triggered, it deals an additional instance of Attribute Anomaly DMG. The exact DMG multiplier varies based on character stats and skill mechanics.",
+    "Skill": ""
+  },
+  "3000003": {
+    "Name": "Disorder",
+    "Title": "Disorder",
+    "Desc": "Applying another type of Attribute Anomaly to an enemy that has already been afflicted with one overrides the original, and causes the <color=#FFAF2C>Disorder</color> effect. The <color=#FFAF2C>Disorder</color> effect is calculated based on the original Anomaly, <color=#FFAF2C>dealing additional DMG and accumulating Daze</color>.",
+    "Skill": ""
+  },
+  "3000004": {
+    "Name": "Vortex",
+    "Title": "Vortex",
+    "Desc": "When applying a different type of Attribute Anomaly effect to an enemy already afflicted with an Attribute Anomaly, if one of the Anomaly effects is <Term:3000011></Term>, <Term:3000003></Term> will not be triggered. Instead, the <color=#A6C5FD>Vortex</color> effect will be triggered: Upon triggering, the Attribute Anomaly other than <color=#A6C5FD>Windswept</color> will be settled, dealing <color=#FFAF2C>AoE Anomaly DMG</color> of the corresponding attribute.\nFor a period of time after triggering <color=#A6C5FD>Vortex</color>, it cannot be triggered again. Additionally, triggering <color=#A6C5FD>Vortex</color> <color=#FFAF2C>forces</color> the enemy into the <Term:3000010></Term> state corresponding to <color=#A6C5FD>Vortex</color>'s attribute.",
+    "Skill": ""
+  },
+  "3000005": {
+    "Name": "Anomaly Buildup",
+    "Title": "Anomaly Buildup",
+    "Desc": "When characters deal Attribute damage, <color=#FFAF2C>Anomaly Buildup</color> is accumulated. The enemy's current <color=#FFAF2C>Anomaly Buildup</color> is displayed to the right of its HP. When the <color=#FFAF2C>Anomaly Buildup</color> reaches its limit, the enemy will be afflicted with the corresponding <color=#FFAF2C>Attribute Anomaly</color>. The effect of an <color=#FFAF2C>Attribute Anomaly</color> is related to the characters who inflicted <color=#FFAF2C>Anomaly Buildup</color> and their contributions.",
+    "Skill": ""
+  },
+  "3000006": {
+    "Name": "Assault",
+    "Title": "Assault",
+    "Desc": "The <IconMap:Icon_GeneralBuff_PhysDmg> <color=#F0D12B>Physical Attribute Anomaly</color> is <color=#F0D12B>Assault</color>.\nThe <color=#F0D12B>Assault</color> effect can interrupt enemy actions and deal massive <color=#F0D12B>Physical DMG</color>.",
+    "Skill": ""
+  },
+  "3000007": {
+    "Name": "Shock",
+    "Title": "Shock",
+    "Desc": "The <IconMap:Icon_GeneralBuff_Thunder> <color=#2EB6FF>Electric Attribute Anomaly</color> is <color=#2EB6FF>Shock</color>.\nThe <color=#2EB6FF>Shock</color> effect causes the target to intermittently take additional <color=#2EB6FF>Electric DMG</color> when attacked for a period of time.\nInflicting <color=#2EB6FF>Shock</color> on enemies weak to <color=#2EB6FF>Electric</color> can interrupt their actions.",
+    "Skill": ""
+  },
+  "3000008": {
+    "Name": "Polarity Disorder",
+    "Title": "Polarity Disorder",
+    "Desc": "A special <Term:3000003></Term> effect.\nTriggered when certain skills hit enemies affected by an Attribute Anomaly, dealing Disorder DMG without removing the target's current Attribute Anomaly.",
+    "Skill": ""
+  },
+  "3000009": {
+    "Name": "Gather Enemies",
+    "Title": "Gather Enemies",
+    "Desc": "An effect that attracts or pulls nearby enemies together, making it easier for characters to hit multiple enemies at once and improving AoE DMG and combat efficiency.",
+    "Skill": ""
+  },
+  "3000010": {
+    "Name": "Contamination",
+    "Title": "Contamination",
+    "Desc": "An additional Attribute effect triggered during the <Term:3000011></Term> state.\nWhen an enemy is in the Windswept state, the first instance of <color=#FF5521>Fire DMG</color>, <color=#98EFF0>Ice DMG</color>, <color=#2EB6FF>Electric DMG</color>, <color=#F0D12B>Physical DMG</color>, or <color=#FE437E>Ether DMG</color> they receive triggers the corresponding Attribute's Contamination effect. While Contamination is active, the <color=#A6C5FD>direct Wind DMG</color> and direct DMG of the Attribute that triggered Contamination received by the enemy are both increased based on the Tempest Coefficient of the character who triggered the Wind Anomaly.\nContamination can only be triggered once this way during the same <Term:3000011></Term> state.",
+    "Skill": ""
+  },
+  "3000011": {
+    "Name": "Windswept",
+    "Title": "Windswept",
+    "Desc": "<IconMap:Icon_GeneralBuff_Wind> <color=#A6C5FD>Wind Anomaly</color> is the <color=#A6C5FD>Windswept</color> state.\nWhen an enemy enters the <color=#A6C5FD>Windswept</color> state, their actions are interrupted, and they take massive <color=#A6C5FD>Wind DMG</color>.\nWhile in the <color=#A6C5FD>Windswept</color> state, the <color=#A6C5FD>direct Wind DMG</color> they receive is increased based on the Tempest Coefficient of the character who triggered the Wind Anomaly.",
+    "Skill": ""
+  },
+  "3000012": {
+    "Name": "Quick Swap",
+    "Title": "Quick Swap",
+    "Desc": "An action where a character briefly takes the field to use a key skill or trigger an effect, then quickly switches back to another character to continue fighting.",
+    "Skill": ""
+  },
+  "3000013": {
+    "Name": "Versatile",
+    "Title": "Versatile",
+    "Desc": "A versatile type with broad applications, typically not tied to any single character, team, or combat scenario, and useful across a variety of setups.",
+    "Skill": ""
+  },
+  "3000014": {
+    "Name": "Cycle",
+    "Title": "Cycle",
+    "Desc": "A sequence of actions that a character or team repeatedly performs in combat, typically involving building up resources, using key skills, triggering effects, and then preparing for the next round of damage.",
+    "Skill": ""
+  },
+  "3000015": {
+    "Name": "Laceration DMG",
+    "Title": "Laceration DMG",
+    "Desc": "A CRIT DMG bonus exclusive to <Term:3000016></Term>.\nWhen Sharp DMG triggers a critical hit, the CRIT DMG Bonus does not apply. Instead, a Laceration DMG Bonus is calculated. If CRIT Rate exceeds 100% and a critical hit has already been triggered, the excess CRIT Rate is used for an additional Laceration check. If Laceration is triggered, a Laceration DMG Bonus is calculated an additional time.",
+    "Skill": ""
+  },
+  "3000016": {
+    "Name": "Sharp DMG",
+    "Title": "Sharp DMG",
+    "Desc": "<IconMap:Icon_AvatarClass_Armorer> All DMG dealt by Armorer characters is <color=#FFAF2C>Sharp DMG</color>, with <color=#FFAF2C>DEF</color> used as the skill DMG Multiplier. When a critical hit is triggered, Sharp DMG does not benefit from the CRIT DMG Bonus and instead calculates a <Term:3000015></Term> bonus.",
+    "Skill": ""
+  },
+  "3000017": {
+    "Name": "Converging Spear",
+    "Title": "Converging Spear",
+    "Desc": "A special Basic Attack Sigrid can launch while in the <Term:1000030></Term> state. When used, she unleashes the stage of this attack based on the number accumulated, up to 3 stages. Stages can be accumulated or retained through blocking, chaining skills, and other methods.",
+    "Skill": ""
+  },
+  "3000018": {
+    "Name": "Qingming Sword Force",
+    "Title": "Qingming Sword Force",
+    "Desc": "An exclusive resource Ye Shunguang builds up in combat and gains through certain skills.\nWhen 6 points of Qingming Sword Force are accumulated, Ye Shunguang can enter the <Term:3000019></Term> state and gain access to more powerful skills. While in the Enlightened Mind state, Qingming Sword Force is consumed as skills are used or as time passes. When Qingming Sword Force is insufficient or depleted, Ye Shunguang exits the <Term:3000019></Term> state.",
+    "Skill": ""
+  },
+  "3000019": {
+    "Name": "Enlightened Mind",
+    "Title": "Enlightened Mind",
+    "Desc": "Ye Shunguang's enhanced combat state.\nAfter entering the Enlightened Mind state, some of Ye Shunguang's skills, including her Basic Attack and EX Special Attack, become enhanced Enlightened Mind skills. When <Term:3000018></Term> is insufficient or depleted, Ye Shunguang exits the Enlightened Mind state.",
+    "Skill": ""
+  },
+  "3000020": {
+    "Name": "Airborne Hover",
+    "Title": "Airborne Hover",
+    "Desc": "A combat state in which Ye Shunguang rises into the air and briefly hovers, allowing her to chain into certain aerial combos. While in the <Term:3000019></Term> state, some combos can only be performed after entering the Airborne Hover state.",
+    "Skill": ""
+  },
+  "3000021": {
+    "Name": "Dual Form",
+    "Title": "Dual Form",
+    "Desc": "Ye Shunguang has two combat states.\n<Term:3000019></Term> is her enhanced combat state. While in this state, some of Ye Shunguang's skills, including her Basic Attack and EX Special Attack, are enhanced.",
+    "Skill": ""
+  },
+  "3000022": {
+    "Name": "Fallen Frost",
+    "Title": "Fallen Frost",
+    "Desc": "Hoshimi Miyabi's exclusive combat resource, obtained through certain attacks, her Ultimate, or when any squad member triggers <Term:3000003></Term>.\nWhen 6 points of Fallen Frost are accumulated, Hoshimi Miyabi can <color=#FFAF2C>hold</color> <IconMap:Icon_Normal> to enter <Term:3000033></Term> and begin charging. Releasing the button or depleting Fallen Frost unleashes the powerful Basic Attack: Shimotsuki, dealing massive <color=#98EFF0>Frost DMG</color>.",
+    "Skill": ""
+  },
+  "3000023": {
+    "Name": "Charged Slash",
+    "Title": "Charged Slash",
+    "Desc": "Hoshimi Miyabi's powerful skill Basic Attack: Shimotsuki.\nWhen she has 2 or more points of <Term:3000022></Term>, <color=#FFAF2C>hold</color> <IconMap:Icon_Normal> to activate:\nHoshimi Miyabi sheathes her blade, enters <Term:3000033></Term>, and begins charging. Each charge stage consumes 2 points of Fallen Frost, up to a maximum of 3 stages. When the button is released, or Fallen Frost is depleted, Hoshimi Miyabi draws her blade and unleashes a powerful forward slash based on the current number of charge stages, dealing massive <color=#98EFF0>Frost DMG</color>, then exits Shimotsuki Stance.",
+    "Skill": ""
+  },
+  "3000024": {
+    "Name": "Totalize",
+    "Title": "Totalize",
+    "Desc": "When an EX Special Attack or Ultimate hits a Stunned enemy, Totalize is triggered, increasing the skill's DMG Multiplier based on the enemy's remaining Stun duration when Totalize is triggered. After Totalize is triggered, the enemy's Stunned state immediately ends, and a certain amount of Daze is reapplied based on the enemy's remaining Daze when Totalize was triggered.",
+    "Skill": ""
+  },
+  "3000025": {
+    "Name": "Flash Freeze Charge",
+    "Title": "Flash Freeze Charge",
+    "Desc": "Ellen's exclusive combat resource.\nWhile Ellen is in the <Term:3000034></Term> state, hitting enemies with Swift Scissors or Charged Scissor Strike grants Flash Freeze Charges. When Ellen has Flash Freeze Charges, she can consume a certain amount after specific skills to use Basic Attack: Glacial Blade Wave, dealing massive <color=#98EFF0>Ice DMG</color>.",
+    "Skill": ""
+  },
+  "3000026": {
+    "Name": "Dual Ultimate Mechanic",
+    "Title": "Dual Ultimate Mechanic",
+    "Desc": "Yixuan has two Ultimates triggered under different conditions, switching between them based on her current resources.\nWhen Decibel Rating reaches <color=#FFAF2C>Maximum</color>, she can use Ultimate: Qingming Skyshade. When <Term:3000035></Term> is sufficient, she can use Ultimate: Endless Talisman Suppression. If both Technique Point and Decibel Rating meet their respective requirements, Ultimate: Endless Talisman Suppression takes priority. Both Ultimates deal massive <color=#FE437E>Auric Ink DMG</color>.",
+    "Skill": ""
+  },
+  "3000027": {
+    "Name": "Hunter's Gait",
+    "Title": "Hunter's Gait",
+    "Desc": "An enhanced state Pulchra enters after using an EX Special Attack, Assist Follow-Up, Chain Attack, or Ultimate. While in Hunter's Gait, Pulchra deals increased Daze. Additionally, when another active character in the squad hits an enemy with a Special Attack or EX Special Attack, Pulchra's Aftershock is triggered.",
+    "Skill": ""
+  },
+  "3000028": {
+    "Name": "Stance",
+    "Title": "Stance",
+    "Desc": "Tsukishiro Yanagi has two Stances: Jougen and Kagen.\nIn combat, Tsukishiro Yanagi gains corresponding buffs based on her current Stance:\nJougen Buff: Increases her Electric DMG and Anti-Interrupt Level during Basic Attacks.\nKagen Buff: Increases her PEN Ratio and Interrupt Level of Basic Attacks.",
+    "Skill": ""
+  },
+  "3000029": {
+    "Name": "Suppressive Mode",
+    "Title": "Suppressive Mode",
+    "Desc": "A special attack mode Zhu Yuan enters by <color=#FFAF2C>holding</color><IconMap:Icon_Normal>.\nIn Suppressive Mode, Zhu Yuan uses her shotgun to perform up to 3 stages of piercing shots forward. If she has Enhanced Shotshells when firing, she consumes 1 <Term:3000037></Term> to deal massive <color=#FE437E>Ether DMG</color>. Releasing Basic Attack exits this mode.",
+    "Skill": ""
+  },
+  "3000030": {
+    "Name": "Summon Motorcycle",
+    "Title": "Summon Motorcycle",
+    "Desc": "Starlight - Billy's mechanic for summoning his motorcycle to attack using certain skills. After summoning it, he can use motorcycle-based skills, including drifting, ramming, spinning, launching enemies, and ground slams to deal <color=#F0D12B>Physical DMG</color>. Certain motorcycle skills make him invulnerable while in use and can be chained into other EX Special Attacks.",
+    "Skill": ""
+  },
+  "3000031": {
+    "Name": "Dual Ranged/Melee Forms",
+    "Title": "Dual Ranged/Melee Forms",
+    "Desc": "Asaba Harumasa can fight using both ranged shots and close-range attacks.\nIn combat, ranged shots can apply Electro Prison to enemies. When Electro Prison reaches 2 or more stacks, the target becomes X-Marked. At this point, Asaba Harumasa can move in at close range and deal damage with slashing skills such as Dash Attack: Hiten no Tsuru - Slash.",
+    "Skill": ""
+  },
+  "3000032": {
+    "Name": "Dashing Slash",
+    "Title": "Dashing Slash",
+    "Desc": "When an X-Marked enemy is present on the field, Harumasa enters the Awakened state. While Awakened, press <IconMap:Icon_Normal> while dodging to trigger Dash Attack: Hiten no Tsuru - Slash, quickly dashing toward an X-Marked enemy and unleashing a powerful slash. When the slash hits, it consumes Electro Prison and X-Marked. Before X-Marked is depleted, repeatedly press <IconMap:Icon_Normal> to continuously trigger Dash Attack: Hiten no Tsuru - Slash.",
+    "Skill": ""
+  },
+  "3000033": {
+    "Name": "Shimotsuki Stance",
+    "Title": "Shimotsuki Stance",
+    "Desc": "A special charging stance Hoshimi Miyabi enters when consuming <Term:3000022></Term> to use Basic Attack: Shimotsuki.\nWhen Hoshimi Miyabi has 2 or more points of Fallen Frost, she can <color=#FFAF2C>hold</color> <IconMap:Icon_Normal> to enter Shimotsuki Stance. She is invulnerable while in Shimotsuki Stance.",
+    "Skill": ""
+  },
+  "3000034": {
+    "Name": "Roaming",
+    "Title": "Roaming",
+    "Desc": "Ellen's high-speed movement state.\n<color=#FFAF2C>Hold</color> or <color=#FFAF2C>double-press</color><IconMap:Icon_Evade> to enter Roaming, gaining brief invulnerability upon entering. While Roaming, press <IconMap:Icon_Normal> to use Swift Scissors, or <color=#FFAF2C>hold</color><IconMap:Icon_Normal> to use Charged Scissor Strike. Hitting an enemy with Swift Scissors or Charged Scissor Strike grants <Term:3000025></Term>.",
+    "Skill": ""
+  },
+  "3000035": {
+    "Name": "Technique Point",
+    "Title": "Technique Point",
+    "Desc": "Yixuan's exclusive combat resource.\nUpon entering combat, Yixuan gains <color=#FFAF2C>120</color> points of <Term:3000036></Term>. Consuming Adrenaline restores Technique Points. When Technique Points reach <color=#FFAF2C>120</color>, press <IconMap:Icon_UltimateReady> to use Ultimate: Endless Talisman Suppression.",
+    "Skill": ""
+  },
+  "3000036": {
+    "Name": "Adrenaline",
+    "Title": "Adrenaline",
+    "Desc": "<IconMap:Icon_AvatarClass_Rupture> Energy exclusive to the Rupture Specialty.\nRupture Agents must consume Adrenaline to use an EX Special Attack. Hitting enemies with skills such as Basic Attacks and Dodge Counters grants Adrenaline.\nThe Adrenaline gauge is displayed below HP, and the amount required for an EX Special Attack is shown on the gauge as a red marker.",
+    "Skill": ""
+  },
+  "3000037": {
+    "Name": "Enhanced Shotshells",
+    "Title": "Enhanced Shotshells",
+    "Desc": "Zhu Yuan's exclusive combat resource.\nBy accumulating Enhanced Shotshells, Zhu Yuan can increase the power of certain skills. Using skills such as her EX Special Attack, Chain Attack, Ultimate, or Assist Follow-Up allows her to quickly gain Enhanced Shotshells.",
+    "Skill": ""
+  },
+  "3000038": {
+    "Name": "Gash",
+    "Title": "Gash",
+    "Desc": "<Term:3000016></Term> causes Gash buildup. When Gash buildup is full, the enemy is inflicted with Gash. Gash can be used to trigger <Term:3000039></Term>, dealing additional DMG. Gash can stack up to 3 times.",
+    "Skill": ""
+  },
+  "3000039": {
+    "Name": "Maim",
+    "Title": "Maim",
+    "Desc": "When an enemy has at least 1 stack of <Term:3000038></Term>, certain skills can consume Gash on hit to trigger Maim and deal additional DMG.",
+    "Skill": ""
+  },
+  "3000040": {
+    "Name": "Sharpness",
+    "Title": "Sharpness",
+    "Desc": "<IconMap:Icon_AvatarClass_Armorer> Energy exclusive to the Armorer Specialty.\nArmorer Agents must consume Sharpness to use an EX Special Attack. Hitting enemies with skills such as Basic Attacks and Dodge Counters grants Sharpness.\nThe Sharpness gauge is displayed below HP, and the amount required for an EX Special Attack is shown on the gauge as a red marker.",
+    "Skill": ""
   },
   "4000001": {
     "Name": "Basic Technique",
@@ -441,6 +723,120 @@
     "Name": "Strong Shield",
     "Title": "Strong Shield",
     "Desc": "While an Agent has a shield, their CRIT Rate increases by <color=#2BAD00>10%</color>.",
+    "Skill": ""
+  },
+  "4000036": {
+    "Name": "Strength",
+    "Title": "Strength",
+    "Desc": "Increases the DMG of each hit dealt by all attack Cards. Each stack of <Term:4000036></Term> adds 1 to final DMG. All stacks are cleared at the end of the turn.",
+    "Skill": ""
+  },
+  "4000037": {
+    "Name": "Cheer",
+    "Title": "Cheer",
+    "Desc": "Increases the total DMG dealt by the next attack Card. Each stack of <Term:4000037></Term> increases total DMG by 10%. All stacks are consumed after attacking and cleared at the end of the turn.",
+    "Skill": ""
+  },
+  "4000038": {
+    "Name": "Energize",
+    "Title": "Energize",
+    "Desc": "Increases the combo count of all attack Cards by 1 for every 10 stacks of <Term:4000038></Term>. Persists permanently and is not cleared between turns.",
+    "Skill": ""
+  },
+  "4000039": {
+    "Name": "Opening",
+    "Title": "Opening",
+    "Desc": "Triggers an additional effect when this Card is placed at the far left of your hand",
+    "Skill": ""
+  },
+  "4000040": {
+    "Name": "Curtain Call",
+    "Title": "Curtain Call",
+    "Desc": "Triggers an additional effect when this Card is placed at the far right of your hand",
+    "Skill": ""
+  },
+  "4000041": {
+    "Name": "Chain Attack",
+    "Title": "Chain Attack",
+    "Desc": "Triggers an additional effect when the previous Card is a Chain Attack Card",
+    "Skill": ""
+  },
+  "4000042": {
+    "Name": "Buildup",
+    "Title": "Buildup",
+    "Desc": "Includes the <Term:4000050></Term> and <Term:4000051></Term> Cards. Sell these Cards to gain stacks of <Term:4000038></Term>.",
+    "Skill": ""
+  },
+  "4000043": {
+    "Name": "Strength",
+    "Title": "Strength",
+    "Desc": "Increases the DMG of each hit dealt by all attack Cards. Each stack of <Term:4000036></Term> adds 1 to final DMG. All stacks are cleared at the end of the turn.",
+    "Skill": ""
+  },
+  "4000044": {
+    "Name": "Cheer",
+    "Title": "Cheer",
+    "Desc": "Increases the total DMG dealt by the next attack Card. Each stack of <Term:4000037></Term> increases total DMG by 10%. All stacks are consumed after attacking and cleared at the end of the turn.",
+    "Skill": ""
+  },
+  "4000045": {
+    "Name": "Energize",
+    "Title": "Energize",
+    "Desc": "Increases the combo count of all attack Cards by 1 for every 10 stacks of <Term:4000038></Term>. Persists permanently and is not cleared between turns.",
+    "Skill": ""
+  },
+  "4000046": {
+    "Name": "Opening",
+    "Title": "Opening",
+    "Desc": "Triggers an additional effect when this Card is placed at the far left of your hand",
+    "Skill": ""
+  },
+  "4000047": {
+    "Name": "Curtain Call",
+    "Title": "Curtain Call",
+    "Desc": "Triggers an additional effect when this Card is placed at the far right of your hand",
+    "Skill": ""
+  },
+  "4000048": {
+    "Name": "Chain Attack",
+    "Title": "Chain Attack",
+    "Desc": "Triggers an additional effect when the previous Card is a Chain Attack Card",
+    "Skill": ""
+  },
+  "4000049": {
+    "Name": "Buildup",
+    "Title": "Buildup",
+    "Desc": "Includes the <Term:4000050></Term> and <Term:4000051></Term> Cards. Sell these Cards to gain stacks of <Term:4000038></Term>.",
+    "Skill": ""
+  },
+  "4000050": {
+    "Name": "Kinetic Buildup",
+    "Title": "Kinetic Buildup",
+    "Desc": "Sell this Card to gain stacks of <Term:4000038></Term>.\nEffect of the 1-star version: When sold, this Card grants 3 <Term:4000038></Term> instead of Coin",
+    "Skill": ""
+  },
+  "4000051": {
+    "Name": "Precise Buildup",
+    "Title": "Precise Buildup",
+    "Desc": "Sell this Card to gain stacks of <Term:4000038></Term>.\nEffect of the 1-star version: When sold, this Card grants 16% <Term:4000038></Term> instead of Coin",
+    "Skill": ""
+  },
+  "4000052": {
+    "Name": "Little Flame",
+    "Title": "Little Flame",
+    "Desc": "This Card transforms into <Term:4000053></Term> when its star level increases",
+    "Skill": ""
+  },
+  "4000053": {
+    "Name": "Flame of Rebirth",
+    "Title": "Flame of Rebirth",
+    "Desc": "This Card transforms into <Term:4000054></Term> when its star level increases",
+    "Skill": ""
+  },
+  "4000054": {
+    "Name": "Fields of Fire",
+    "Title": "Fields of Fire",
+    "Desc": "The Fireball Build relies on frequently crafting other Cards to obtain <Term:4000054></Term>.\nEffect of the 1-star version: Increases this Card's DMG by 100% for each <Term:4000054></Term> Card played",
     "Skill": ""
   },
   "10000081": {

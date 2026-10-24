@@ -1947,7 +1947,12 @@
       "Icon": "UI/Sprite/A1DynamicLoad/IconAttribute/UnPacker/Role/IconAttack.png"
     }
   },
-  "Strategy": {},
+  "Strategy": [
+    "07",
+    "<IconMap:Icon_GeneralBuff_Fire>Fire, <IconMap:Icon_AvatarClass_Stun>off-field Stun",
+    "Rapidly builds up Daze and increases Stun DMG Multiplier",
+    "Additionally triggers teammate's Chain Attack"
+  ],
   "Potential": [],
   "PotentialDetail": {},
   "Live2D": "UISpine_nuomu"

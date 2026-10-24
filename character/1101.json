@@ -1993,9 +1993,9 @@
   },
   "Strategy": [
     "07",
-    "<IconMap:Icon_GeneralBuff_Fire>Fire, Stun support",
+    "<IconMap:Icon_GeneralBuff_Fire>Fire, <IconMap:Icon_AvatarClass_Stun> Stun",
     "Rapidly builds up Daze on enemies",
-    "Unleashes Coordinated Attacks with Ben and boosts skill DMG"
+    "Increases teammate CRIT Rate or CRIT DMG"
   ],
   "Potential": [110100, 110101, 110102, 110103, 110104, 110105],
   "PotentialDetail": {

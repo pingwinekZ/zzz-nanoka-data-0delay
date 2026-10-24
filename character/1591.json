@@ -1691,7 +1691,12 @@
       "Icon": "UI/Sprite/A1DynamicLoad/IconAttribute/UnPacker/Role/IconAttack.png"
     }
   },
-  "Strategy": {},
+  "Strategy": [
+    "03",
+    "<IconMap:Icon_GeneralBuff_Ice>Ice, <IconMap:Icon_AvatarClass_Attack>on-field Attack dealer",
+    "Alternate between <Term:1000029>Unbridled Spear</Term> and <Term:3000017>Converging Spear</Term> to deal damage",
+    "Provides CRIT Rate and ATK bonus for herself"
+  ],
   "Potential": [],
   "PotentialDetail": {},
   "Live2D": "UISpine_Sigrid"

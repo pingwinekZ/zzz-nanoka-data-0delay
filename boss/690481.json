@@ -1,0 +1,444 @@
+{
+  "Id": 690481,
+  "Name": "Trial",
+  "Priority": 9,
+  "BossAdjust": {
+    "1001": { "Hp": 1200, "Atk": -5000, "Points": 1000 },
+    "1002": { "Hp": 1200, "Atk": -3000, "Points": 1000 },
+    "1003": { "Hp": 1200, "Atk": -3000, "Points": 1000 },
+    "1004": { "Hp": 1200, "Atk": -3000, "Points": 1000 },
+    "1005": { "Hp": 1700, "Atk": -2500, "Points": 1200 },
+    "1006": { "Hp": 1700, "Atk": -2500, "Points": 1200 },
+    "1007": { "Hp": 1700, "Atk": -2000, "Points": 1200 },
+    "1008": { "Hp": 1700, "Atk": -2000, "Points": 1200 },
+    "1009": { "Hp": 2200, "Atk": -1000, "Points": 1800 },
+    "1010": { "Hp": 2200, "Atk": 0, "Points": 1800 },
+    "1011": { "Hp": 2200, "Atk": 800, "Points": 1800 },
+    "1012": { "Hp": 2200, "Atk": 1500, "Points": 1800 },
+    "1013": { "Hp": 2500, "Atk": 2000, "Points": 2400 },
+    "1014": { "Hp": 2500, "Atk": 2000, "Points": 2400 },
+    "1015": { "Hp": 2500, "Atk": 2000, "Points": 2400 },
+    "1016": { "Hp": 2500, "Atk": 2000, "Points": 2400 },
+    "1017": { "Hp": 3000, "Atk": 2500, "Points": 2600 },
+    "1018": { "Hp": 3000, "Atk": 2500, "Points": 2600 },
+    "1019": { "Hp": 3000, "Atk": 2500, "Points": 2600 },
+    "1020": { "Hp": 3000, "Atk": 2500, "Points": 2600 },
+    "1021": { "Hp": 5000, "Atk": 2500, "Points": 2600 },
+    "1022": { "Hp": 5000, "Atk": 2500, "Points": 2600 },
+    "1023": { "Hp": 5000, "Atk": 2500, "Points": 2600 },
+    "1024": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1025": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1026": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1027": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1028": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1029": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1301": { "Hp": 3600, "Atk": 0, "Points": 750 },
+    "1302": { "Hp": 3600, "Atk": 0, "Points": 750 },
+    "1303": { "Hp": 3600, "Atk": 0, "Points": 750 },
+    "1304": { "Hp": 3600, "Atk": 0, "Points": 750 },
+    "1305": { "Hp": 3600, "Atk": 1300, "Points": 1000 },
+    "1306": { "Hp": 3600, "Atk": 1300, "Points": 1000 },
+    "1307": { "Hp": 3600, "Atk": 1300, "Points": 1000 },
+    "1308": { "Hp": 3600, "Atk": 1300, "Points": 1000 },
+    "1309": { "Hp": 3600, "Atk": 1500, "Points": 1500 },
+    "1310": { "Hp": 3600, "Atk": 1500, "Points": 1500 },
+    "1311": { "Hp": 6000, "Atk": 1500, "Points": 3500 },
+    "1312": { "Hp": 6000, "Atk": 1500, "Points": 3500 },
+    "1313": { "Hp": 6000, "Atk": 2000, "Points": 3500 },
+    "1314": { "Hp": 6000, "Atk": 2000, "Points": 3500 },
+    "1315": { "Hp": 8000, "Atk": 2000, "Points": 3500 },
+    "1316": { "Hp": 10000, "Atk": 2000, "Points": 3500 },
+    "1317": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1318": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1319": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1320": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1321": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1322": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1323": { "Hp": 10000, "Atk": 2500, "Points": 4000 },
+    "1324": { "Hp": 10000, "Atk": 2500, "Points": 4000 },
+    "2001": { "Hp": 5000, "Atk": 8000, "Points": 200 },
+    "2002": { "Hp": 16000, "Atk": 11000, "Points": 200 },
+    "2010": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2011": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2012": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2013": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2014": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2015": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2016": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2017": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2018": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2019": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "3011": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3012": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3013": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3014": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3015": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3016": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3017": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3018": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3019": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3020": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3021": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3022": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3023": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3024": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3025": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "400101": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400102": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400103": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400104": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400105": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400106": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400107": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400108": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400109": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400110": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400201": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400202": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400203": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400204": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400205": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400206": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400207": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400208": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400209": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400210": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400301": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400302": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400303": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400304": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400305": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400306": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400307": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400308": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400309": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400310": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "401101": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401102": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401103": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401104": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401105": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401106": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401107": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401108": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401109": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401110": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401111": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401112": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401113": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401114": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401115": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401201": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401202": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401203": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401204": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401205": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401206": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401207": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401208": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401209": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401210": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401211": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401212": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401213": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401214": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401215": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401301": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401302": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401303": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401304": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401305": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401306": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401307": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401308": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401309": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401310": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401311": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401312": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401313": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401314": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401315": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "900201": { "Hp": 3300, "Atk": 0, "Points": 3300 },
+    "900202": { "Hp": 3300, "Atk": 0, "Points": 3300 },
+    "900203": { "Hp": 3400, "Atk": 0, "Points": 3400 }
+  },
+  "ZoneType": 1002,
+  "Modes": [
+    {
+      "Id": 690482,
+      "ZoneType": 1002,
+      "Zone": {
+        "69048201": {
+          "Name": "Integrated - Girtablullu - Stagnant Aberrant",
+          "StageNum": 1,
+          "MonsterLevel": 70,
+          "LayerBuff": {
+            "69014406": {
+              "Title": "69014406_Title",
+              "Desc": "· Successfully <color=#FFAF2C>inflicting Impaired</color> grants <color=#FFAF2C>1000 Performance Points</color>; successfully <color=#FFAF2C>countering <Term:2000003></Term></color> grants <color=#FFAF2C>500 Performance Points</color> each time; <color=#FFAF2C>preventing an enemy's Corruptive Barrier from completing its charge</color> and rendering them Impaired grants <color=#FFAF2C>1,500 Performance Points</color>.  During the <Term:2000003></Term>, when triggering <color=#FFAF2C>Shutdown</color> via <color=#FFAF2C><Term:2000006></Term></color>, obtain the remaining Performance Points available from the current <color=#FFAF2C>Control Skill</color>. Maximum obtainable Performance Points: 5,000."
+            },
+            "69014804": {
+              "Title": "TBD",
+              "Desc": "· When an Agent inflicts an Attribute Anomaly on an enemy, the target enemy gains 1 stack of Blight Mark of the corresponding attribute. When an enemy's Gash is removed upon Maim DMG settlement, they gain 2 stacks of non-Attribute Blight Marks, lasting 10s. Blight Marks can stack up to 3 times, and reapplying a Blight Mark of the same Attribute resets its duration.\n· For each Blight Mark an enemy has, <color=#FFAF2C>Anomaly DMG they take is increased by 15%</color>, <color=#FFAF2C>DMG from <Term:2000001></Term> is increased by 15%</color>, and <color=#FFAF2C>Sharp DMG is increased by 35%</color>.\n· When Impaired or Shutdown is inflicted on an enemy, <color=#FFAF2C>the whole squad's Anomaly Proficiency increases by 50</color> for 15s. Repeated triggers reset the duration."
+            },
+            "69014807": { "Title": "", "Desc": "" }
+          },
+          "LayerRoom": {
+            "690482011": {
+              "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HoloGirReborn.png",
+              "MonsterList": {
+                "31678": {
+                  "Id": 40014,
+                  "Name": "Integrated - Stagnant Aberrant",
+                  "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HoloGirReborn.png",
+                  "Element": {
+                    "Ice": 0,
+                    "Fire": 0,
+                    "Electric": 0,
+                    "Ether": 0,
+                    "Physical": 0,
+                    "Wind": 0
+                  },
+                  "Stats": {
+                    "Hp": 37228874.26499999,
+                    "Attack": 3286.6909090909094,
+                    "Defence": 952.8000000000001,
+                    "Stun": 23276.75,
+                    "AttributeInfliction": 10
+                  }
+                }
+              },
+              "MonsterWeakness": { "201": "Fire" },
+              "MonsterResistance": {},
+              "WavesNum": 1
+            }
+          },
+          "GoalType": 2,
+          "SRankGoal": 30000,
+          "ARankGoal": 20000,
+          "BRankGoal": 10000,
+          "SelectableBuff": {
+            "69014801": {
+              "Title": "Blazing Descent",
+              "Desc": "· If there are 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents in your squad, the whole squad's Anomaly Proficiency <color=#2BAD00>increases by 20/50</color> respectively.\n· When an <color=#FFFFFF>Anomaly</color> specialty Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, Attribute Anomaly DMG dealt by the whole squad <color=#2BAD00>increases by 20%</color>, and <color=#FF5521>Fire</color> Attribute Anomaly DMG <color=#2BAD00>increases by 10%</color> for 15s; repeated triggers reset the duration."
+            },
+            "69014802": {
+              "Title": "Radiant Sky",
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric RES</color> and <color=#FE437E>Ether RES</color> for 15s; repeated triggers reset the duration."
+            },
+            "69014803": {
+              "Title": "Perfect Rhythm",
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 15%</color>. Upon hitting a Stunned enemy, their Stun recovery Speed <color=#2BAD00>reduces by 10%</color> for 15s; repeated triggers reset the duration.\n· Attribute Anomaly DMG dealt by Agents <color=#2BAD00>increases by 15%</color>. Against Stunned enemies, Attribute Anomaly DMG dealt additionally <color=#2BAD00>increases by 25%</color>."
+            }
+          }
+        }
+      }
+    },
+    {
+      "Id": 690481,
+      "ZoneType": 1001,
+      "Zone": {
+        "69048101": {
+          "Name": "Etheric Other - Truvia",
+          "StageNum": 1,
+          "MonsterLevel": 70,
+          "LayerBuff": {
+            "69013003": {
+              "Title": "",
+              "Desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>Anomaly</color> specialty."
+            },
+            "69014805": {
+              "Title": "",
+              "Desc": "· When a Boss enemy is attacked, the attack's Anomaly Buildup Rate <color=#2BAD00>increases by 10%</color>.\n· Each time a Boss enemy enters an <color=#FFFFFF>Attribute Anomaly</color> state, it gains 1 stack of <color=#FFFFFF>Afterglow Mark</color>. When it reaches <color=#2BAD00>3 stacks</color>, all Afterglow Marks are consumed, and the Boss enters the <color=#FFFFFF>Wax Wings</color> state for <color=#2BAD00>30 seconds</color>.\n· While in the <color=#FFFFFF>Wax Wings</color> state, the Boss takes <color=#2BAD00>30% increased Attribute Anomaly DMG</color> and accumulates an additional <color=#2BAD00>5% Daze</color> when entering an <color=#FFFFFF>Attribute Anomaly</color> state, but no longer gains <color=#FFFFFF>Afterglow Marks</color>.\n· When the Boss is Stunned, it immediately enters the <color=#FFFFFF>Wax Wings</color> state. If it is already in the Wax Wings state, the duration is reset."
+            },
+            "69014806": {
+              "Title": "",
+              "Desc": "· Each successful <Term:2000004>Chain Parry</Term> against an enemy attack grants an additional <color=#FFAF2C>1,000 Performance Points</color>;\n· After an enemy deploys a Spatial Barrier, each successful stomp on a golden area that triggers a Defensive Assist grants an additional <color=#FFAF2C>1,500 Performance Points</color>; up to 5,000 Performance Points can be earned this way."
+            }
+          },
+          "LayerRoom": {
+            "690481011": {
+              "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HollowVenger.png",
+              "MonsterList": {
+                "31734": {
+                  "Id": 40012,
+                  "Name": "Etheric Other - Truvia",
+                  "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowVenger.png",
+                  "Element": {
+                    "Ice": -1,
+                    "Fire": 1,
+                    "Electric": 0,
+                    "Ether": 0,
+                    "Physical": 0,
+                    "Wind": 0
+                  },
+                  "Stats": {
+                    "Hp": 30270529.44,
+                    "Attack": 3286.6909090909094,
+                    "Defence": 952.8000000000001,
+                    "Stun": 20430.9,
+                    "AttributeInfliction": 10
+                  }
+                }
+              },
+              "MonsterWeakness": { "201": "Fire" },
+              "MonsterResistance": { "202": "Ice" },
+              "WavesNum": 1
+            }
+          },
+          "GoalType": 2,
+          "SRankGoal": 20000,
+          "ARankGoal": 14000,
+          "BRankGoal": 6000,
+          "SelectableBuff": {
+            "69014801": {
+              "Title": "Blazing Descent",
+              "Desc": "· If there are 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents in your squad, the whole squad's Anomaly Proficiency <color=#2BAD00>increases by 20/50</color> respectively.\n· When an <color=#FFFFFF>Anomaly</color> specialty Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, Attribute Anomaly DMG dealt by the whole squad <color=#2BAD00>increases by 20%</color>, and <color=#FF5521>Fire</color> Attribute Anomaly DMG <color=#2BAD00>increases by 10%</color> for 15s; repeated triggers reset the duration."
+            },
+            "69014802": {
+              "Title": "Radiant Sky",
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric RES</color> and <color=#FE437E>Ether RES</color> for 15s; repeated triggers reset the duration."
+            },
+            "69014803": {
+              "Title": "Perfect Rhythm",
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 15%</color>. Upon hitting a Stunned enemy, their Stun recovery Speed <color=#2BAD00>reduces by 10%</color> for 15s; repeated triggers reset the duration.\n· Attribute Anomaly DMG dealt by Agents <color=#2BAD00>increases by 15%</color>. Against Stunned enemies, Attribute Anomaly DMG dealt additionally <color=#2BAD00>increases by 25%</color>."
+            }
+          }
+        },
+        "69048102": {
+          "Name": "Unknown Corruption Complex",
+          "StageNum": 2,
+          "MonsterLevel": 70,
+          "LayerBuff": {
+            "69010305": {
+              "Title": "",
+              "Desc": "· When dealing sufficient DMG to the boss enemy's legs, Impaired will be triggered. <color=#FFAF2C>Upon successfully breaking the boss enemy's legs</color>, the Agent restores <color=#FFAF2C>1,000 Decibels</color>, and the boss gains 1 stack of <color=#FFFFFF>Disintegration</color> for 20 seconds, up to a maximum of 4 stacks. When the Agent's attacks hit an enemy, for each stack of <color=#FFFFFF>Disintegration</color> the target has, CRIT DMG is <color=#FFAF2C>increased by 25%</color>."
+            },
+            "69010306": { "Title": "", "Desc": "" },
+            "69010307": {
+              "Title": "",
+              "Desc": "· Successfully <color=#FFAF2C>impairing an enemy</color> grants <color=#FFAF2C>800 Performance Points</color>. A maximum of 5,000 Performance Points can be obtained."
+            }
+          },
+          "LayerRoom": {
+            "690481021": {
+              "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_ComplexCorrupted.png",
+              "MonsterList": {
+                "11414": {
+                  "Id": 30009,
+                  "Name": "Unknown Corruption Complex",
+                  "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_ComplexCorrupted.png",
+                  "Element": {
+                    "Ice": 0,
+                    "Fire": 0,
+                    "Electric": 1,
+                    "Ether": 1,
+                    "Physical": 0,
+                    "Wind": 0
+                  },
+                  "Stats": {
+                    "Hp": 26639351.279999997,
+                    "Attack": 2738.909090909091,
+                    "Defence": 952.8000000000001,
+                    "Stun": 16894.15,
+                    "AttributeInfliction": 10
+                  }
+                }
+              },
+              "MonsterWeakness": { "203": "Electric", "205": "Ether" },
+              "MonsterResistance": {},
+              "WavesNum": 1
+            }
+          },
+          "GoalType": 2,
+          "SRankGoal": 20000,
+          "ARankGoal": 14000,
+          "BRankGoal": 6000,
+          "SelectableBuff": {
+            "69014801": {
+              "Title": "Blazing Descent",
+              "Desc": "· If there are 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents in your squad, the whole squad's Anomaly Proficiency <color=#2BAD00>increases by 20/50</color> respectively.\n· When an <color=#FFFFFF>Anomaly</color> specialty Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, Attribute Anomaly DMG dealt by the whole squad <color=#2BAD00>increases by 20%</color>, and <color=#FF5521>Fire</color> Attribute Anomaly DMG <color=#2BAD00>increases by 10%</color> for 15s; repeated triggers reset the duration."
+            },
+            "69014802": {
+              "Title": "Radiant Sky",
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric RES</color> and <color=#FE437E>Ether RES</color> for 15s; repeated triggers reset the duration."
+            },
+            "69014803": {
+              "Title": "Perfect Rhythm",
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 15%</color>. Upon hitting a Stunned enemy, their Stun recovery Speed <color=#2BAD00>reduces by 10%</color> for 15s; repeated triggers reset the duration.\n· Attribute Anomaly DMG dealt by Agents <color=#2BAD00>increases by 15%</color>. Against Stunned enemies, Attribute Anomaly DMG dealt additionally <color=#2BAD00>increases by 25%</color>."
+            }
+          }
+        },
+        "69048103": {
+          "Name": "Discordant Solo - Vesper",
+          "StageNum": 3,
+          "MonsterLevel": 70,
+          "LayerBuff": {
+            "69013003": {
+              "Title": "",
+              "Desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>Anomaly</color> specialty."
+            },
+            "69013103": {
+              "Title": "",
+              "Desc": "· Agent Anomaly Buildup Rate <color=#FFAF2C>increases by 15%</color>, Anomaly DMG dealt to Discordant Solo <color=#FFAF2C>increases by 30%</color>, when Agents are in Ether Veil during combat, Discordant Solo's Stun DMG Multiplier <color=#FFAF2C>increases by 30%</color>."
+            },
+            "69013104": {
+              "Title": "",
+              "Desc": "During a <color=#FFAF2C>Control Skill</color>, every successful counter of a Boss attack grants <color=#FFAF2C>350 Performance Points</color>. A <color=#FFAF2C>Shutdown</color> of the Boss's <color=#FFAF2C>Control Skill</color> or counter of the final strike of certain skills inflicts on the Boss the <color=#FFAF2C>Impaired</color> effect and grants <color=#FFAF2C>750 Performance Points</color>. During the <Term:2000003></Term>, when triggering <color=#FFAF2C>Shutdown</color> via <color=#FFAF2C>Counter Assists</color>, obtain the remaining Performance Points available from the current <color=#FFAF2C>Control Skill</color>. Maximum obtainable Performance Points: 5,000."
+            }
+          },
+          "LayerRoom": {
+            "690481031": {
+              "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Vesper.png",
+              "MonsterList": {
+                "31451": {
+                  "Id": 40001,
+                  "Name": "Discordant Solo - Vesper",
+                  "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Vesper.png",
+                  "Element": {
+                    "Ice": -1,
+                    "Fire": -1,
+                    "Electric": 0,
+                    "Ether": 1,
+                    "Physical": 0,
+                    "Wind": 1
+                  },
+                  "Stats": {
+                    "Hp": 39406941.449999996,
+                    "Attack": 2967.1515151515155,
+                    "Defence": 476.40000000000003,
+                    "Stun": 19977.350000000002,
+                    "AttributeInfliction": 10
+                  }
+                }
+              },
+              "MonsterWeakness": { "204": "Wind", "205": "Ether" },
+              "MonsterResistance": { "201": "Fire", "202": "Ice" },
+              "WavesNum": 1
+            }
+          },
+          "GoalType": 2,
+          "SRankGoal": 20000,
+          "ARankGoal": 14000,
+          "BRankGoal": 6000,
+          "SelectableBuff": {
+            "69014801": {
+              "Title": "Blazing Descent",
+              "Desc": "· If there are 2/3 <color=#FFFFFF>Anomaly</color> specialty Agents in your squad, the whole squad's Anomaly Proficiency <color=#2BAD00>increases by 20/50</color> respectively.\n· When an <color=#FFFFFF>Anomaly</color> specialty Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, Attribute Anomaly DMG dealt by the whole squad <color=#2BAD00>increases by 20%</color>, and <color=#FF5521>Fire</color> Attribute Anomaly DMG <color=#2BAD00>increases by 10%</color> for 15s; repeated triggers reset the duration."
+            },
+            "69014802": {
+              "Title": "Radiant Sky",
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric RES</color> and <color=#FE437E>Ether RES</color> for 15s; repeated triggers reset the duration."
+            },
+            "69014803": {
+              "Title": "Perfect Rhythm",
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 15%</color>. Upon hitting a Stunned enemy, their Stun recovery Speed <color=#2BAD00>reduces by 10%</color> for 15s; repeated triggers reset the duration.\n· Attribute Anomaly DMG dealt by Agents <color=#2BAD00>increases by 15%</color>. Against Stunned enemies, Attribute Anomaly DMG dealt additionally <color=#2BAD00>increases by 25%</color>."
+            }
+          }
+        }
+      }
+    }
+  ],
+  "BeginTime": "2026-10-23 04:00:00",
+  "EndTime": "2026-11-06 03:59:59"
+}

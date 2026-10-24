@@ -1715,9 +1715,9 @@
   },
   "Strategy": [
     "03",
-    "<IconMap:Icon_GeneralBuff_PhysDmg>Physical, on-field DMG dealer",
-    "Boosts DMG dealt with Dodge Counter",
-    "Nimble with high mobility"
+    "<IconMap:Icon_GeneralBuff_PhysDmg>Physical, <IconMap:Icon_AvatarClass_Attack> Attack on-field DMG dealer",
+    "Use Dodge Counters to attack enemies in a large area",
+    "Adept at dashing around and dealing quick DMG"
   ],
   "Potential": [102100, 102101, 102102, 102103, 102104, 102105],
   "PotentialDetail": {

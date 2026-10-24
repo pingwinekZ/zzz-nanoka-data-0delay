@@ -443,6 +443,18 @@
     "CHS": "血髓秘匣",
     "JA": "ブラッドボックス"
   },
+  "13022": {
+    "icon": "Weapon_A_Common_22",
+    "rank": 3,
+    "type": 7,
+    "EN": "Candlelit Scheme",
+    "atk": 356,
+    "desc": "How could a pumpkin this cute possibly scare anyone?!",
+    "sub": "DEF",
+    "KO": "촛불 트릭",
+    "CHS": "烛光诡计",
+    "JA": "キャンドル・トリック"
+  },
   "13101": {
     "icon": "Weapon_A_1011",
     "rank": 3,
@@ -1198,5 +1210,29 @@
     "KO": "진홍달의 은관",
     "CHS": "绯月银棺",
     "JA": "緋月の銀棺"
+  },
+  "14163": {
+    "icon": "Weapon_S_1631",
+    "rank": 4,
+    "type": 1,
+    "EN": "Incarcerating Grip",
+    "atk": 713,
+    "desc": "Grasping evil in his grip, crushing decay beneath the fingertips.",
+    "sub": "CRIT Rate",
+    "KO": "금단의 감옥",
+    "CHS": "禁罪囚笼",
+    "JA": "罪捕らえる牢獄"
+  },
+  "14164": {
+    "icon": "Weapon_S_1641",
+    "rank": 4,
+    "type": 3,
+    "EN": "Plume of Rebirth",
+    "atk": 713,
+    "desc": "If life is as fleeting as morning dew, then hold nothing back.",
+    "sub": "Anomaly Mastery",
+    "KO": "열반의 첫 깃",
+    "CHS": "涅槃初翎",
+    "JA": "転生の炎翼"
   }
 }
