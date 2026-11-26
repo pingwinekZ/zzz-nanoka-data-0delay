@@ -1866,5 +1866,6 @@
     "Can additionally boost the whole squad's DMG through <Term:3000010>Contamination</Term>"
   ],
   "Potential": [],
-  "PotentialDetail": {}
+  "PotentialDetail": {},
+  "Live2D": "UISpine_Pryce"
 }

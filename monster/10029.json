@@ -377,7 +377,7 @@
     "41101": {
       "Id": 41101,
       "CodeName": "Monster_BeholderEngine_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/IconRoleGeneral.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/IconRoleGeneral.png",
       "Tag": ["Mech", "Demote", "Small"],
       "Type": "Monster",
       "Element": {
@@ -501,7 +501,7 @@
     "41102": {
       "Id": 41102,
       "CodeName": "Monster_BeholderEngine_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/IconRoleGeneral.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/IconRoleGeneral.png",
       "Tag": ["Mech", "Demote", "Small"],
       "Type": "Monster",
       "Element": {

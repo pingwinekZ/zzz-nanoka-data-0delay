@@ -1578,7 +1578,7 @@
           "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1391502": {
         "Level": 2,
@@ -1592,7 +1592,7 @@
           "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1391503": {
         "Level": 3,
@@ -1606,7 +1606,7 @@
           "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1391504": {
         "Level": 4,
@@ -1620,7 +1620,7 @@
           "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1391505": {
         "Level": 5,
@@ -1634,7 +1634,7 @@
           "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1391506": {
         "Level": 6,
@@ -1648,7 +1648,7 @@
           "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1391507": {
         "Level": 7,
@@ -1662,7 +1662,105 @@
           "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
+      },
+      "1391508": {
+        "Level": 1,
+        "Id": 1391508,
+        "Name": [
+          "Core Passive: Fu-rocious Might",
+          "Additional Ability: Aura of Authority"
+        ],
+        "Desc": [
+          "When Ju Fufu's initial ATK is greater than 2,800, every 100 initial ATK above that threshold increases her Impact by 3.4, up to a maximum additional increase of 20.\nWhen Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <color=#FFFFFF>Might</color> upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 <color=#FFFFFF>Might</color>, and Ju Fufu is not the currently active character, Ju Fufu will launch <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> centered around the target enemy. Upon activation, all squad members gain the <color=#FFFFFF>Tiger's Roar</color> effect: CRIT DMG increases by <color=#2BAD00>10%</color>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the <color=#FFFFFF>Tiger's Roar</color> state, character <color=#FFFFFF>Chain Attack</color>/<color=#FFFFFF>Ultimate</color> DMG increases by <color=#2BAD00>10%/20%</color>.\nThe <color=#FFFFFF>Tiger's Roar</color> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <color=#FFFFFF>Tiger's Roar</color> state, Impact increases by <color=#2BAD00>25</color>.\nWhen Ju Fufu enters combat, if her Energy is below 60, it is instantly restored to 60. In Investigation Zone mode, this effect can trigger only once every 180s.\nWhen any squad member's attack hits a Dazed Boss, Ju Fufu instantly gains 100 Might. This effect can trigger only once every 20s.\nWhen <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> hits a Dazed Boss, 4 Momentum is refunded.",
+          "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels.\nWhen a character in the Tiger's Roar state hits an enemy with an attack, the enemy's Stun DMG Multiplier is increased by 20%. This effect is removed when the Stun ends."
+        ],
+        "ExtraProperty": {},
+        "Potential": [139100, 139101, 139102, 139103, 139104, 139105]
+      },
+      "1391509": {
+        "Level": 2,
+        "Id": 1391509,
+        "Name": [
+          "Core Passive: Fu-rocious Might",
+          "Additional Ability: Aura of Authority"
+        ],
+        "Desc": [
+          "When Ju Fufu's initial ATK is greater than 2,800, every 100 initial ATK above that threshold increases her Impact by 3.4, up to a maximum additional increase of 20.\nWhen Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <color=#FFFFFF>Might</color> upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 <color=#FFFFFF>Might</color>, and Ju Fufu is not the currently active character, Ju Fufu will launch <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> centered around the target enemy. Upon activation, all squad members gain the <color=#FFFFFF>Tiger's Roar</color> effect: CRIT DMG increases by <color=#2BAD00>11.7%</color>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the <color=#FFFFFF>Tiger's Roar</color> state, character <color=#FFFFFF>Chain Attack</color>/<color=#FFFFFF>Ultimate</color> DMG increases by <color=#2BAD00>11.7%/23.3%</color>.\nThe <color=#FFFFFF>Tiger's Roar</color> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <color=#FFFFFF>Tiger's Roar</color> state, Impact increases by <color=#2BAD00>29.2</color>.\nWhen Ju Fufu enters combat, if her Energy is below 60, it is instantly restored to 60. In Investigation Zone mode, this effect can trigger only once every 180s.\nWhen any squad member's attack hits a Dazed Boss, Ju Fufu instantly gains 100 Might. This effect can trigger only once every 20s.\nWhen <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> hits a Dazed Boss, 4 Momentum is refunded.",
+          "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels.\nWhen a character in the Tiger's Roar state hits an enemy with an attack, the enemy's Stun DMG Multiplier is increased by 20%. This effect is removed when the Stun ends."
+        ],
+        "ExtraProperty": {},
+        "Potential": [139100, 139101, 139102, 139103, 139104, 139105]
+      },
+      "1391510": {
+        "Level": 3,
+        "Id": 1391510,
+        "Name": [
+          "Core Passive: Fu-rocious Might",
+          "Additional Ability: Aura of Authority"
+        ],
+        "Desc": [
+          "When Ju Fufu's initial ATK is above 2,800, every 100 initial ATK beyond that increases her Impact by 3.4, up to a maximum additional increase of 20.\nWhen Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <color=#FFFFFF>Might</color> upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 <color=#FFFFFF>Might</color>, and Ju Fufu is not the currently active character, Ju Fufu will launch <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> centered around the target enemy. Upon activation, all squad members gain the <color=#FFFFFF>Tiger's Roar</color> effect: CRIT DMG increases by <color=#2BAD00>13.3%</color>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the <color=#FFFFFF>Tiger's Roar</color> state, character <color=#FFFFFF>Chain Attack</color>/<color=#FFFFFF>Ultimate</color> DMG increases by <color=#2BAD00>13.3%/26.7%</color>.\nThe <color=#FFFFFF>Tiger's Roar</color> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <color=#FFFFFF>Tiger's Roar</color> state, Impact increases by <color=#2BAD00>33.3</color>.\nWhen Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s at most.\nWhen any squad member's attack hits a Dazed Boss, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s at most.\nWhen Chain Attack: Suppressing Tiger Cauldron hits a Dazed Boss, 4 Momentum is refunded.",
+          "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels.\nWhen a character in the Tiger's Roar state hits an enemy with an attack, the enemy's Stun DMG Multiplier is increased by 20%. This effect is removed when the Stun ends."
+        ],
+        "ExtraProperty": {},
+        "Potential": [139100, 139101, 139102, 139103, 139104, 139105]
+      },
+      "1391511": {
+        "Level": 4,
+        "Id": 1391511,
+        "Name": [
+          "Core Passive: Fu-rocious Might",
+          "Additional Ability: Aura of Authority"
+        ],
+        "Desc": [
+          "When Ju Fufu's initial ATK is greater than 2,800, every 100 initial ATK above that threshold increases her Impact by 3.4, up to a maximum additional increase of 20.\nWhen Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <color=#FFFFFF>Might</color> upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 <color=#FFFFFF>Might</color>, and Ju Fufu is not the currently active character, Ju Fufu will launch <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> centered around the target enemy. Upon activation, all squad members gain the <color=#FFFFFF>Tiger's Roar</color> effect: CRIT DMG increases by <color=#2BAD00>15%</color>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the <color=#FFFFFF>Tiger's Roar</color> state, character <color=#FFFFFF>Chain Attack</color>/<color=#FFFFFF>Ultimate</color> DMG increases by <color=#2BAD00>15%/30%</color>.\nThe <color=#FFFFFF>Tiger's Roar</color> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <color=#FFFFFF>Tiger's Roar</color> state, Impact increases by <color=#2BAD00>37.5</color>.\nWhen Ju Fufu enters combat, if her Energy is below 60, it is instantly restored to 60. In Investigation Zone mode, this effect can trigger once every 180s at most.\nWhen any squad member's attack hits a Dazed Boss, Ju Fufu instantly gains 100 Might. This effect can trigger once every 20s at most.\nWhen Chain Attack: Suppressing Tiger Cauldron hits a Dazed Boss, 4 Momentum is refunded.",
+          "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels.\nWhen a character in the Tiger's Roar state hits an enemy with an attack, the enemy's Stun DMG Multiplier is increased by 20%. This effect is removed when the Stun ends."
+        ],
+        "ExtraProperty": {},
+        "Potential": [139100, 139101, 139102, 139103, 139104, 139105]
+      },
+      "1391512": {
+        "Level": 5,
+        "Id": 1391512,
+        "Name": [
+          "Core Passive: Fu-rocious Might",
+          "Additional Ability: Aura of Authority"
+        ],
+        "Desc": [
+          "When Ju Fufu's initial ATK is greater than 2,800, every 100 initial ATK above that threshold increases her Impact by 3.4, up to a maximum additional increase of 20.\nWhen Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <color=#FFFFFF>Might</color> upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 <color=#FFFFFF>Might</color>, and Ju Fufu is not the currently active character, Ju Fufu will launch <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> centered around the target enemy. Upon activation, all squad members gain the <color=#FFFFFF>Tiger's Roar</color> effect: CRIT DMG increases by <color=#2BAD00>16.7%</color>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the <color=#FFFFFF>Tiger's Roar</color> state, character <color=#FFFFFF>Chain Attack</color>/<color=#FFFFFF>Ultimate</color> DMG increases by <color=#2BAD00>16.7%/33.3%</color>.\nThe <color=#FFFFFF>Tiger's Roar</color> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <color=#FFFFFF>Tiger's Roar</color> state, Impact increases by <color=#2BAD00>41.7</color>.\nWhen Ju Fufu enters combat, if her Energy is below 60, it is instantly restored to 60. In Investigation Zone mode, this effect can trigger only once every 180s.\nWhen any squad member's attack hits a Dazed Boss, Ju Fufu instantly gains 100 Might. This effect can trigger only once every 20s.\nWhen <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> hits a Dazed Boss, 4 Momentum is refunded.",
+          "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels.\nWhen a character in the Tiger's Roar state hits an enemy with an attack, the enemy's Stun DMG Multiplier is increased by 20%. This effect is removed when the Stun ends."
+        ],
+        "ExtraProperty": {},
+        "Potential": [139100, 139101, 139102, 139103, 139104, 139105]
+      },
+      "1391513": {
+        "Level": 6,
+        "Id": 1391513,
+        "Name": [
+          "Core Passive: Fu-rocious Might",
+          "Additional Ability: Aura of Authority"
+        ],
+        "Desc": [
+          "When Ju Fufu's initial ATK is greater than 2,800, every 100 initial ATK above that threshold increases her Impact by 3.4, up to a maximum additional increase of 20.\nWhen Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <color=#FFFFFF>Might</color> upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 <color=#FFFFFF>Might</color>, and Ju Fufu is not the currently active character, Ju Fufu will launch <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> centered around the target enemy. Upon activation, all squad members gain the <color=#FFFFFF>Tiger's Roar</color> effect: CRIT DMG increases by <color=#2BAD00>18.3%</color>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the <color=#FFFFFF>Tiger's Roar</color> state, character <color=#FFFFFF>Chain Attack</color>/<color=#FFFFFF>Ultimate</color> DMG increases by <color=#2BAD00>18.3%/36.7%</color>.\nThe <color=#FFFFFF>Tiger's Roar</color> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <color=#FFFFFF>Tiger's Roar</color> state, Impact increases by <color=#2BAD00>45.8</color>.\nWhen Ju Fufu enters combat, if her Energy is below 60, it is instantly restored to 60. In Investigation Zone mode, this effect can trigger only once every 180s.\nWhen any squad member's attack hits a Dazed Boss, Ju Fufu instantly gains 100 Might. This effect can trigger only once every 20s.\nWhen <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> hits a Dazed Boss, 4 Momentum is refunded.",
+          "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels.\nWhen a character in the Tiger's Roar state hits an enemy with an attack, the enemy's Stun DMG Multiplier is increased by 20%. This effect is removed when the Stun ends."
+        ],
+        "ExtraProperty": {},
+        "Potential": [139100, 139101, 139102, 139103, 139104, 139105]
+      },
+      "1391514": {
+        "Level": 7,
+        "Id": 1391514,
+        "Name": [
+          "Core Passive: Fu-rocious Might",
+          "Additional Ability: Aura of Authority"
+        ],
+        "Desc": [
+          "When Ju Fufu's initial ATK is above 2,800, every 100 initial ATK beyond that increases her Impact by 3.4, up to a maximum additional increase of 20.\nWhen Ju Fufu has yet to use Hu Wei, it will automatically attack enemies and gain <color=#FFFFFF>Might</color> upon hitting them.\nWhen Hu Wei hits an enemy and has at least 100 <color=#FFFFFF>Might</color>, and Ju Fufu is not the currently active character, Ju Fufu will launch <color=#FFFFFF>Chain Attack: Suppressing Tiger Cauldron</color> centered around the target enemy. Upon activation, all squad members gain the <color=#FFFFFF>Tiger's Roar</color> effect: CRIT DMG increases by <color=#2BAD00>20%</color>, and when Ju Fufu's initial ATK is greater than or equal to 2,800, every additional 100 ATK further increases CRIT DMG by 5%, up to a maximum additional increase of 30%.\nWhile in the <color=#FFFFFF>Tiger's Roar</color> state, character <color=#FFFFFF>Chain Attack</color>/<color=#FFFFFF>Ultimate</color> DMG increases by <color=#2BAD00>20%/40%</color>.\nThe <color=#FFFFFF>Tiger's Roar</color> state lasts for 30s. Repeated triggers reset the duration. While Ju Fufu is in the <color=#FFFFFF>Tiger's Roar</color> state, Impact increases by <color=#2BAD00>50</color>.\nWhen Ju Fufu enters combat, if her Energy is below 60, it is immediately restored to 60. In Investigation Zone mode, this effect can trigger once every 180s at most.\nWhen any squad member's attack hits a Dazed Boss, Ju Fufu immediately gains 100 Might. This effect can trigger once every 20s at most.\nWhen Chain Attack: Suppressing Tiger Cauldron hits a Dazed Boss, 4 Momentum is refunded.",
+          "When another character in your squad is an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character:\nThe maximum Decibels for all characters in the squad increases by 1,000. When an <color=#FFFFFF>Attack</color> or <color=#FFFFFF>Rupture</color> character uses an <color=#FFFFFF>Ultimate</color>, that character gains 300 Decibels.\nWhen a character in the Tiger's Roar state hits an enemy with an attack, the enemy's Stun DMG Multiplier is increased by 20%. This effect is removed when the Stun ends."
+        ],
+        "ExtraProperty": {},
+        "Potential": [139100, 139101, 139102, 139103, 139104, 139105]
       }
     },
     "Materials": {
@@ -1753,7 +1851,68 @@
     "Boosts all squad members' CRIT DMG and max Decibels",
     "Restores bonus Decibels for Attack/Rupture Agents"
   ],
-  "Potential": [],
-  "PotentialDetail": {},
+  "Potential": [139100, 139101, 139102, 139103, 139104, 139105],
+  "PotentialDetail": {
+    "139100": {
+      "Id": 139100,
+      "Name": "",
+      "Desc": "",
+      "Image": "Jufufu",
+      "LevelShowName": "Tiger Descends the Mountain I",
+      "Level": 1,
+      "AbilityList": [13911401],
+      "PotentialMaterials": [{ "ItemId": 20139, "Number": 1 }]
+    },
+    "139101": {
+      "Id": 139101,
+      "Name": "Potential Awakening: Righteous Soul",
+      "Desc": "While in [Tiger's Roar], the Character's [Chain Attack]/[Ultimate] final DMG is increased by <color=#2BAD00>3%</color>/<color=#2BAD00>8%</color>; [Basic Attack: Hu Wei] deals <color=#2BAD00>16%</color> more Daze, and [Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei] deals <color=#2BAD00>16%</color> more Daze.",
+      "Image": "Jufufu",
+      "LevelShowName": "Tiger Descends the Mountain II",
+      "Level": 2,
+      "AbilityList": [13911401, 13911501],
+      "PotentialMaterials": [{ "ItemId": 20139, "Number": 1 }]
+    },
+    "139102": {
+      "Id": 139102,
+      "Name": "Potential Awakening: Righteous Soul",
+      "Desc": "While in [Tiger's Roar], the Character's [Chain Attack]/[Ultimate] final DMG is increased by <color=#2BAD00>4.7%</color>/<color=#2BAD00>12%</color>; [Basic Attack: Hu Wei] deals <color=#2BAD00>24%</color> more Daze, and [Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei] deals <color=#2BAD00>24%</color> more Daze.",
+      "Image": "Jufufu",
+      "LevelShowName": "Tiger Descends the Mountain III",
+      "Level": 3,
+      "AbilityList": [13911401, 13911502],
+      "PotentialMaterials": [{ "ItemId": 20139, "Number": 1 }]
+    },
+    "139103": {
+      "Id": 139103,
+      "Name": "Potential Awakening: Righteous Soul",
+      "Desc": "While in [Tiger's Roar], the Character's [Chain Attack]/[Ultimate] final DMG is increased by <color=#2BAD00>6.4%</color>/<color=#2BAD00>16%</color>; [Basic Attack: Hu Wei] deals <color=#2BAD00>32%</color> more Daze, and [Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei] deals <color=#2BAD00>32%</color> more Daze.",
+      "Image": "Jufufu",
+      "LevelShowName": "Tiger Descends the Mountain IV",
+      "Level": 4,
+      "AbilityList": [13911401, 13911503],
+      "PotentialMaterials": [{ "ItemId": 20139, "Number": 1 }]
+    },
+    "139104": {
+      "Id": 139104,
+      "Name": "Potential Awakening: Righteous Soul",
+      "Desc": "While in [Tiger's Roar], the Character's [Chain Attack]/[Ultimate] final DMG is increased by <color=#2BAD00>8.1%</color>/<color=#2BAD00>20%</color>; [Basic Attack: Hu Wei] deals <color=#2BAD00>40%</color> more Daze, and [Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei] deals <color=#2BAD00>40%</color> more Daze.",
+      "Image": "Jufufu",
+      "LevelShowName": "Tiger Descends the Mountain V",
+      "Level": 5,
+      "AbilityList": [13911401, 13911504],
+      "PotentialMaterials": [{ "ItemId": 20139, "Number": 1 }]
+    },
+    "139105": {
+      "Id": 139105,
+      "Name": "Potential Awakening: Righteous Soul",
+      "Desc": "While in [Tiger's Roar], the Character's [Chain Attack]/[Ultimate] final DMG is increased by <color=#2BAD00>10%</color>/<color=#2BAD00>25%</color>; [Basic Attack: Hu Wei] deals <color=#2BAD00>50%</color> more Daze, and [Dash Attack: Tiger Seven Forms - Mountain King's Game - Hu Wei] deals <color=#2BAD00>50%</color> more Daze.",
+      "Image": "Jufufu",
+      "LevelShowName": "Tiger Descends the Mountain VI",
+      "Level": 6,
+      "AbilityList": [13911401, 13911505],
+      "PotentialMaterials": [{ "ItemId": 20139, "Number": 1 }]
+    }
+  },
   "Live2D": "UISpineJufufu"
 }

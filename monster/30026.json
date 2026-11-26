@@ -129,7 +129,7 @@
     "51011": {
       "Id": 51011,
       "CodeName": "Monster_TerrorBird_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_TerrorBird.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_TerrorBird.png",
       "Tag": ["Mech", "Large", "Boss"],
       "Type": "Monster",
       "Element": {
@@ -253,7 +253,7 @@
     "51012": {
       "Id": 51012,
       "CodeName": "Monster_TerrorBird_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_TerrorBird.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_TerrorBird.png",
       "Tag": ["Mech", "Large", "Boss", "EvilBoss"],
       "Type": "Monster",
       "Element": {

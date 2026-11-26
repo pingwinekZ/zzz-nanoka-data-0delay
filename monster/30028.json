@@ -3149,7 +3149,7 @@
     "51021": {
       "Id": 51021,
       "CodeName": "Monster_Bodyguard_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_SecurityOperative.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_SecurityOperative.png",
       "Tag": ["Bios", "Demote", "Small", "Bodyguard", "Bodyguard_Type2"],
       "Type": "Monster",
       "Element": {
@@ -3273,7 +3273,7 @@
     "51022": {
       "Id": 51022,
       "CodeName": "Monster_Bodyguard_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_SecurityOperative.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_SecurityOperative.png",
       "Tag": ["Bios", "Demote", "Small", "Bodyguard", "Bodyguard_Type2"],
       "Type": "Monster",
       "Element": {

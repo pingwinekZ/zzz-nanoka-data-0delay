@@ -377,7 +377,7 @@
     "41111": {
       "Id": 41111,
       "CodeName": "Monster_HeavyStriker_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_HeavyStrikerPro.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_HeavyStrikerPro.png",
       "Tag": ["Mech", "Demote", "Middle", "Elite"],
       "Type": "Monster",
       "Element": {
@@ -501,7 +501,7 @@
     "41112": {
       "Id": 41112,
       "CodeName": "Monster_HeavyStrikerPro_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_HeavyStrikerPro.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_HeavyStrikerPro.png",
       "Tag": ["Mech", "Demote", "Middle", "Elite"],
       "Type": "Monster",
       "Element": {

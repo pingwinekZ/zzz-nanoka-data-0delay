@@ -5,7 +5,7 @@
     "51031": {
       "Id": 51031,
       "CodeName": "Monster_HymnistWar_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_DreamingHymnist.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_DreamingHymnist.png",
       "Tag": ["Bios", "Demote", "Small", "HymnistWar_Type1", "Miasma"],
       "Type": "Monster",
       "Element": {
@@ -129,7 +129,7 @@
     "51032": {
       "Id": 51032,
       "CodeName": "Monster_HymnistWar_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_DreamingHymnist.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_DreamingHymnist.png",
       "Tag": ["Bios", "Demote", "Small", "HymnistWar_Type2", "Miasma"],
       "Type": "Monster",
       "Element": {

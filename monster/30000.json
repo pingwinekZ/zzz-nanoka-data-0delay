@@ -377,7 +377,7 @@
     "41021": {
       "Id": 41021,
       "CodeName": "Monster_DurahanGrey_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Durahan.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Durahan.png",
       "Tag": ["Ether", "Demote", "Middle", "Grey", "Elite"],
       "Type": "Monster",
       "Element": {
@@ -501,7 +501,7 @@
     "41022": {
       "Id": 41022,
       "CodeName": "Monster_DurahanRed_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Durahan.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Durahan.png",
       "Tag": ["Ether", "Demote", "Middle", "Red", "Elite"],
       "Type": "Monster",
       "Element": {

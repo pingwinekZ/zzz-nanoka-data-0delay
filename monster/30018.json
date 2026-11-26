@@ -509,7 +509,7 @@
     "41061": {
       "Id": 41061,
       "CodeName": "Monster_Nassellaria_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Nassellaria.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Nassellaria.png",
       "Tag": ["Ether", "Demote", "Small"],
       "Type": "Monster",
       "Element": {
@@ -633,7 +633,7 @@
     "41062": {
       "Id": 41062,
       "CodeName": "Monster_Nassellaria_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Nassellaria.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Nassellaria.png",
       "Tag": ["Ether", "Demote", "Small"],
       "Type": "Monster",
       "Element": {

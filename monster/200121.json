@@ -253,7 +253,7 @@
     "41071": {
       "Id": 41071,
       "CodeName": "Monster_FrenziedManiac_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_FrenziedManiacPro.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_FrenziedManiacPro.png",
       "Tag": ["Ether", "Demote", "Middle", "Elite"],
       "Type": "Monster",
       "Element": {
@@ -377,7 +377,7 @@
     "41072": {
       "Id": 41072,
       "CodeName": "Monster_FrenziedManiacPro_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_FrenziedManiacPro.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_FrenziedManiacPro.png",
       "Tag": ["Ether", "Demote", "Middle", "Elite"],
       "Type": "Monster",
       "Element": {

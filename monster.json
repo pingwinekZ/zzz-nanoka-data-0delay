@@ -575,6 +575,30 @@
     "CHS": "特战·戍卫猎兵",
     "JA": "特戦・守備猟兵"
   },
+  "10048": {
+    "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_EvolvedHuskron.png",
+    "tag": null,
+    "tag2": null,
+    "rarity": 1,
+    "group": 201,
+    "EN": "Metamorphosed - Huskron",
+    "desc": "...",
+    "KO": "탈피·허스크론",
+    "CHS": "蜕生·赫斯克龙",
+    "JA": "羽化・ハスクロン"
+  },
+  "10049": {
+    "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_EvolvedSpider.png",
+    "tag": null,
+    "tag2": null,
+    "rarity": 1,
+    "group": 201,
+    "EN": "Metamorphosed - Blastcrawler",
+    "desc": "...",
+    "KO": "탈피·블라스트크롤러",
+    "CHS": "蜕生·雷蛛",
+    "JA": "羽化・ブラストスパイダー"
+  },
   "19999": {
     "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/CardResources/Unknown.png",
     "tag": null,
@@ -1739,6 +1763,42 @@
     "CHS": "蜕生·特佩什",
     "JA": "羽化・ツェペシュ"
   },
+  "30057": {
+    "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowHereticsII.png",
+    "tag": null,
+    "tag2": null,
+    "rarity": 3,
+    "group": 201,
+    "EN": "复写体·僭越者",
+    "desc": "...",
+    "KO": "复写体·僭越者",
+    "CHS": "复写体·僭越者",
+    "JA": "复写体·僭越者"
+  },
+  "30058": {
+    "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_Outlander.png",
+    "tag": null,
+    "tag2": null,
+    "rarity": 3,
+    "group": 290,
+    "EN": "Prophet",
+    "desc": "...",
+    "KO": "「예언자」",
+    "CHS": "「预言家」",
+    "JA": "「予言者」"
+  },
+  "30059": {
+    "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_Outlander_Slime.png",
+    "tag": null,
+    "tag2": null,
+    "rarity": 3,
+    "group": 201,
+    "EN": "Doppelganger - Kafka",
+    "desc": "...",
+    "KO": "도플갱어·카프카",
+    "CHS": "多佩冈亚·卡芙卡",
+    "JA": "ドッペルゲンガー・カフカ"
+  },
   "35001": {
     "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_Nineveh.png",
     "tag": null,
@@ -1913,11 +1973,23 @@
     "tag2": null,
     "rarity": 4,
     "group": 201,
-    "EN": "Etheric Other - Truvia",
+    "EN": "僭越者",
     "desc": "A hollow shell filled with hatred and paranoia. A sinner whose soul was crushed beneath the weight of a twisted past. A fanatic who lost her god. She burns everything in her path with ambitions born from wrongdoing — yet she herself was reduced to ash long before any of it.\nArmed with an Etheric Other sourced from Helios Academy, Blasphemer seized tremendous power, crafted singularity leakages, and entangled herself in every conspiracy surrounding Roscaelifer. Shackled by obsessions rooted in the past, she claimed the top floor of the Airspace Control Tower as her stage — lying in wait for an \"old friend,\" and for one final reckoning.\n\nChasing the sun, yet long since swallowed by shadow. When the wings are weighed down by too many sins and delusions, the only place they can carry you is not the sky — but the hopeless fires of damnation.\n\n\"The type of enemy I hate the most — heads full of grand grudges and ideals, and in the name of their own self-deceiving obsessions, they commit nothing but unforgivable sins.\"",
-    "KO": "에테르 이형체·트루비아",
-    "CHS": "以太异体·特里薇亚",
-    "JA": "エーテル特異体・トリヴィア"
+    "KO": "僭越者",
+    "CHS": "僭越者",
+    "JA": "僭越者"
+  },
+  "40013": {
+    "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Transgressor.png",
+    "tag": null,
+    "tag2": null,
+    "rarity": 4,
+    "group": 201,
+    "EN": "Newborn Chain",
+    "desc": "...",
+    "KO": "재탄생의 매듭",
+    "CHS": "新生之结",
+    "JA": "再誕の結"
   },
   "40014": {
     "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HoloGirReborn.png",
@@ -1966,6 +2038,30 @@
     "KO": "융합·헤이토",
     "CHS": "异构·赫由托",
     "JA": "異性体・ハイヨト"
+  },
+  "40018": {
+    "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Larval_EX.png",
+    "tag": null,
+    "tag2": null,
+    "rarity": 4,
+    "group": 201,
+    "EN": "Integrated - Kusarikku",
+    "desc": "...",
+    "KO": "융합·쿠사리쿠",
+    "CHS": "异构·库萨里库",
+    "JA": "異性体・クサリク"
+  },
+  "40019": {
+    "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Usurper.png",
+    "tag": null,
+    "tag2": null,
+    "rarity": 4,
+    "group": 201,
+    "EN": "Incomplete Chain",
+    "desc": "...",
+    "KO": "이루지 못한 매듭",
+    "CHS": "未成之结",
+    "JA": "未成の結"
   },
   "100001": {
     "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_ClaymoreGreyPro.png",

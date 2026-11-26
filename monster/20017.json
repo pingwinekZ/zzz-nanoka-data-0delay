@@ -253,7 +253,7 @@
     "51041": {
       "Id": 51041,
       "CodeName": "Monster_ThugBulkyEnforcer_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_ThugBulkyEnforcer.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_ThugBulkyEnforcer.png",
       "Tag": ["Bios", "Demote", "Middle", "Elite"],
       "Type": "Monster",
       "Element": {
@@ -377,7 +377,7 @@
     "51042": {
       "Id": 51042,
       "CodeName": "Monster_ThugBulkyEnforcer_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_ThugBulkyEnforcer.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_ThugBulkyEnforcer.png",
       "Tag": ["Bios", "Demote", "Middle", "Elite"],
       "Type": "Monster",
       "Element": {

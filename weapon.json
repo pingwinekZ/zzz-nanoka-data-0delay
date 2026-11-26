@@ -1187,6 +1187,18 @@
     "CHS": "骁骑礼赞",
     "JA": "栄光の騎士道"
   },
+  "14160": {
+    "icon": "Weapon_S_1601",
+    "rank": 4,
+    "type": 7,
+    "EN": "Dragonfire Mirage",
+    "atk": 446,
+    "desc": "...",
+    "sub": "DEF",
+    "KO": "몽환의 흑염",
+    "CHS": "蜃炎梦火",
+    "JA": "夢幻の黒炎"
+  },
   "14161": {
     "icon": "Weapon_S_1611",
     "rank": 4,
@@ -1234,5 +1246,29 @@
     "KO": "열반의 첫 깃",
     "CHS": "涅槃初翎",
     "JA": "転生の炎翼"
+  },
+  "14165": {
+    "icon": "Weapon_S_1651",
+    "rank": 4,
+    "type": 3,
+    "EN": "Requiem Araneae",
+    "atk": 713,
+    "desc": "...",
+    "sub": "Energy Regen",
+    "KO": "거미가 남긴 악장",
+    "CHS": "蛛蜕遗歌",
+    "JA": "蜘蛛の遺せる楽章"
+  },
+  "14166": {
+    "icon": "Weapon_S_1661",
+    "rank": 4,
+    "type": 5,
+    "EN": "Iridescent Starsong",
+    "atk": 713,
+    "desc": "...",
+    "sub": "HP",
+    "KO": "은하의 운율",
+    "CHS": "星韵流彩",
+    "JA": "流麗なる星々の歌"
   }
 }

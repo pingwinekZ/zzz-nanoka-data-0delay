@@ -2195,5 +2195,6 @@
     "Can deal massive <Term:3000015>Laceration DMG</Term>"
   ],
   "Potential": [],
-  "PotentialDetail": {}
+  "PotentialDetail": {},
+  "Live2D": "UISpine_Claret"
 }

@@ -377,7 +377,7 @@
     "41011": {
       "Id": 41011,
       "CodeName": "Monster_ClaymoreGrey_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_ClaymoreGrey.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_ClaymoreGrey.png",
       "Tag": ["Ether", "Demote", "Small", "Grey"],
       "Type": "Monster",
       "Element": {
@@ -501,7 +501,7 @@
     "41012": {
       "Id": 41012,
       "CodeName": "Monster_ClaymoreRed_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_ClaymoreGrey.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_ClaymoreGrey.png",
       "Tag": ["Ether", "Demote", "Small", "Red"],
       "Type": "Monster",
       "Element": {

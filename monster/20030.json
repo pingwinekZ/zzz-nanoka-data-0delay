@@ -253,7 +253,7 @@
     "41091": {
       "Id": 41091,
       "CodeName": "Monster_LAAndroid_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_RagingGuy.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_RagingGuy.png",
       "Tag": ["Mech", "Demote", "Middle", "Elite"],
       "Type": "Monster",
       "Element": {
@@ -377,7 +377,7 @@
     "41092": {
       "Id": 41092,
       "CodeName": "Monster_LAAndroid_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_RagingGuy.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_RagingGuy.png",
       "Tag": ["Mech", "Demote", "Middle", "Elite"],
       "Type": "Monster",
       "Element": {

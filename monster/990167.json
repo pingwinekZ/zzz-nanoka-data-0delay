@@ -5,7 +5,7 @@
     "51051": {
       "Id": 51051,
       "CodeName": "Monster_FlameCantor_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_FlameDreamer.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_FlameDreamer.png",
       "Tag": ["Bios", "Demote", "Middle", "Miasma", "Elite"],
       "Type": "Monster",
       "Element": {
@@ -129,7 +129,7 @@
     "51052": {
       "Id": 51052,
       "CodeName": "Monster_FlameDreamer_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_FlameDreamer.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_FlameDreamer.png",
       "Tag": ["Bios", "Demote", "Middle", "Miasma", "Elite"],
       "Type": "Monster",
       "Element": {

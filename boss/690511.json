@@ -1,0 +1,481 @@
+{
+  "Id": 690511,
+  "Name": "Trial",
+  "Priority": 9,
+  "BossAdjust": {
+    "1001": { "Hp": 1200, "Atk": -5000, "Points": 1000 },
+    "1002": { "Hp": 1200, "Atk": -3000, "Points": 1000 },
+    "1003": { "Hp": 1200, "Atk": -3000, "Points": 1000 },
+    "1004": { "Hp": 1200, "Atk": -3000, "Points": 1000 },
+    "1005": { "Hp": 1700, "Atk": -2500, "Points": 1200 },
+    "1006": { "Hp": 1700, "Atk": -2500, "Points": 1200 },
+    "1007": { "Hp": 1700, "Atk": -2000, "Points": 1200 },
+    "1008": { "Hp": 1700, "Atk": -2000, "Points": 1200 },
+    "1009": { "Hp": 2200, "Atk": -1000, "Points": 1800 },
+    "1010": { "Hp": 2200, "Atk": 0, "Points": 1800 },
+    "1011": { "Hp": 2200, "Atk": 800, "Points": 1800 },
+    "1012": { "Hp": 2200, "Atk": 1500, "Points": 1800 },
+    "1013": { "Hp": 2500, "Atk": 2000, "Points": 2400 },
+    "1014": { "Hp": 2500, "Atk": 2000, "Points": 2400 },
+    "1015": { "Hp": 2500, "Atk": 2000, "Points": 2400 },
+    "1016": { "Hp": 2500, "Atk": 2000, "Points": 2400 },
+    "1017": { "Hp": 3000, "Atk": 2500, "Points": 2600 },
+    "1018": { "Hp": 3000, "Atk": 2500, "Points": 2600 },
+    "1019": { "Hp": 3000, "Atk": 2500, "Points": 2600 },
+    "1020": { "Hp": 3000, "Atk": 2500, "Points": 2600 },
+    "1021": { "Hp": 5000, "Atk": 2500, "Points": 2600 },
+    "1022": { "Hp": 5000, "Atk": 2500, "Points": 2600 },
+    "1023": { "Hp": 5000, "Atk": 2500, "Points": 2600 },
+    "1024": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1025": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1026": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1027": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1028": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1029": { "Hp": 5000, "Atk": 2500, "Points": 2700 },
+    "1301": { "Hp": 3600, "Atk": 0, "Points": 750 },
+    "1302": { "Hp": 3600, "Atk": 0, "Points": 750 },
+    "1303": { "Hp": 3600, "Atk": 0, "Points": 750 },
+    "1304": { "Hp": 3600, "Atk": 0, "Points": 750 },
+    "1305": { "Hp": 3600, "Atk": 1300, "Points": 1000 },
+    "1306": { "Hp": 3600, "Atk": 1300, "Points": 1000 },
+    "1307": { "Hp": 3600, "Atk": 1300, "Points": 1000 },
+    "1308": { "Hp": 3600, "Atk": 1300, "Points": 1000 },
+    "1309": { "Hp": 3600, "Atk": 1500, "Points": 1500 },
+    "1310": { "Hp": 3600, "Atk": 1500, "Points": 1500 },
+    "1311": { "Hp": 6000, "Atk": 1500, "Points": 3500 },
+    "1312": { "Hp": 6000, "Atk": 1500, "Points": 3500 },
+    "1313": { "Hp": 6000, "Atk": 2000, "Points": 3500 },
+    "1314": { "Hp": 6000, "Atk": 2000, "Points": 3500 },
+    "1315": { "Hp": 8000, "Atk": 2000, "Points": 3500 },
+    "1316": { "Hp": 10000, "Atk": 2000, "Points": 3500 },
+    "1317": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1318": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1319": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1320": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1321": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1322": { "Hp": 10000, "Atk": 2500, "Points": 3500 },
+    "1323": { "Hp": 10000, "Atk": 2500, "Points": 4000 },
+    "1324": { "Hp": 10000, "Atk": 2500, "Points": 4000 },
+    "2001": { "Hp": 5000, "Atk": 8000, "Points": 200 },
+    "2002": { "Hp": 16000, "Atk": 11000, "Points": 200 },
+    "2010": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2011": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2012": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2013": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2014": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2015": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2016": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2017": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2018": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "2019": { "Hp": 2500, "Atk": 0, "Points": 3000 },
+    "3011": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3012": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3013": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3014": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3015": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3016": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3017": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3018": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3019": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3020": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3021": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3022": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3023": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3024": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "3025": { "Hp": 9000, "Atk": 0, "Points": 1500 },
+    "400101": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400102": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400103": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400104": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400105": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400106": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400107": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400108": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400109": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400110": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400201": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400202": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400203": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400204": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400205": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400206": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400207": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400208": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400209": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400210": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400301": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400302": { "Hp": 500, "Atk": 0, "Points": 5000 },
+    "400303": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400304": { "Hp": 750, "Atk": 0, "Points": 7500 },
+    "400305": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400306": { "Hp": 1000, "Atk": 0, "Points": 10000 },
+    "400307": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400308": { "Hp": 1250, "Atk": 0, "Points": 12500 },
+    "400309": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "400310": { "Hp": 1500, "Atk": 0, "Points": 15000 },
+    "401101": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401102": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401103": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401104": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401105": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401106": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401107": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401108": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401109": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401110": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401111": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401112": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401113": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401114": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401115": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401201": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401202": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401203": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401204": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401205": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401206": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401207": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401208": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401209": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401210": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401211": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401212": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401213": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401214": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401215": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401301": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401302": { "Hp": 250, "Atk": 0, "Points": 5000 },
+    "401303": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401304": { "Hp": 375, "Atk": 0, "Points": 7500 },
+    "401305": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401306": { "Hp": 500, "Atk": 0, "Points": 10000 },
+    "401307": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401308": { "Hp": 625, "Atk": 0, "Points": 12500 },
+    "401309": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401310": { "Hp": 750, "Atk": 0, "Points": 15000 },
+    "401311": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401312": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401313": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401314": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "401315": { "Hp": 1000, "Atk": 0, "Points": 100000 },
+    "900101": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900102": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900103": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900104": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900105": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900106": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900107": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900108": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900109": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900110": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900111": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900112": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900113": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900114": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900115": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900116": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900117": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900118": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900119": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900120": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900121": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900122": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900123": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900124": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900125": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900126": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900127": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900128": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900129": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900130": { "Hp": 3000, "Atk": 0, "Points": 3000 },
+    "900201": { "Hp": 3300, "Atk": 0, "Points": 3300 },
+    "900202": { "Hp": 3300, "Atk": 0, "Points": 3300 },
+    "900203": { "Hp": 3400, "Atk": 0, "Points": 3400 }
+  },
+  "ZoneType": 1002,
+  "Modes": [
+    {
+      "Id": 690512,
+      "ZoneType": 1002,
+      "Zone": {
+        "69051201": {
+          "Name": "Integrated - Kusarikku",
+          "StageNum": 1,
+          "MonsterLevel": 70,
+          "LayerBuff": {
+            "69013005": {
+              "Title": "",
+              "Desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Armorer><color=#FFAF2C>Armorer</color> specialty."
+            },
+            "69014507": {
+              "Title": "",
+              "Desc": "· After Kusarikku activates Corruptive Barrier, use <color=#FFFFFF>Defensive Assist</color> to counter Kusarikku's <Term:2000005></Term> and leave it Impaired to gain <color=#FFAF2C>1000 Performance Points</color>; successfully countering a <Term:2000005></Term> with <color=#FFFFFF>Defensive Assist</color> grants <color=#FFAF2C>700 Performance Points</color>; executing a <color=#FFAF2C>Shutdown</color> on Kusarikku's <Term:2000003></Term> grants <color=#FFAF2C>2000 Performance Points</color>. A maximum of 5000 Performance Points can be obtained."
+            },
+            "69015104": { "Title": "", "Desc": "" },
+            "69015105": {
+              "Title": "",
+              "Desc": "· When an Agent successfully uses Defensive Assist against Kusarikku's <Term:2000005></Term>, 1 stack of Exposed is applied to Kusarikku. When Kusarikku becomes Stunned, 2 stacks of Exposed are applied to it. Each stack of Exposed increases the <color=#FFAF2C>Laceration DMG Kusarikku receives by 5%</color> and increases <color=#FFAF2C>Sharp DMG dealt by the whole squad by 15%</color>. Exposed can stack up to 4 times and lasts <color=#FFAF2C>30</color>s. Repeated triggers reset the duration."
+            }
+          },
+          "LayerRoom": {
+            "690512011": {
+              "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Larval_EX.png",
+              "MonsterList": {
+                "31714": {
+                  "Id": 40018,
+                  "Name": "Integrated - Kusarikku",
+                  "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Larval_EX.png",
+                  "Element": {
+                    "Ice": 0,
+                    "Fire": 0,
+                    "Electric": 0,
+                    "Ether": 0,
+                    "Physical": 0,
+                    "Wind": 0
+                  },
+                  "Stats": {
+                    "Hp": 38858029.74,
+                    "Attack": 3286.6909090909094,
+                    "Defence": 952.8000000000001,
+                    "Stun": 19006.8,
+                    "AttributeInfliction": 10
+                  }
+                }
+              },
+              "MonsterWeakness": { "201": "Fire" },
+              "MonsterResistance": {},
+              "WavesNum": 1
+            }
+          },
+          "GoalType": 2,
+          "SRankGoal": 30000,
+          "ARankGoal": 20000,
+          "BRankGoal": 10000,
+          "SelectableBuff": {
+            "69015101": {
+              "Title": "Temper",
+              "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 7.5%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 35%</color>.\n· When an Agent triggers a critical hit, Laceration DMG <color=#2BAD00>increases by 10%</color> for 5s. Repeated triggers reset the duration."
+            },
+            "69015102": {
+              "Title": "Encircle",
+              "Desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents' ATK <color=#2BAD00>increases by 15%</color>, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> <color=#2BAD00>increase by 30%</color>.\n· <color=#FFFFFF>Anomaly</color> specialty Agents' <color=#FFFFFF>Disorder</color> DMG <color=#2BAD00>increases by 35%</color>, and their <color=#FFFFFF>Abloom</color> DMG <color=#2BAD00>increases by 20%</color>."
+            },
+            "69015103": {
+              "Title": "Blazing Oblivion",
+              "Desc": "· Agent <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 20%</color>, and <color=#FF5521>Fire Anomaly Buildup Rate</color> <color=#2BAD00>increases by 10%</color>.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad's Attribute Anomaly DMG <color=#2BAD00>increases by 20%</color> for 15s. Repeated triggers reset the duration."
+            }
+          }
+        }
+      }
+    },
+    {
+      "Id": 690511,
+      "ZoneType": 1001,
+      "Zone": {
+        "69051101": {
+          "Name": "新生之结·？？？",
+          "StageNum": 1,
+          "MonsterLevel": 70,
+          "LayerBuff": {
+            "69013005": {
+              "Title": "",
+              "Desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Armorer><color=#FFAF2C>Armorer</color> specialty."
+            },
+            "69015107": {
+              "Title": "",
+              "Desc": "· Parrying and breaking a Boss's enhanced part or stunning its clone grants 1 stack of Fracture Core. Each stack increases the Boss's <color=#2BAD00>Stun DMG Multiplier by 10%</color> and grants the whole squad <color=#2BAD00>15% bonus Sharp DMG</color>. 2 stacks max.\nThe Boss takes <color=#2BAD00>40% less Anomaly DMG</color>."
+            },
+            "69015108": {
+              "Title": "",
+              "Desc": "· Successfully <color=#FFAF2C>stunning a split cline</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Performing <color=#FFAF2C>Shutdown</color> on a Boss's <color=#FFAF2C>Control Skill</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Successfully <color=#FFAF2C>breaking a Creator's Ritual Sword$$</color> grants <color=#FFAF2C>1500 Performance Points</color>, up to a maximum of 5000 Performance Points."
+            }
+          },
+          "LayerRoom": {
+            "690511011": {
+              "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Transgressor.png",
+              "MonsterList": {
+                "31821": {
+                  "Id": 40013,
+                  "Name": "Newborn Chain",
+                  "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Transgressor.png",
+                  "Element": {
+                    "Ice": -1,
+                    "Fire": 1,
+                    "Electric": 0,
+                    "Ether": 0,
+                    "Physical": 0,
+                    "Wind": 0
+                  },
+                  "Stats": {
+                    "Hp": 40958463.779999994,
+                    "Attack": 3925.769696969697,
+                    "Defence": 952.8000000000001,
+                    "Stun": 19006.8,
+                    "AttributeInfliction": 10
+                  }
+                }
+              },
+              "MonsterWeakness": { "201": "Fire" },
+              "MonsterResistance": { "202": "Ice" },
+              "WavesNum": 1
+            }
+          },
+          "GoalType": 2,
+          "SRankGoal": 20000,
+          "ARankGoal": 14000,
+          "BRankGoal": 6000,
+          "SelectableBuff": {
+            "69015101": {
+              "Title": "Temper",
+              "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 7.5%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 35%</color>.\n· When an Agent triggers a critical hit, Laceration DMG <color=#2BAD00>increases by 10%</color> for 5s. Repeated triggers reset the duration."
+            },
+            "69015102": {
+              "Title": "Encircle",
+              "Desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents' ATK <color=#2BAD00>increases by 15%</color>, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> <color=#2BAD00>increase by 30%</color>.\n· <color=#FFFFFF>Anomaly</color> specialty Agents' <color=#FFFFFF>Disorder</color> DMG <color=#2BAD00>increases by 35%</color>, and their <color=#FFFFFF>Abloom</color> DMG <color=#2BAD00>increases by 20%</color>."
+            },
+            "69015103": {
+              "Title": "Blazing Oblivion",
+              "Desc": "· Agent <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 20%</color>, and <color=#FF5521>Fire Anomaly Buildup Rate</color> <color=#2BAD00>increases by 10%</color>.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad's Attribute Anomaly DMG <color=#2BAD00>increases by 20%</color> for 15s. Repeated triggers reset the duration."
+            }
+          }
+        },
+        "69051102": {
+          "Name": "Phaethon of the Scorched Horizon",
+          "StageNum": 2,
+          "MonsterLevel": 70,
+          "LayerBuff": {
+            "69013003": {
+              "Title": "",
+              "Desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>Anomaly</color> specialty."
+            },
+            "69013601": {
+              "Title": "",
+              "Desc": "· After Scorched Horizon activates Gale Scorcher, they gain 5 stacks of <color=#FFFFFF>Into Flames</color>. Each stack of <color=#FFFFFF>Into Flames</color> <color=#FFAF2C>increases DMG dealt by 10%</color> and <color=#FFAF2C>reduces CRIT DMG taken by 25%</color>. With <color=#FFFFFF>Into Flames</color> stacks, every time Scorched Horizon is inflicted with an <color=#FFAF2C>Anomaly</color>, one stack of <color=#FFFFFF>Into Flames</color> is lost, and subsequent Abloom DMG taken <color=#FFAF2C>increases by 10%</color> for 15s (max 3 stacks). Repeated triggers reset the duration."
+            },
+            "69013602": {
+              "Title": "",
+              "Desc": "· When Scorched Horizon is in <color=#FFFFFF>Gale Scorcher</color> state, Impairing them grants <color=#FFAF2C>1,250 Performance Points</color>. <color=#FFAF2C>Striking down Scorched Horizon when they're attacking in mid-air</color> grants <color=#FFAF2C>1,500 Performance Points</color>. Performing a <color=#FFAF2C>Shutdown</color> against Scorched Horizon's <Term:2000003>Control Skill</Term> grants <color=#FFAF2C>2,000 Performance Points</color>. Max 5,000 Performance Points."
+            }
+          },
+          "LayerRoom": {
+            "690511021": {
+              "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Mutant.png",
+              "MonsterList": {
+                "31431": {
+                  "Id": 40005,
+                  "Name": "Phaethon of the Scorched Horizon",
+                  "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Mutant.png",
+                  "Element": {
+                    "Ice": 1,
+                    "Fire": 0,
+                    "Electric": 0,
+                    "Ether": 0,
+                    "Physical": -1,
+                    "Wind": 1
+                  },
+                  "Stats": {
+                    "Hp": 25786180.125,
+                    "Attack": 2967.1515151515155,
+                    "Defence": 952.8000000000001,
+                    "Stun": 19540.25,
+                    "AttributeInfliction": 10
+                  }
+                }
+              },
+              "MonsterWeakness": { "202": "Ice", "204": "Wind" },
+              "MonsterResistance": { "200": "Physical" },
+              "WavesNum": 1
+            }
+          },
+          "GoalType": 2,
+          "SRankGoal": 20000,
+          "ARankGoal": 14000,
+          "BRankGoal": 6000,
+          "SelectableBuff": {
+            "69015101": {
+              "Title": "Temper",
+              "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 7.5%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 35%</color>.\n· When an Agent triggers a critical hit, Laceration DMG <color=#2BAD00>increases by 10%</color> for 5s. Repeated triggers reset the duration."
+            },
+            "69015102": {
+              "Title": "Encircle",
+              "Desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents' ATK <color=#2BAD00>increases by 15%</color>, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> <color=#2BAD00>increase by 30%</color>.\n· <color=#FFFFFF>Anomaly</color> specialty Agents' <color=#FFFFFF>Disorder</color> DMG <color=#2BAD00>increases by 35%</color>, and their <color=#FFFFFF>Abloom</color> DMG <color=#2BAD00>increases by 20%</color>."
+            },
+            "69015103": {
+              "Title": "Blazing Oblivion",
+              "Desc": "· Agent <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 20%</color>, and <color=#FF5521>Fire Anomaly Buildup Rate</color> <color=#2BAD00>increases by 10%</color>.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad's Attribute Anomaly DMG <color=#2BAD00>increases by 20%</color> for 15s. Repeated triggers reset the duration."
+            }
+          }
+        },
+        "69051103": {
+          "Name": "僭越者",
+          "StageNum": 3,
+          "MonsterLevel": 70,
+          "LayerBuff": {
+            "69013003": {
+              "Title": "",
+              "Desc": "· Suitable for Agents with <IconMap:Icon_AvatarClass_Anomaly><color=#FFAF2C>Anomaly</color> specialty."
+            },
+            "69014805": {
+              "Title": "",
+              "Desc": "· When a Boss enemy is attacked, the attack's Anomaly Buildup Rate <color=#2BAD00>increases by 10%</color>.\n· Each time a Boss enemy enters an <color=#FFFFFF>Attribute Anomaly</color> state, it gains 1 stack of <color=#FFFFFF>Afterglow Mark</color>. When it reaches <color=#2BAD00>3 stacks</color>, all Afterglow Marks are consumed, and the Boss enters the <color=#FFFFFF>Wax Wings</color> state for <color=#2BAD00>30 seconds</color>.\n· While in the <color=#FFFFFF>Wax Wings</color> state, the Boss takes <color=#2BAD00>30% increased Attribute Anomaly DMG</color> and accumulates an additional <color=#2BAD00>5% Daze</color> when entering an <color=#FFFFFF>Attribute Anomaly</color> state, but no longer gains <color=#FFFFFF>Afterglow Marks</color>.\n· When the Boss is Stunned, it immediately enters the <color=#FFFFFF>Wax Wings</color> state. If it is already in the Wax Wings state, the duration is reset."
+            },
+            "69014806": {
+              "Title": "",
+              "Desc": "· Each successful <Term:2000004>Chain Parry</Term> against an enemy attack grants an additional <color=#FFAF2C>1,000 Performance Points</color>;\n· After an enemy deploys a Spatial Barrier, each successful stomp on a golden area that triggers a Defensive Assist grants an additional <color=#FFAF2C>1,500 Performance Points</color>; up to 5,000 Performance Points can be earned this way."
+            }
+          },
+          "LayerRoom": {
+            "690511031": {
+              "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_HollowVenger.png",
+              "MonsterList": {
+                "31734": {
+                  "Id": 40012,
+                  "Name": "僭越者",
+                  "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowVenger.png",
+                  "Element": {
+                    "Ice": -1,
+                    "Fire": 1,
+                    "Electric": 0,
+                    "Ether": 0,
+                    "Physical": 0,
+                    "Wind": 0
+                  },
+                  "Stats": {
+                    "Hp": 30270529.44,
+                    "Attack": 3286.6909090909094,
+                    "Defence": 952.8000000000001,
+                    "Stun": 20430.9,
+                    "AttributeInfliction": 10
+                  }
+                }
+              },
+              "MonsterWeakness": { "201": "Fire" },
+              "MonsterResistance": { "202": "Ice" },
+              "WavesNum": 1
+            }
+          },
+          "GoalType": 2,
+          "SRankGoal": 20000,
+          "ARankGoal": 14000,
+          "BRankGoal": 6000,
+          "SelectableBuff": {
+            "69015101": {
+              "Title": "Temper",
+              "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF <color=#2BAD00>increases by 7.5%</color>, and their <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 35%</color>.\n· When an Agent triggers a critical hit, Laceration DMG <color=#2BAD00>increases by 10%</color> for 5s. Repeated triggers reset the duration."
+            },
+            "69015102": {
+              "Title": "Encircle",
+              "Desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents' ATK <color=#2BAD00>increases by 15%</color>, and their <color=#98EFF0>Ice DMG</color> as well as <color=#FE437E>Ether DMG</color> <color=#2BAD00>increase by 30%</color>.\n· <color=#FFFFFF>Anomaly</color> specialty Agents' <color=#FFFFFF>Disorder</color> DMG <color=#2BAD00>increases by 35%</color>, and their <color=#FFFFFF>Abloom</color> DMG <color=#2BAD00>increases by 20%</color>."
+            },
+            "69015103": {
+              "Title": "Blazing Oblivion",
+              "Desc": "· Agent <color=#FF5521>Fire DMG</color> <color=#2BAD00>increases by 20%</color>, and <color=#FF5521>Fire Anomaly Buildup Rate</color> <color=#2BAD00>increases by 10%</color>.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad's Attribute Anomaly DMG <color=#2BAD00>increases by 20%</color> for 15s. Repeated triggers reset the duration."
+            }
+          }
+        }
+      }
+    }
+  ],
+  "BeginTime": "2026-10-21 04:00:00",
+  "EndTime": "2026-12-18 03:59:59"
+}

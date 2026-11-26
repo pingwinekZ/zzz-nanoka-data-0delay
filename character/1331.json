@@ -275,7 +275,12 @@
         {
           "Name": "Basic Attack: Fluttering Frock - Suspension",
           "Desc": "Press <IconMap:Icon_Normal> while in the <color=#FFFFFF>Fluttering Frock</color> state to activate:\nAttack an area ahead, dealing <color=#FE437E>Ether DMG</color>.\nAfter activation, this skill consumes all <color=#FFFFFF>Flight Feathers</color>, and each one consumed grants 1 <color=#FFFFFF>Guard Feather</color>.\nCharacter is invulnerable while using this skill.\nWhen switching characters during the <color=#FFFFFF>Fluttering Frock</color> state, Vivian will automatically perform <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>.\nWhile in the <color=#FFFFFF>Fluttering Frock</color> state, press <IconMap:Icon_Evade> to exit the state.",
-          "Potential": []
+          "Potential": [0]
+        },
+        {
+          "Name": "Basic Attack: Fluttering Frock - Suspension",
+          "Desc": "Press <IconMap:Icon_Normal> while in the <color=#FFFFFF>Fluttering Frock</color> state to activate:\nAttack an area ahead, dealing <color=#FE437E>Ether DMG</color>.\nAfter activation, this skill consumes all <color=#FFFFFF>Flight Feathers</color> to restore <color=#FFFFFF>Guard Feathers</color>, until <color=#FFFFFF>Guard Feathers</color> reach its maximum, with each one consumed granting 1 <color=#FFFFFF>Guard Feather</color>.\nCharacter is invulnerable while using this skill.\nWhen switching characters during the <color=#FFFFFF>Fluttering Frock</color> state, Vivian will automatically perform <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>.\nWhile in the <color=#FFFFFF>Fluttering Frock</color> state, press <IconMap:Icon_Evade> to exit the state.",
+          "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
         },
         {
           "Name": "Basic Attack: Featherbloom",
@@ -853,6 +858,16 @@
           "Potential": []
         },
         {
+          "Name": "EX Special Attack: Fluttering Frock - Plunge",
+          "Desc": "Shortly after using <color=#FFFFFF>EX Special Attack: Violet Requiem</color> or <color=#FFFFFF>EX Special Attack: Noblewoman - Twirl</color>, with enough Energy, press <IconMap:Icon_SpecialReady> to activate:\nLaunch an area attack forward, dealing <color=#FE437E>Ether DMG</color>.\nUpon activating this skill, recover 1 <color=#FFFFFF>Flight Feather</color>.\nAfter using this skill, consume <color=#FFFFFF>Flight Feathers</color> to replenish <color=#FFFFFF>Guard Feathers</color> until <color=#FFFFFF>Guard Feathers</color> reaches its maximum. Each <color=#FFFFFF>Flight Feather</color> consumed grants 1 <color=#FFFFFF>Guard Feather</color>.\nCharacter is invulnerable while using this skill.",
+          "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+        },
+        {
+          "Name": "EX Special Attack: Noblewoman - Twirl",
+          "Desc": "Shortly after using <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color>, and with enough Energy, press <IconMap:Icon_SpecialReady> to activate:\nLaunch a rush attack forward, dealing <color=#FE437E>Ether DMG</color>.\nGain 1 <color=#FFFFFF>Flight Feather</color> upon activating this skill.\nCharacter is invulnerable while using this skill.\nIf a Perfect Dodge is triggered during the rush, gain 1 additional <color=#FFFFFF>Flight Feather</color>.\nEnter the <color=#FFFFFF>Fluttering Frock</color> state after using this skill.",
+          "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+        },
+        {
           "Name": "Special Attack: Song of Silver Wings",
           "Param": [
             {
@@ -968,6 +983,132 @@
             { "Name": "Energy Cost", "Desc": "60", "Potential": [] }
           ],
           "Potential": []
+        },
+        {
+          "Name": "EX Special Attack: Fluttering Frock - Plunge",
+          "Param": [
+            {
+              "Name": "DMG Multiplier",
+              "Desc": "{Skill:1331021, Prop:1001}",
+              "Param": {
+                "1331021": {
+                  "Main": 52840,
+                  "Growth": 4810,
+                  "Format": "%",
+                  "DamagePercentage": 52840,
+                  "DamagePercentageGrowth": 4810,
+                  "StunRatio": 42520,
+                  "StunRatioGrowth": 1940,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1579050,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 34673,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 10500
+                }
+              },
+              "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+            },
+            {
+              "Name": "Daze Multiplier",
+              "Desc": "{Skill:1331021, Prop:1002}",
+              "Param": {
+                "1331021": {
+                  "Main": 42520,
+                  "Growth": 1940,
+                  "Format": "%",
+                  "DamagePercentage": 52840,
+                  "DamagePercentageGrowth": 4810,
+                  "StunRatio": 42520,
+                  "StunRatioGrowth": 1940,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1579050,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 34673,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 10500
+                }
+              },
+              "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+            },
+            {
+              "Name": "Energy Cost",
+              "Desc": "20",
+              "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+            }
+          ],
+          "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+        },
+        {
+          "Name": "EX Special Attack: Noblewoman - Twirl",
+          "Param": [
+            {
+              "Name": "DMG Multiplier",
+              "Desc": "{Skill:1331022, Prop:1001}",
+              "Param": {
+                "1331022": {
+                  "Main": 22000,
+                  "Growth": 2000,
+                  "Format": "%",
+                  "DamagePercentage": 22000,
+                  "DamagePercentageGrowth": 2000,
+                  "StunRatio": 0,
+                  "StunRatioGrowth": 1940,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1579050,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 34673,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 10500
+                }
+              },
+              "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+            },
+            {
+              "Name": "Daze Multiplier",
+              "Desc": "{Skill:1331022, Prop:1002}",
+              "Param": {
+                "1331022": {
+                  "Main": 0,
+                  "Growth": 1940,
+                  "Format": "%",
+                  "DamagePercentage": 22000,
+                  "DamagePercentageGrowth": 2000,
+                  "StunRatio": 0,
+                  "StunRatioGrowth": 1940,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 1579050,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 34673,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 10500
+                }
+              },
+              "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+            },
+            {
+              "Name": "Energy Cost",
+              "Desc": "20",
+              "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+            }
+          ],
+          "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
         }
       ],
       "Material": {
@@ -1464,6 +1605,20 @@
       "ElementType": 205,
       "HitType": 101,
       "Potential": []
+    },
+    "1331014": {
+      "Name": "EX Special Attack: Fluttering Frock - Plunge",
+      "Desc": "<IconMap:Icon_SpecialReady> (After an EX Special Attack)",
+      "ElementType": 205,
+      "HitType": 101,
+      "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+    },
+    "1331015": {
+      "Name": "EX Special Attack: Noblewoman - Twirl",
+      "Desc": "<IconMap:Icon_SpecialReady> (After an EX Special Attack) ; <IconMap:Icon_SpecialReady>",
+      "ElementType": 205,
+      "HitType": 101,
+      "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
     }
   },
   "Passive": {
@@ -1480,7 +1635,7 @@
           "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1331502": {
         "Level": 2,
@@ -1494,7 +1649,7 @@
           "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1331503": {
         "Level": 3,
@@ -1508,7 +1663,7 @@
           "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1331504": {
         "Level": 4,
@@ -1522,7 +1677,7 @@
           "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1331505": {
         "Level": 5,
@@ -1536,7 +1691,7 @@
           "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1331506": {
         "Level": 6,
@@ -1550,7 +1705,7 @@
           "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
       },
       "1331507": {
         "Level": 7,
@@ -1564,7 +1719,105 @@
           "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
         ],
         "ExtraProperty": {},
-        "Potential": []
+        "Potential": [0]
+      },
+      "1331508": {
+        "Level": 1,
+        "Id": 1331508,
+        "Name": [
+          "Core Passive: Dirge of Destiny",
+          "Additional Ability: Prophetic Tears"
+        ],
+        "Desc": [
+          "When <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering <color=#FE437E>Ether</color>, <color=#2EB6FF>Electric</color>, <color=#FF5521>Fire</color>, <color=#F0D12B>Physical</color>, <color=#98EFF0>Ice</color>, or <color=#A6C5FD>Wind</color> Anomaly, it triggers <color=#FFFFFF>Abloom</color>: deals an additional instance of DMG equal to <color=#FE437E>3.07%</color>/<color=#2EB6FF>1.6%</color>/<color=#FF5521>4%</color>/<color=#F0D12B>0.37%</color>/<color=#98EFF0>0.54%</color>/<color=#A6C5FD>0.16%</color> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>, <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color>, or <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering any Attribute Anomaly, it will inflict <color=#FFFFFF>Vivian's Prophecy</color>, causing the target to take <color=#FE437E>Ether DMG</color> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <color=#FFFFFF>Vivian's Prophecy</color> ends when the target is no longer suffering an Attribute Anomaly.\nUpon entering the battlefield, Vivian gains 2 <color=#FFFFFF>Flight Feathers</color>.\nWhen obtaining <color=#FFFFFF>Flight Feather</color> through any method, for every 1 excess <color=#FFFFFF>Flight Feather</color>, gain 1 stack of <color=#FFFFFF>Flight Feather - Overflow</color>, stacking up to 3 times. With less than 5 <color=#FFFFFF>Flight Feathers</color>, consume up to 3 stacks of <color=#FFFFFF>Flight Feather - Overflow</color> to gain 1 <color=#FFFFFF>Flight Feather</color> per stack consumed.\nWhen other squad members use <color=#FFFFFF>EX Special Attack</color>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <color=#FFFFFF>Flight Feather</color> and fewer than 5 <color=#FFFFFF>Guard Feathers</color>, consume 1 <color=#FFFFFF>Flight Feather</color> to gain 1<color=#FFFFFF>Guard Feather</color>. This effect can be triggered once every 1.5s.\nWhen other squad members use <color=#FFFFFF>Perfect Assist</color>, obtain 1 <color=#FFFFFF>Flight Feathers</color>. This effect can trigger once every 10s.",
+          "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
+        ],
+        "ExtraProperty": {},
+        "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+      },
+      "1331509": {
+        "Level": 2,
+        "Id": 1331509,
+        "Name": [
+          "Core Passive: Dirge of Destiny",
+          "Additional Ability: Prophetic Tears"
+        ],
+        "Desc": [
+          "When <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering <color=#FE437E>Ether</color>, <color=#2EB6FF>Electric</color>, <color=#FF5521>Fire</color>, <color=#F0D12B>Physical</color>, <color=#98EFF0>Ice</color>, or <color=#A6C5FD>Wind</color> Anomaly, it triggers <color=#FFFFFF>Abloom</color>: deals an additional instance of DMG equal to <color=#FE437E>3.59%</color>/<color=#2EB6FF>1.86%</color>/<color=#FF5521>4.66%</color>/<color=#F0D12B>0.44%</color>/<color=#98EFF0>0.63%</color>/<color=#A6C5FD>0.18%</color> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>, <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color>, or <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering any Attribute Anomaly, it will inflict <color=#FFFFFF>Vivian's Prophecy</color>, causing the target to take <color=#FE437E>Ether DMG</color> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <color=#FFFFFF>Vivian's Prophecy</color> ends when the target is no longer suffering an Attribute Anomaly.\nUpon entering the battlefield, Vivian gains 2 <color=#FFFFFF>Flight Feathers</color>.\nWhen obtaining <color=#FFFFFF>Flight Feather</color> through any method, for every 1 excess <color=#FFFFFF>Flight Feather</color>, gain 1 stack of <color=#FFFFFF>Flight Feather - Overflow</color>, stacking up to 3 times. With less than 5 <color=#FFFFFF>Flight Feathers</color>, consume up to 3 stacks of <color=#FFFFFF>Flight Feather - Overflow</color> to gain 1 <color=#FFFFFF>Flight Feather</color> per stack consumed.\nWhen other squad members use <color=#FFFFFF>EX Special Attack</color>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <color=#FFFFFF>Flight Feather</color> and fewer than 5 <color=#FFFFFF>Guard Feathers</color>, consume 1 <color=#FFFFFF>Flight Feather</color> to gain 1<color=#FFFFFF>Guard Feather</color>. This effect can be triggered once every 1.5s.\nWhen other squad members use <color=#FFFFFF>Perfect Assist</color>, obtain 1 <color=#FFFFFF>Flight Feathers</color>. This effect can trigger once every 10s.",
+          "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
+        ],
+        "ExtraProperty": {},
+        "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+      },
+      "1331510": {
+        "Level": 3,
+        "Id": 1331510,
+        "Name": [
+          "Core Passive: Dirge of Destiny",
+          "Additional Ability: Prophetic Tears"
+        ],
+        "Desc": [
+          "When <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering <color=#FE437E>Ether</color>, <color=#2EB6FF>Electric</color>, <color=#FF5521>Fire</color>, <color=#F0D12B>Physical</color>, <color=#98EFF0>Ice</color>, or <color=#A6C5FD>Wind</color> Anomaly, it triggers <color=#FFFFFF>Abloom</color>: deals an additional instance of DMG equal to <color=#FE437E>4.11%</color>/<color=#2EB6FF>2.12%</color>/<color=#FF5521>5.32%</color>/<color=#F0D12B>0.51%</color>/<color=#98EFF0>0.72%</color>/<color=#A6C5FD>0.21%</color> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>, <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color>, or <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering any Attribute Anomaly, it will inflict <color=#FFFFFF>Vivian's Prophecy</color>, causing the target to take <color=#FE437E>Ether DMG</color> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <color=#FFFFFF>Vivian's Prophecy</color> ends when the target is no longer suffering an Attribute Anomaly.\nUpon entering the battlefield, Vivian gains 2 <color=#FFFFFF>Flight Feathers</color>.\nWhen obtaining <color=#FFFFFF>Flight Feather</color> through any method, for every 1 excess <color=#FFFFFF>Flight Feather</color>, gain 1 stack of <color=#FFFFFF>Flight Feather - Overflow</color>, stacking up to 3 times. With less than 5 <color=#FFFFFF>Flight Feathers</color>, consume up to 3 stacks of <color=#FFFFFF>Flight Feather - Overflow</color> to gain 1 <color=#FFFFFF>Flight Feather</color> per stack consumed.\nWhen other squad members use <color=#FFFFFF>EX Special Attack</color>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <color=#FFFFFF>Flight Feather</color> and fewer than 5 <color=#FFFFFF>Guard Feathers</color>, consume 1 <color=#FFFFFF>Flight Feather</color> to gain 1<color=#FFFFFF>Guard Feather</color>. This effect can be triggered once every 1.5s.\nWhen other squad members use <color=#FFFFFF>Perfect Assist</color>, obtain 1 <color=#FFFFFF>Flight Feathers</color>. This effect can trigger once every 10s.",
+          "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
+        ],
+        "ExtraProperty": {},
+        "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+      },
+      "1331511": {
+        "Level": 4,
+        "Id": 1331511,
+        "Name": [
+          "Core Passive: Dirge of Destiny",
+          "Additional Ability: Prophetic Tears"
+        ],
+        "Desc": [
+          "When <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering <color=#FE437E>Ether</color>, <color=#2EB6FF>Electric</color>, <color=#FF5521>Fire</color>, <color=#F0D12B>Physical</color>, <color=#98EFF0>Ice</color>, or <color=#A6C5FD>Wind</color> Anomaly, it triggers <color=#FFFFFF>Abloom</color>: deals an additional instance of DMG equal to <color=#FE437E>4.63%</color>/<color=#2EB6FF>2.38%</color>/<color=#FF5521>5.98%</color>/<color=#F0D12B>0.58%</color>/<color=#98EFF0>0.81%</color>/<color=#A6C5FD>0.24%</color> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>, <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color>, or <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering any Attribute Anomaly, it will inflict <color=#FFFFFF>Vivian's Prophecy</color>, causing the target to take <color=#FE437E>Ether DMG</color> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <color=#FFFFFF>Vivian's Prophecy</color> ends when the target is no longer suffering an Attribute Anomaly.\nUpon entering the battlefield, Vivian gains 2 <color=#FFFFFF>Flight Feathers</color>.\nWhen obtaining <color=#FFFFFF>Flight Feather</color> through any method, for every 1 excess <color=#FFFFFF>Flight Feather</color>, gain 1 stack of <color=#FFFFFF>Flight Feather - Overflow</color>, stacking up to 3 times. With less than 5 <color=#FFFFFF>Flight Feathers</color>, consume up to 3 stacks of <color=#FFFFFF>Flight Feather - Overflow</color> to gain 1 <color=#FFFFFF>Flight Feather</color> per stack consumed.\nWhen other squad members use <color=#FFFFFF>EX Special Attack</color>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <color=#FFFFFF>Flight Feather</color> and fewer than 5 <color=#FFFFFF>Guard Feathers</color>, consume 1 <color=#FFFFFF>Flight Feather</color> to gain 1<color=#FFFFFF>Guard Feather</color>. This effect can be triggered once every 1.5s.\nWhen other squad members use <color=#FFFFFF>Perfect Assist</color>, obtain 1 <color=#FFFFFF>Flight Feathers</color>. This effect can trigger once every 10s.",
+          "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
+        ],
+        "ExtraProperty": {},
+        "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+      },
+      "1331512": {
+        "Level": 5,
+        "Id": 1331512,
+        "Name": [
+          "Core Passive: Dirge of Destiny",
+          "Additional Ability: Prophetic Tears"
+        ],
+        "Desc": [
+          "When <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering <color=#FE437E>Ether</color>, <color=#2EB6FF>Electric</color>, <color=#FF5521>Fire</color>, <color=#F0D12B>Physical</color>, <color=#98EFF0>Ice</color>, or <color=#A6C5FD>Wind</color> Anomaly, it triggers <color=#FFFFFF>Abloom</color>: deals an additional instance of DMG equal to <color=#FE437E>5.15%</color>/<color=#2EB6FF>2.64%</color>/<color=#FF5521>6.64%</color>/<color=#F0D12B>0.65%</color>/<color=#98EFF0>0.9%</color>/<color=#A6C5FD>0.26%</color> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>, <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color>, or <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering any Attribute Anomaly, it will inflict <color=#FFFFFF>Vivian's Prophecy</color>, causing the target to take <color=#FE437E>Ether DMG</color> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <color=#FFFFFF>Vivian's Prophecy</color> ends when the target is no longer suffering an Attribute Anomaly.\nUpon entering the battlefield, Vivian gains 2 <color=#FFFFFF>Flight Feathers</color>.\nWhen obtaining <color=#FFFFFF>Flight Feather</color> through any method, for every 1 excess <color=#FFFFFF>Flight Feather</color>, gain 1 stack of <color=#FFFFFF>Flight Feather - Overflow</color>, stacking up to 3 times. With less than 5 <color=#FFFFFF>Flight Feathers</color>, consume up to 3 stacks of <color=#FFFFFF>Flight Feather - Overflow</color> to gain 1 <color=#FFFFFF>Flight Feather</color> per stack consumed.\nWhen other squad members use <color=#FFFFFF>EX Special Attack</color>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <color=#FFFFFF>Flight Feather</color> and fewer than 5 <color=#FFFFFF>Guard Feathers</color>, consume 1 <color=#FFFFFF>Flight Feather</color> to gain 1<color=#FFFFFF>Guard Feather</color>. This effect can be triggered once every 1.5s.\nWhen other squad members use <color=#FFFFFF>Perfect Assist</color>, obtain 1 <color=#FFFFFF>Flight Feathers</color>. This effect can trigger once every 10s.",
+          "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
+        ],
+        "ExtraProperty": {},
+        "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+      },
+      "1331513": {
+        "Level": 6,
+        "Id": 1331513,
+        "Name": [
+          "Core Passive: Dirge of Destiny",
+          "Additional Ability: Prophetic Tears"
+        ],
+        "Desc": [
+          "When <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering <color=#FE437E>Ether</color>, <color=#2EB6FF>Electric</color>, <color=#FF5521>Fire</color>, <color=#F0D12B>Physical</color>, <color=#98EFF0>Ice</color>, or <color=#A6C5FD>Wind</color> Anomaly, it triggers <color=#FFFFFF>Abloom</color>: deals an additional instance of DMG equal to <color=#FE437E>5.65%</color>/<color=#2EB6FF>2.9%</color>/<color=#FF5521>7.3%</color>/<color=#F0D12B>0.7%</color>/<color=#98EFF0>0.99%</color>/<color=#A6C5FD>0.29%</color> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>, <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color>, or <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering any Attribute Anomaly, it will inflict <color=#FFFFFF>Vivian's Prophecy</color>, causing the target to take <color=#FE437E>Ether DMG</color> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <color=#FFFFFF>Vivian's Prophecy</color> ends when the target is no longer suffering an Attribute Anomaly.\nUpon entering the battlefield, Vivian gains 2 <color=#FFFFFF>Flight Feathers</color>.\nWhen obtaining <color=#FFFFFF>Flight Feather</color> through any method, for every 1 excess <color=#FFFFFF>Flight Feather</color>, gain 1 stack of <color=#FFFFFF>Flight Feather - Overflow</color>, stacking up to 3 times. With less than 5 <color=#FFFFFF>Flight Feathers</color>, consume up to 3 stacks of <color=#FFFFFF>Flight Feather - Overflow</color> to gain 1 <color=#FFFFFF>Flight Feather</color> per stack consumed.\nWhen other squad members use <color=#FFFFFF>EX Special Attack</color>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <color=#FFFFFF>Flight Feather</color> and fewer than 5 <color=#FFFFFF>Guard Feathers</color>, consume 1 <color=#FFFFFF>Flight Feather</color> to gain 1<color=#FFFFFF>Guard Feather</color>. This effect can be triggered once every 1.5s.\nWhen other squad members use <color=#FFFFFF>Perfect Assist</color>, obtain 1 <color=#FFFFFF>Flight Feathers</color>. This effect can trigger once every 10s.",
+          "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
+        ],
+        "ExtraProperty": {},
+        "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
+      },
+      "1331514": {
+        "Level": 7,
+        "Id": 1331514,
+        "Name": [
+          "Core Passive: Dirge of Destiny",
+          "Additional Ability: Prophetic Tears"
+        ],
+        "Desc": [
+          "When <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering <color=#FE437E>Ether</color>, <color=#2EB6FF>Electric</color>, <color=#FF5521>Fire</color>, <color=#F0D12B>Physical</color>, <color=#98EFF0>Ice</color>, or <color=#A6C5FD>Wind</color> Anomaly, it triggers <color=#FFFFFF>Abloom</color>: deals an additional instance of DMG equal to <color=#FE437E>6.15%</color>/<color=#2EB6FF>3.2%</color>/<color=#FF5521>8%</color>/<color=#F0D12B>0.75%</color>/<color=#98EFF0>1.08%</color>/<color=#A6C5FD>0.32%</color> per 10 points of Anomaly Proficiency of the original Anomaly's DMG.\nWhen <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>, <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color>, or <color=#FFFFFF>Basic Attack: Featherbloom</color> hits a target suffering any Attribute Anomaly, it will inflict <color=#FFFFFF>Vivian's Prophecy</color>, causing the target to take <color=#FE437E>Ether DMG</color> equal to 55% of Vivian's ATK every 0.55s. This DMG can trigger additional DMG from Attribute Anomalies. <color=#FFFFFF>Vivian's Prophecy</color> ends when the target is no longer suffering an Attribute Anomaly.\nUpon entering the battlefield, Vivian gains 2 <color=#FFFFFF>Flight Feathers</color>.\nWhen obtaining <color=#FFFFFF>Flight Feather</color> through any method, for every 1 excess <color=#FFFFFF>Flight Feather</color>, gain 1 stack of <color=#FFFFFF>Flight Feather - Overflow</color>, stacking up to 3 times. With less than 5 <color=#FFFFFF>Flight Feathers</color>, consume up to 3 stacks of <color=#FFFFFF>Flight Feather - Overflow</color> to gain 1 <color=#FFFFFF>Flight Feather</color> per stack consumed.\nWhen other squad members use <color=#FFFFFF>EX Special Attack</color>, if there is an enemy on the field suffering an Attribute Anomaly and Vivian has at least 1 <color=#FFFFFF>Flight Feather</color> and fewer than 5 <color=#FFFFFF>Guard Feathers</color>, consume 1 <color=#FFFFFF>Flight Feather</color> to gain 1<color=#FFFFFF>Guard Feather</color>. This effect can be triggered once every 1.5s.\nWhen other squad members use <color=#FFFFFF>Perfect Assist</color>, obtain 1 <color=#FFFFFF>Flight Feathers</color>. This effect can trigger once every 10s.",
+          "When another character in your squad is an <color=#FFFFFF>Anomaly</color> character or shares the same attribute:\nWhenever another squad member applies an Attribute Anomaly to an enemy, Vivian will consume 1 <color=#FFFFFF>Guard Feather</color> to launch <color=#FFFFFF>Basic Attack: Featherbloom</color> on the target. This can trigger once every 0.5s.\n<color=#FE437E>Corruption</color> DMG dealt by all squad members and the <color=#FE437E>Corruption</color> status' <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>12%</color>."
+        ],
+        "ExtraProperty": {},
+        "Potential": [133100, 133101, 133102, 133103, 133104, 133105]
       }
     },
     "Materials": {
@@ -1598,7 +1851,7 @@
     "4": {
       "Level": 4,
       "Name": "\"The Wind Between the Reeds\"",
-      "Desc": "<color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color> and <color=#FFFFFF>Basic Attack: Featherbloom</color> will always CRIT on hit, and they will also increase Vivian's ATK by 12% for 12s. Repeated triggers reset the duration.\nWhen entering the battlefield, Vivian immediately gains 5 <color=#FFFFFF>Guard Feathers</color>.",
+      "Desc": "<color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color>, <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color>, and <color=#FFFFFF>Basic Attack: Featherbloom</color> will always trigger a critical hit on hit, and they will also increase Vivian's ATK by 12% for 12s. Repeated triggers reset the duration. When entering the battlefield, Vivian immediately gains 5 <color=#FFFFFF>Guard Feathers</color>.",
       "Desc2": "\"I will lay my true heart, like moonlight, to cover the path beneath your feet.\"\nIn chasing after you, she has already formed her own sky.\nShe is not one of vast love, nor does she have much.\nBut for you, only for you, she can spill moonlight, cover the darkness, and repair the fractures.\nYou are her only generosity, her greatest bravery."
     },
     "5": {
@@ -1610,7 +1863,7 @@
     "6": {
       "Level": 6,
       "Name": "\"Vivian\"",
-      "Desc": "Vivian's <color=#FE437E>Ether DMG</color> increases by 40%. When triggering a Perfect Dodge during <color=#FFFFFF>Basic Attack: Noblewoman - Waltz</color>'s dash, or using <color=#FFFFFF>EX Special Attack: Violet Requiem</color>, gain 1 additional <color=#FFFFFF>Flight Feather</color>. Launching <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color> consumes all <color=#FFFFFF>Guard Feathers</color>, the downward attack's area of effect increases, and upon hit, triggers a special instance of <color=#FFFFFF>Abloom</color>. Each additional <color=#FFFFFF>Guard Feather</color> consumed will increase the proportion of additional Anomaly DMG dealt by that instance of <color=#FFFFFF>Abloom</color>, consuming a maximum of 5 <color=#FFFFFF>Guard Feathers</color> to increase the DMG up to a maximum of 5 times the original.",
+      "Desc": "Vivian's <color=#FE437E>Ether DMG</color> increases by 40%. When triggering a Perfect Dodge during <color=#FFFFFF>Basic Attack: Noblewoman - Waltz</color> or <color=#FFFFFF>EX Special Attack: Noblewoman - Twirl</color>'s dash, or using <color=#FFFFFF>EX Special Attack: Violet Requiem</color>, gain 1 additional <color=#FFFFFF>Flight Feather</color>. Launching <color=#FFFFFF>Basic Attack: Fluttering Frock - Suspension</color> or <color=#FFFFFF>EX Special Attack: Fluttering Frock - Plunge</color> consumes all <color=#FFFFFF>Guard Feathers</color> to increase the downward attack's area of effect, and upon hit, triggers a special instance of <color=#FFFFFF>Abloom</color>. Each additional <color=#FFFFFF>Guard Feather</color> consumed will increase the proportion of additional Anomaly DMG dealt by that instance of <color=#FFFFFF>Abloom</color>, consuming a maximum of 5 <color=#FFFFFF>Guard Feathers</color> to increase the DMG up to a maximum of 5 times the original.",
       "Desc2": "\"Vivian is a love poem written only for you.\"\n\"We have all the time in the world.\"\n\"So, please allow me to write the rest of my life as your footnotes.\""
     }
   },
@@ -1655,7 +1908,68 @@
     "Triggering <Term:3000002></Term> deals bonus Anomaly DMG",
     "Attack off-field and rapidly accumulate <Term:3000005></Term>"
   ],
-  "Potential": [],
-  "PotentialDetail": {},
+  "Potential": [133100, 133101, 133102, 133103, 133104, 133105],
+  "PotentialDetail": {
+    "133100": {
+      "Id": 133100,
+      "Name": "",
+      "Desc": "",
+      "Image": "Vivian",
+      "LevelShowName": "Silhouette of Longing I",
+      "Level": 1,
+      "AbilityList": [13311401],
+      "PotentialMaterials": [{ "ItemId": 20133, "Number": 1 }]
+    },
+    "133101": {
+      "Id": 133101,
+      "Name": "Potential Awakening: Ballad of Stars and Moonlight",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>11%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>2</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>20%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Image": "Vivian",
+      "LevelShowName": "Silhouette of Longing II",
+      "Level": 2,
+      "AbilityList": [13311401, 13311501],
+      "PotentialMaterials": [{ "ItemId": 20133, "Number": 1 }]
+    },
+    "133102": {
+      "Id": 133102,
+      "Name": "Potential Awakening: Ballad of Stars and Moonlight",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>17%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>3</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>31%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Image": "Vivian",
+      "LevelShowName": "Silhouette of Longing III",
+      "Level": 3,
+      "AbilityList": [13311401, 13311502],
+      "PotentialMaterials": [{ "ItemId": 20133, "Number": 1 }]
+    },
+    "133103": {
+      "Id": 133103,
+      "Name": "Potential Awakening: Ballad of Stars and Moonlight",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>23%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>4</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>42%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Image": "Vivian",
+      "LevelShowName": "Silhouette of Longing IV",
+      "Level": 4,
+      "AbilityList": [13311401, 13311503],
+      "PotentialMaterials": [{ "ItemId": 20133, "Number": 1 }]
+    },
+    "133104": {
+      "Id": 133104,
+      "Name": "Potential Awakening: Ballad of Stars and Moonlight",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>29%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>5</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>53%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Image": "Vivian",
+      "LevelShowName": "Silhouette of Longing V",
+      "Level": 5,
+      "AbilityList": [13311401, 13311504],
+      "PotentialMaterials": [{ "ItemId": 20133, "Number": 1 }]
+    },
+    "133105": {
+      "Id": 133105,
+      "Name": "Potential Awakening: Ballad of Stars and Moonlight",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>35%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>6</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>65%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Image": "Vivian",
+      "LevelShowName": "Silhouette of Longing VI",
+      "Level": 6,
+      "AbilityList": [13311401, 13311505],
+      "PotentialMaterials": [{ "ItemId": 20133, "Number": 1 }]
+    }
+  },
   "Live2D": "UISpine_Vivian"
 }

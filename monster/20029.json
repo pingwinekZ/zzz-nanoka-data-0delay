@@ -253,7 +253,7 @@
     "41081": {
       "Id": 41081,
       "CodeName": "Monster_Patroller_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_SecurityUnitPatroller.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_SecurityUnitPatroller.png",
       "Tag": ["Mech", "Demote", "Small"],
       "Type": "Monster",
       "Element": {
@@ -377,7 +377,7 @@
     "41082": {
       "Id": 41082,
       "CodeName": "Monster_PatrollerPro_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_SecurityUnitPatroller.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_SecurityUnitPatroller.png",
       "Tag": ["Mech", "Demote", "Small"],
       "Type": "Monster",
       "Element": {

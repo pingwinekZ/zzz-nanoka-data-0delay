@@ -377,7 +377,7 @@
     "41051": {
       "Id": 41051,
       "CodeName": "Monster_Thracian_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Thracian.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Thracian.png",
       "Tag": ["Ether", "Middle", "Boss"],
       "Type": "Monster",
       "Element": {
@@ -501,7 +501,7 @@
     "41052": {
       "Id": 41052,
       "CodeName": "Monster_Thracian_TurnBased",
-      "Icon": "UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Thracian.png",
+      "Icon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/Activity/Ver2_3/MonsterFantasy/Packer/MonsterAvatar/Monster_Thracian.png",
       "Tag": ["Ether", "Middle", "Boss", "EvilBoss"],
       "Type": "Monster",
       "Element": {

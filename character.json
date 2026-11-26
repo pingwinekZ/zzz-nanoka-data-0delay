@@ -821,7 +821,7 @@
     "hits": [101],
     "camp": 9,
     "icon": "IconRole41",
-    "potential": [],
+    "potential": [133100, 133101, 133102, 133103, 133104, 133105],
     "EN": "Vivian",
     "skin": {
       "3113310": {
@@ -984,7 +984,7 @@
     "hits": [102],
     "camp": 10,
     "icon": "IconRole43",
-    "potential": [],
+    "potential": [139100, 139101, 139102, 139103, 139104, 139105],
     "EN": "Ju Fufu",
     "skin": {
       "3113910": {
@@ -1596,6 +1596,38 @@
     "CHS": "希格莉德",
     "JA": "シグリッド"
   },
+  "1601": {
+    "code": "Sunbringer",
+    "rank": 4,
+    "type": 7,
+    "element": 201,
+    "hit": 101,
+    "elements": [201],
+    "hits": [101],
+    "camp": 16,
+    "icon": "IconRole1601",
+    "potential": [],
+    "EN": "Sunbringer",
+    "spelement": "UI/Sprite/A1DynamicLoad/IconGeneralBuff/Packer/IconGenesisFlare.png",
+    "skin": {
+      "3116010": {
+        "Name": "AvatarSkin_Sunbringer_Name_000",
+        "Desc": "AvatarSkin_Sunbringer_Desc_000",
+        "ObtainDesc": "",
+        "Image": "IconRole1601"
+      },
+      "3116011": {
+        "Name": "AvatarSkin_Sunbringer_Name_001",
+        "Desc": "AvatarSkin_Sunbringer_Desc_001",
+        "ObtainDesc": "",
+        "Image": "IconRole1601_01"
+      }
+    },
+    "desc": "",
+    "KO": "태양을 가져온 자",
+    "CHS": "挽昼",
+    "JA": "サンブリンガー"
+  },
   "1611": {
     "code": "Claret",
     "rank": 4,
@@ -1713,5 +1745,61 @@
     "KO": "피닉스",
     "CHS": "菲欧妮",
     "JA": "フィオニー"
+  },
+  "1651": {
+    "code": "Avatar_Female_Size03_Kafka_En",
+    "rank": 4,
+    "type": 3,
+    "element": 203,
+    "hit": 101,
+    "elements": [203],
+    "hits": [101],
+    "camp": 18,
+    "icon": "IconRole1651",
+    "potential": [],
+    "EN": "Kafka",
+    "skin": {
+      "3116510": {
+        "Name": "AvatarSkin_Kafka_Name_000",
+        "Desc": "AvatarSkin_Kafka_Desc_000",
+        "ObtainDesc": "",
+        "Image": "IconRole1651"
+      }
+    },
+    "desc": "",
+    "KO": "카프카",
+    "CHS": "卡芙卡",
+    "JA": "カフカ"
+  },
+  "1661": {
+    "code": "Avatar_Female_Size02_Robin_En",
+    "rank": 4,
+    "type": 5,
+    "element": 205,
+    "hit": 102,
+    "elements": [205],
+    "hits": [102, 103],
+    "camp": 18,
+    "icon": "IconRole1661",
+    "potential": [],
+    "EN": "Robin",
+    "skin": {
+      "3116610": {
+        "Name": "AvatarSkin_Robin_Name_000",
+        "Desc": "AvatarSkin_Robin_Desc_000",
+        "ObtainDesc": "",
+        "Image": "IconRole1661"
+      },
+      "3116611": {
+        "Name": "AvatarSkin_Robin_Name_001",
+        "Desc": "AvatarSkin_Robin_Desc_001",
+        "ObtainDesc": "",
+        "Image": "IconRole1661_01"
+      }
+    },
+    "desc": "",
+    "KO": "로빈",
+    "CHS": "知更鸟",
+    "JA": "ロビン"
   }
 }

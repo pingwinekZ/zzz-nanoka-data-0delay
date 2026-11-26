@@ -1114,6 +1114,11 @@
           "Potential": []
         },
         {
+          "Name": "Counter Assist: Thunderclap Suppressor",
+          "Desc": "When Seth or the on-field character is about to be hit by certain enemies' Control Skills, press <IconMap:Icon_Switch> to activate:\nEngages the enemy in a power struggle. Win the struggle to neutralize the enemy's Control Skill and deal <color=#2EB6FF>Electric DMG</color>.\nCharacter is invulnerable while using this skill.\nAfter using this skill, press <IconMap:Icon_Normal> to immediately launch <color=#FFFFFF>Assist Follow-Up: Public Security Ruling</color>.",
+          "Potential": []
+        },
+        {
           "Name": "Quick Assist: Armed Support",
           "Param": [
             {
@@ -1312,6 +1317,64 @@
             }
           ],
           "Potential": []
+        },
+        {
+          "Name": "Counter Assist: Thunderclap Suppressor",
+          "Param": [
+            {
+              "Name": "DMG Multiplier",
+              "Desc": "{Skill:1271020, Prop:1001}",
+              "Param": {
+                "1271020": {
+                  "Main": 84200,
+                  "Growth": 7660,
+                  "Format": "%",
+                  "DamagePercentage": 84200,
+                  "DamagePercentageGrowth": 7660,
+                  "StunRatio": 65860,
+                  "StunRatioGrowth": 3000,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 2324850,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 70523,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 37837
+                }
+              },
+              "Potential": []
+            },
+            {
+              "Name": "Daze Multiplier",
+              "Desc": "{Skill:1271020, Prop:1002}",
+              "Param": {
+                "1271020": {
+                  "Main": 65860,
+                  "Growth": 3000,
+                  "Format": "%",
+                  "DamagePercentage": 84200,
+                  "DamagePercentageGrowth": 7660,
+                  "StunRatio": 65860,
+                  "StunRatioGrowth": 3000,
+                  "SpRecovery": 0,
+                  "SpRecoveryGrowth": 0,
+                  "FeverRecovery": 2324850,
+                  "FeverRecoveryGrowth": 0,
+                  "AttributeInfliction": 70523,
+                  "SpConsume": 0,
+                  "AttackData": [],
+                  "RpRecovery": 0,
+                  "RpRecoveryGrowth": 0,
+                  "EtherPurify": 37837
+                }
+              },
+              "Potential": []
+            }
+          ],
+          "Potential": []
         }
       ],
       "Material": {
@@ -1416,6 +1479,13 @@
       "Desc": "<IconMap:Icon_Normal> (After Defensive Assist)",
       "ElementType": 203,
       "HitType": 101,
+      "Potential": []
+    },
+    "1271012": {
+      "Name": "Counter Assist: Thunderclap Suppressor",
+      "Desc": "<IconMap:Icon_Switch> (When Triggering Counter Assist)",
+      "ElementType": 0,
+      "HitType": 0,
       "Potential": []
     }
   },
