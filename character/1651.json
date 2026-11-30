@@ -256,7 +256,7 @@
                   "DamagePercentageGrowth": 640,
                   "StunRatio": 3860,
                   "StunRatioGrowth": 180,
-                  "SpRecovery": 12610,
+                  "SpRecovery": 18010,
                   "SpRecoveryGrowth": 0,
                   "FeverRecovery": 117150,
                   "FeverRecoveryGrowth": 0,
@@ -282,7 +282,7 @@
                   "DamagePercentageGrowth": 790,
                   "StunRatio": 5390,
                   "StunRatioGrowth": 250,
-                  "SpRecovery": 17630,
+                  "SpRecovery": 15590,
                   "SpRecoveryGrowth": 0,
                   "FeverRecovery": 127050,
                   "FeverRecoveryGrowth": 0,
@@ -308,7 +308,7 @@
                   "DamagePercentageGrowth": 1430,
                   "StunRatio": 9250,
                   "StunRatioGrowth": 430,
-                  "SpRecovery": 30260,
+                  "SpRecovery": 33620,
                   "SpRecoveryGrowth": 0,
                   "FeverRecovery": 243925,
                   "FeverRecoveryGrowth": 0,
@@ -334,7 +334,7 @@
                   "DamagePercentageGrowth": 3720,
                   "StunRatio": 25150,
                   "StunRatioGrowth": 1150,
-                  "SpRecovery": 82310,
+                  "SpRecovery": 75590,
                   "SpRecoveryGrowth": 0,
                   "FeverRecovery": 603075,
                   "FeverRecoveryGrowth": 0,
@@ -360,7 +360,7 @@
                   "DamagePercentageGrowth": 640,
                   "StunRatio": 3860,
                   "StunRatioGrowth": 180,
-                  "SpRecovery": 12610,
+                  "SpRecovery": 18010,
                   "SpRecoveryGrowth": 0,
                   "FeverRecovery": 117150,
                   "FeverRecoveryGrowth": 0,
@@ -386,7 +386,7 @@
                   "DamagePercentageGrowth": 790,
                   "StunRatio": 5390,
                   "StunRatioGrowth": 250,
-                  "SpRecovery": 17630,
+                  "SpRecovery": 15590,
                   "SpRecoveryGrowth": 0,
                   "FeverRecovery": 127050,
                   "FeverRecoveryGrowth": 0,
@@ -412,7 +412,7 @@
                   "DamagePercentageGrowth": 1430,
                   "StunRatio": 9250,
                   "StunRatioGrowth": 430,
-                  "SpRecovery": 30260,
+                  "SpRecovery": 33620,
                   "SpRecoveryGrowth": 0,
                   "FeverRecovery": 243925,
                   "FeverRecoveryGrowth": 0,
@@ -438,7 +438,7 @@
                   "DamagePercentageGrowth": 3720,
                   "StunRatio": 25150,
                   "StunRatioGrowth": 1150,
-                  "SpRecovery": 82310,
+                  "SpRecovery": 75590,
                   "SpRecoveryGrowth": 0,
                   "FeverRecovery": 603075,
                   "FeverRecoveryGrowth": 0,
@@ -692,7 +692,7 @@
       "Description": [
         {
           "Name": "Special Attack: Nocturne Hunt",
-          "Desc": "Press <IconMap:Icon_Special> to activate:\nLaunches a slash forward, dealing <color=#2EB6FF>Electric DMG</color>.\nAnti-Interrupt level is increased while using this skill.",
+          "Desc": "Press <IconMap:Icon_Special> to activate:\nPerform a forward slash, dealing <color=#2EB6FF>Electric DMG</color>.\nAnti-Interrupt level is increased while using this skill.",
           "Potential": []
         },
         {
@@ -702,12 +702,12 @@
         },
         {
           "Name": "EX Special Attack: Nocturne Hunt - Recitative",
-          "Desc": "While <Term:1000045></term> is active, press <IconMap:Icon_Normal> to activate:\nConsumes Energy and launches a forward slash, dealing <color=#2EB6FF>Electric DMG</color>.\nUp to 3 consecutive rounds of EX Special Attacks can be performed during each activation of Hunter's Overture. Holding the button triggers the final round of EX Special Attack: Nocturne Hunt - Recitative early.\nWhen the final hit of the attack hits an enemy affected by an Attribute Anomaly, it triggers <Term:1000050></Term> once, dealing DMG equal to 15% of the original <color=#FFFFFF>Disorder</color> DMG, plus additional DMG equal to <color=#2BAD00>{CAL:1040+AvatarSkillLevel(1)*80,1,2}%</color> of Kafka's Anomaly Proficiency.\nWhen the final hit of the attack hits an enemy affected by an <color=#2EB6FF>Electric Attribute Anomaly</color>, it does not trigger an Attribute Anomaly.\nCharacter is invulnerable while using this skill.",
+          "Desc": "While <Term:1000045></Term> is active, press <IconMap:Icon_Normal> to activate:\nConsumes Energy and launches a forward slash, dealing <color=#2EB6FF>Electric DMG</color>.\nUp to 3 consecutive rounds of EX Special Attacks can be performed during each activation of Hunter's Overture. Holding the button triggers the final round of EX Special Attack: Nocturne Hunt - Recitative early.\nWhen the final hit of the attack hits an enemy affected by an Attribute Anomaly, it triggers <Term:1000050></Term> once, dealing DMG equal to 15% of the original <color=#FFFFFF>Disorder</color> DMG, plus additional DMG equal to <color=#2BAD00>{CAL:1040+AvatarSkillLevel(1)*80,1,2}%</color> of Kafka's Anomaly Proficiency.\nWhen the final hit of the attack hits an enemy affected by an <color=#2EB6FF>Electric Attribute Anomaly</color>, it does not trigger an Attribute Anomaly.\nCharacter is invulnerable while using this skill.",
           "Potential": []
         },
         {
           "Name": "EX Special Attack: Nocturne Hunt - Aria",
-          "Desc": "While in <Term:1000045></term>, press <IconMap:Icon_SpecialReady> to activate:\nConsumes Energy and fires shots forward, dealing <color=#2EB6FF>Electric DMG</color>.\nUp to 3 consecutive rounds of EX Special Attacks can be performed during each activation of Hunter's Overture. Continuing to hold the button triggers the final round of EX Special Attack: Nocturne Hunt - Aria early.\nWhen the attack hits an enemy not affected by an <color=#2EB6FF>Electric Attribute Anomaly</color>, Anomaly Buildup Rate is increased by 50%.\nCharacter is invulnerable while using this skill.",
+          "Desc": "While in <Term:1000045></Term>, press <IconMap:Icon_SpecialReady> to activate:\nConsumes Energy and fires shots forward, dealing <color=#2EB6FF>Electric DMG</color>.\nUp to 3 consecutive rounds of EX Special Attacks can be performed during each activation of Hunter's Overture. Continuing to hold the button triggers the final round of EX Special Attack: Nocturne Hunt - Aria early.\nWhen the attack hits an enemy not affected by an <color=#2EB6FF>Electric Attribute Anomaly</color>, Anomaly Buildup Rate is increased by 50%.\nCharacter is invulnerable while using this skill.",
           "Potential": []
         },
         {
@@ -1162,7 +1162,7 @@
         },
         {
           "Name": "Ultimate: Requiem for Yesterday",
-          "Desc": "When Decibel Rating is at <color=#FFFFFF>Maximum</color>, press <IconMap:Icon_UltimateReady> to activate:\nCreates a large-area explosion in front, dealing massive <color=#2EB6FF>Electric DMG</color>.\nWhen the final hit of the skill hits an enemy affected by an Attribute Anomaly, it triggers a special <color=#FFFFFF>Disorder</color> effect called <color=#FFFFFF>Polarity Disorder</color>, dealing DMG equal to 25% of the original <color=#FFFFFF>Disorder</color> DMG, plus additional DMG equal to <color=#2BAD00>{CAL:14.2+AvatarSkillLevel(3)*1.15,100,2}%</color> of Kafka's Anomaly Proficiency. <color=#FFFFFF>Polarity Disorder</color> does not remove the target's Attribute Anomaly.\nCharacter is invulnerable while using this skill.",
+          "Desc": "When Decibel Rating is at <color=#FFFFFF>Maximum</color>, press <IconMap:Icon_UltimateReady> to activate:\nCreate a large explosion in front, dealing massive <color=#2EB6FF>Electric DMG</color>.\nWhen the final hit of this skill hits an enemy affected by an Attribute Anomaly, it triggers a special <color=#FFFFFF>Disorder</color> effect called <color=#FFFFFF>Polarity Disorder</color>. This deals DMG equal to 25% of the original <color=#FFFFFF>Disorder</color> plus an additional <color=#2BAD00>{CAL:14.2+AvatarSkillLevel(3)*1.15,100,2}%</color> of Kafka's Anomaly Proficiency. <color=#FFFFFF>Polarity Disorder</color> will not remove the target's Attribute Anomaly.\nCharacter is invulnerable while using this skill.",
           "Potential": []
         },
         {
@@ -1774,7 +1774,7 @@
     "1": {
       "Level": 1,
       "Name": "Rhapsody of Enchanting Attire",
-      "Desc": "<color=#FFFFFF>Disorder</color> DMG dealt by all squad members increases by 25%. DMG dealt by Kafka's <color=#FFFFFF>Lightning Surge</color> ignores 10% of the target's All-Attribute DMG RES. When Kafka uses her <color=#FFFFFF>Ultimate</color>, restore 10 Energy.",
+      "Desc": "<color=#FFFFFF>Disorder</color> DMG dealt by all squad members increases by 25%. DMG dealt by Kafka's <color=#FFFFFF>Lightning Surge</color> ignores 15% of the target's All-Attribute DMG RES. When Kafka uses her <color=#FFFFFF>Ultimate</color>, she gains 10 Energy.",
       "Desc2": "..."
     },
     "2": {
@@ -1792,7 +1792,7 @@
     "4": {
       "Level": 4,
       "Name": "Hunting by Moonlight",
-      "Desc": "When the heavy attack of any <color=#FFFFFF>Chain Attack</color> from all squad members strikes a Stunned enemy affected by an Attribute Anomaly, it triggers <color=#FFFFFF>Lightning Surge</color>, dealing DMG equal to 60% of the original <color=#FFFFFF>Disorder</color> DMG. This effect can trigger once per enemy per Stun period.",
+      "Desc": "When the heavy attack of any squad member's <color=#FFFFFF>Chain Attack</color> strikes a Stunned enemy affected by an Attribute Anomaly, it triggers <color=#FFFFFF>Lightning Surge</color>, dealing DMG equal to 60% of the original <color=#FFFFFF>Disorder</color> DMG. This effect can trigger once per enemy per Stun period.",
       "Desc2": "..."
     },
     "5": {
@@ -1804,7 +1804,7 @@
     "6": {
       "Level": 6,
       "Name": "Castle of Intertwined Fates",
-      "Desc": "During a single <color=#FFFFFF>[Hunter's Overture]</color>, <color=#FFFFFF>[EX Special Attack]</color> can be used up to 6 times in a row. <color=#FFFFFF>[EX Special Attack: Nocturne Hunt - Recitative]</color> and the DMG from the <color=#FFFFFF>[Lightning Surge]</color> it triggers ignore 12% of the target's DEF. After Kafka uses her <color=#FFFFFF>[Ultimate]</color>, the Energy Cost of the next 6 uses of <color=#FFFFFF>[EX Special Attack: Nocturne Hunt - Recitative]</color> or <color=#FFFFFF>[EX Special Attack: Nocturne Hunt - Aria]</color> is reduced to 50% of the original. Additionally, <color=#FFFFFF>[EX Special Attack: Nocturne Hunt - Recitative]</color> gains an extra 40% Anomaly Buildup Rate. Repeated triggers refresh the number of remaining uses.",
+      "Desc": "During each activation of <color=#FFFFFF>Hunter's Overture</color>, up to 6 consecutive <color=#FFFFFF>EX Special Attacks</color> can be used.  DMG dealt by <color=#FFFFFF>EX Special Attack: Nocturne Hunt - Recitative</color> and the <color=#FFFFFF>Lightning Surge</color> it triggers ignores 30% of the target's DEF. After Kafka uses her <color=#FFFFFF>Ultimate</color>, the Energy cost of the next 6 uses of <color=#FFFFFF>EX Special Attack: Nocturne Hunt - Recitative</color> or <color=#FFFFFF>EX Special Attack: Nocturne Hunt - Aria</color> is reduced to 50% of the original cost. Additionally, the Anomaly Buildup Rate of <color=#FFFFFF>EX Special Attack: Nocturne Hunt - Recitative</color> is increased by an additional 45%. Triggering this effect again resets the number of remaining uses.",
       "Desc2": "..."
     }
   },
@@ -1845,9 +1845,9 @@
   },
   "Strategy": [
     "03",
-    "<IconMap:Icon_GeneralBuff_Thunder>Electric, <IconMap:Icon_AvatarClass_Anomaly> Anomaly on-field DMG dealer",
-    "<Term:1000050></Term> Bounce deals extra <Term:3000003></Term> DMG",
-    "Disorder DMG benefits from the Daze Vulnerability effect even when the target is not Dazed"
+    "<IconMap:Icon_GeneralBuff_Thunder>Electric, <IconMap:Icon_AvatarClass_Anomaly> on-field Anomaly DMG dealer",
+    "<Term:1000050></Term>Ricochet deals extra <Term:3000003></Term> DMG",
+    "Disorder DMG benefits from the Stun DMG Multiplier even when the target is not Stunned"
   ],
   "Potential": [],
   "PotentialDetail": {}
