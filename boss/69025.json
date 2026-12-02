@@ -158,36 +158,6 @@
     "401313": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401314": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401315": { "Hp": 1000, "Atk": 0, "Points": 100000 },
-    "900101": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900102": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900103": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900104": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900105": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900106": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900107": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900108": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900109": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900110": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900111": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900112": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900113": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900114": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900115": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900116": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900117": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900118": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900119": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900120": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900121": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900122": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900123": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900124": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900125": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900126": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900127": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900128": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900129": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900130": { "Hp": 3000, "Atk": 0, "Points": 3000 },
     "900201": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900202": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900203": { "Hp": 3400, "Atk": 0, "Points": 3400 }
@@ -258,7 +228,7 @@
             },
             "69012501": {
               "Title": "Sever Pulse",
-              "Desc": "· Agent Ultimate DMG <color=#2BAD00>increases by 30%</color>, and when Agents Stun enemies, their Stun DMG Multiplier <color=#2BAD00>increases by 50%</color>.\n· After Agents with the Stun specialty use EX Special Attack, when any squad member's attacks hit enemies, ignore <color=#2BAD00>7% All-Attribute RES</color> for 30s, stacking up to 3 times, and the duration of each stack is calculated separately."
+              "Desc": "· Agent Ultimate DMG <color=#2BAD00>increases by 30%</color>, and when Agents Stun enemies, their Stun DMG Multiplier <color=#2BAD00>increases by 50%</color>.\n· After Agents with the Stun specialty use EX Special Attack, when any squad member's attacks hit enemies, ignore <color=#2BAD00>7% All-Attribute DMG RES</color> for 30s, stacking up to 3 times, and the duration of each stack is calculated separately."
             }
           }
         },
@@ -330,7 +300,7 @@
             },
             "69012501": {
               "Title": "Sever Pulse",
-              "Desc": "· Agent Ultimate DMG <color=#2BAD00>increases by 30%</color>, and when Agents Stun enemies, their Stun DMG Multiplier <color=#2BAD00>increases by 50%</color>.\n· After Agents with the Stun specialty use EX Special Attack, when any squad member's attacks hit enemies, ignore <color=#2BAD00>7% All-Attribute RES</color> for 30s, stacking up to 3 times, and the duration of each stack is calculated separately."
+              "Desc": "· Agent Ultimate DMG <color=#2BAD00>increases by 30%</color>, and when Agents Stun enemies, their Stun DMG Multiplier <color=#2BAD00>increases by 50%</color>.\n· After Agents with the Stun specialty use EX Special Attack, when any squad member's attacks hit enemies, ignore <color=#2BAD00>7% All-Attribute DMG RES</color> for 30s, stacking up to 3 times, and the duration of each stack is calculated separately."
             }
           }
         },
@@ -398,11 +368,13 @@
             },
             "69012501": {
               "Title": "Sever Pulse",
-              "Desc": "· Agent Ultimate DMG <color=#2BAD00>increases by 30%</color>, and when Agents Stun enemies, their Stun DMG Multiplier <color=#2BAD00>increases by 50%</color>.\n· After Agents with the Stun specialty use EX Special Attack, when any squad member's attacks hit enemies, ignore <color=#2BAD00>7% All-Attribute RES</color> for 30s, stacking up to 3 times, and the duration of each stack is calculated separately."
+              "Desc": "· Agent Ultimate DMG <color=#2BAD00>increases by 30%</color>, and when Agents Stun enemies, their Stun DMG Multiplier <color=#2BAD00>increases by 50%</color>.\n· After Agents with the Stun specialty use EX Special Attack, when any squad member's attacks hit enemies, ignore <color=#2BAD00>7% All-Attribute DMG RES</color> for 30s, stacking up to 3 times, and the duration of each stack is calculated separately."
             }
           }
         }
       }
     }
-  ]
+  ],
+  "BeginTime": "2025-11-28 04:00:00",
+  "EndTime": "2025-12-12 03:59:59"
 }

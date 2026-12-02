@@ -10,7 +10,7 @@
       "LayerBuff": {
         "62001261": {
           "Title": "Lone Blade's Pride",
-          "Desc": "· Enemy <color=#FE437E>Ether RES</color> and <color=#F0D12B>Physical RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
+          "Desc": "· Enemy <color=#FE437E>Ether DMG RES</color> and <color=#F0D12B>Physical DMG RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
         },
         "62001262": { "Title": "", "Desc": "" }
       },
@@ -206,7 +206,7 @@
       "LayerBuff": {
         "62001261": {
           "Title": "Lone Blade's Pride",
-          "Desc": "· Enemy <color=#FE437E>Ether RES</color> and <color=#F0D12B>Physical RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
+          "Desc": "· Enemy <color=#FE437E>Ether DMG RES</color> and <color=#F0D12B>Physical DMG RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
         },
         "62001262": { "Title": "", "Desc": "" }
       },
@@ -402,7 +402,7 @@
       "LayerBuff": {
         "62001261": {
           "Title": "Lone Blade's Pride",
-          "Desc": "· Enemy <color=#FE437E>Ether RES</color> and <color=#F0D12B>Physical RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
+          "Desc": "· Enemy <color=#FE437E>Ether DMG RES</color> and <color=#F0D12B>Physical DMG RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
         },
         "62001262": { "Title": "", "Desc": "" }
       },
@@ -638,7 +638,7 @@
       "LayerBuff": {
         "62001261": {
           "Title": "Lone Blade's Pride",
-          "Desc": "· Enemy <color=#FE437E>Ether RES</color> and <color=#F0D12B>Physical RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
+          "Desc": "· Enemy <color=#FE437E>Ether DMG RES</color> and <color=#F0D12B>Physical DMG RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
         },
         "62001262": { "Title": "", "Desc": "" }
       },
@@ -874,7 +874,7 @@
       "LayerBuff": {
         "62001261": {
           "Title": "Lone Blade's Pride",
-          "Desc": "· Enemy <color=#FE437E>Ether RES</color> and <color=#F0D12B>Physical RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
+          "Desc": "· Enemy <color=#FE437E>Ether DMG RES</color> and <color=#F0D12B>Physical DMG RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
         },
         "62001262": { "Title": "", "Desc": "" }
       },
@@ -1110,7 +1110,7 @@
       "LayerBuff": {
         "62001261": {
           "Title": "Lone Blade's Pride",
-          "Desc": "· Enemy <color=#FE437E>Ether RES</color> and <color=#F0D12B>Physical RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
+          "Desc": "· Enemy <color=#FE437E>Ether DMG RES</color> and <color=#F0D12B>Physical DMG RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
         },
         "62001262": { "Title": "", "Desc": "" }
       },
@@ -1246,7 +1246,7 @@
       "LayerBuff": {
         "62001261": {
           "Title": "Lone Blade's Pride",
-          "Desc": "· Enemy <color=#FE437E>Ether RES</color> and <color=#F0D12B>Physical RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
+          "Desc": "· Enemy <color=#FE437E>Ether DMG RES</color> and <color=#F0D12B>Physical DMG RES</color> drop by 15%.\n· After using <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color>, for Agents, Attribute Anomaly DMG increases by 15%, CRIT DMG increases by 20%, Sheer DMG increases by 20% for 20s. Repeated triggers refresh duration."
         },
         "62001262": { "Title": "", "Desc": "" }
       },
@@ -1335,5 +1335,7 @@
       "ARankGoal": 420,
       "BRankGoal": 600
     }
-  }
+  },
+  "BeginTime": "2025-08-01 04:00:00",
+  "EndTime": "2025-08-15 03:59:59"
 }

@@ -277,14 +277,14 @@
   },
   "1000054": {
     "Name": "Guardian Aria",
-    "Title": "Guardian's Aria",
-    "Desc": "While in the <Term:1000051></Term> state, all squad members gain the [Guardian Aria] effect, which persists for 15s after Robin exits the [Backstage Concerto] state.\nWhile [Guardian Aria] is active, DEF is increased based on Robin's initial Max HP. The DEF bonus reaches its maximum when Robin's initial Max HP reaches 26,000.",
+    "Title": "Guardian Aria",
+    "Desc": "While in the <Term:1000051></Term> state, all squad members gain the Guardian Aria effect, which persists for an additional 15s after Robin exits the Backstage Concerto state.\nWhile Guardian Aria is active, DEF is increased based on Robin's initial Max HP. The DEF bonus reaches its maximum when Robin's initial Max HP reaches 26,000.",
     "Skill": "Special Attack: All Voices Sing With Me"
   },
   "1000055": {
     "Name": "Rousing Aria",
     "Title": "Rousing Aria",
-    "Desc": "Whenever any squad member gains <Term:1000056></Term>, they enter the [Rousing Aria] state, increasing DMG dealt for 20s. Repeated triggers refresh the duration.",
+    "Desc": "Whenever a squad member gains <Term:1000056></Term>, they enter the Rousing Aria state, increasing their damage for 20s. Repeated triggers reset the duration.",
     "Skill": "Core Passive: Polyphonic Resonance"
   },
   "1000056": {
@@ -294,57 +294,57 @@
     "Skill": "Core Passive: Polyphonic Resonance"
   },
   "1000057": {
-    "Name": "[Wishfire]",
+    "Name": "Wishfire",
     "Title": "Wishfire",
-    "Desc": "When any Agent on the squad triggers <Term:3000039></Term>, Sunbringer gains <color=#FFFFFF>[Wishfire]</color>. When an enemy with <Term:3000038></Term> is defeated, Sunbringer restores <color=#FFFFFF>[Wishfire]</color> based on the number of <color=#FFFFFF>[Gash]</color> stacks on the target.\n<color=#FFFFFF>[Wishfire]</color> caps at 160. With at least 120 <color=#FFFFFF>[Wishfire]</color> and without <Term:1000058></Term>, <Term:1000059></Term>, or <Term:1000060></Term>, hold <IconMap:Icon_Normal> to consume 120 <color=#FFFFFF>[Wishfire]</color> and unleash <color=#FFFFFF>[Basic Attack: Flagbearer - Gathering Blades]</color>.",
+    "Desc": "When any Agent in the squad triggers <Term:3000039></Term>, Sunbringer gains <color=#FFFFFF>Wishfire</color>. When an enemy affected by <Term:3000038></Term> is defeated, Sunbringer recovers <color=#FFFFFF>Wishfire</color> based on the number of <color=#FFFFFF>Gash</color> stacks on the target.\nA maximum of 160 <color=#FFFFFF>Wishfire</color> can be accumulated. When Sunbringer has at least 120 <color=#FFFFFF>Wishfire</color> and holds no <Term:1000058></Term>, <Term:1000059></Term>, or <Term:1000060></Term>, hold <IconMap:Icon_Normal> to consume 120 <color=#FFFFFF>Wishfire</color> and activate <color=#FFFFFF>Basic Attack: Flagbearer - Gathering Blades</color>.",
     "Skill": "Core Passive: Dream Manifestation = Genesis Reconstruction"
   },
   "1000058": {
-    "Name": "[Chain Teeth]",
+    "Name": "Chain Teeth",
     "Title": "Chain Teeth",
-    "Desc": "After Sunbringer uses <color=#FFFFFF>[Basic Attack: Flagbearer - Gathering Blades]</color>, she gains <color=#FFFFFF>[Chain Teeth]</color>;\nWhile you have <color=#FFFFFF>[Chain Teeth]</color>, press <IconMap:Icon_Special> to consume <color=#FFFFFF>[Chain Teeth]</color> and use <color=#FFFFFF>[EX Special Attack: Nightburn - Eternal Darkness's Demise]</color>.",
+    "Desc": "After using <color=#FFFFFF>Basic Attack: Flagbearer - Gathering Blades</color>, Sunbringer gains <color=#FFFFFF>Chain Teeth</color>.\nWhen Sunbringer has <color=#FFFFFF>Chain Teeth</color>, press <IconMap:Icon_SpecialReady_Sunbringer> to consume <color=#FFFFFF>Chain Teeth</color> and activate <color=#FFFFFF>EX Special Attack: Nightburn - Eternal Darkness's Demise</color>.",
     "Skill": "EX Special Attack: Nightburn - Eternal Darkness's Demise"
   },
   "1000059": {
-    "Name": "[Flag Order]",
+    "Name": "Flag Order",
     "Title": "Flag Order",
-    "Desc": "After using <color=#FFFFFF>[Basic Attack: Flagbearer - Gathering Blades]</color>, Sunbringer gains <color=#FFFFFF>[Flag Order]</color>;\nWhile you have <color=#FFFFFF>[Flag Order]</color>, press <IconMap:Icon_Special> to consume <color=#FFFFFF>[Flag Order]</color> and use <color=#FFFFFF>[EX Special Attack: Kindled Light - Torch of Eternal Day]</color>;\nWhen using <color=#FFFFFF>[Ultimate: \"Face the Road Ahead, Together\"]</color>, you can consume <color=#FFFFFF>[Flag Order]</color> to convert it into <Term:1000060></Term>.",
+    "Desc": "After using <color=#FFFFFF>Basic Attack: Flagbearer - Gathering Blades</color>, Sunbringer gains <color=#FFFFFF>Flag Order</color>.\nWhen Sunbringer has <color=#FFFFFF>Flag Order</color>, press <IconMap:Icon_SpecialReady_Sunbringer> to consume <color=#FFFFFF>Flag Order</color> and activate <color=#FFFFFF>EX Special Attack: Kindled Light - Torch of Eternal Day</color>.\nWhen using <color=#FFFFFF>Ultimate: \"Face the Road Ahead, Together\"</color>, <color=#FFFFFF>Flag Order</color> can be consumed and converted into <Term:1000060></Term>.",
     "Skill": "EX Special Attack: Kindled Light - Torch of Eternal Day"
   },
   "1000060": {
-    "Name": "[Wishcore]",
+    "Name": "Wishcore",
     "Title": "Wishcore",
-    "Desc": "When Sunbringer uses <color=#FFFFFF>[Ultimate: \"Face the Road Ahead, Together\"]</color>, she can consume <Term:1000059></Term> to convert it into a <color=#FFFFFF>[Wishcore]</color>;\nWhile holding a <color=#FFFFFF>[Wishcore]</color>, press <IconMap:Icon_UltimateReady> to use <color=#FFFFFF>[Ultimate: \"This Wish, Shall Reshape the World\"]</color>;\nWhen both [Wishcore] and [Decibels] are sufficient, this skill takes priority.",
+    "Desc": "When Sunbringer uses <color=#FFFFFF>Ultimate: \"Face the Road Ahead, Together\"</color>, <Term:1000059></Term> can be consumed and converted into <color=#FFFFFF>Wishcore</color>.\nWhen Sunbringer has <color=#FFFFFF>Wishcore</color>, press <IconMap:Icon_Ult_Sunbringer> to activate <color=#FFFFFF>Ultimate: \"This Wish, Shall Reshape the World\"</color>.\nWhen both <color=#FFFFFF>Wishcore</color> and Decibels are sufficient, this skill takes priority.",
     "Skill": "Ultimate: \"This Wish, Shall Reshape the World\""
   },
   "1000061": {
-    "Name": "[Embermark]",
+    "Name": "Embermark",
     "Title": "Embermark",
-    "Desc": "Some of Sunbringer's skills and the <Term:3000039></Term> dealt by the whole squad's Agents can inflict <color=#FFFFFF>[Embermark]</color> on enemies;\nConsuming <color=#FFFFFF>[Embermark]</color> triggers <Term:1000062></Term>, directly deducting an equal amount of HP;\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when her heavy attacks from an <color=#FFFFFF>[EX Special Attack]</color> or <color=#FFFFFF>[Chain Attack]</color> hit Boss-level enemies, if the target's <color=#FFFFFF>[Embermark]</color> covers all of its remaining HP, the target is executed instantly.",
+    "Desc": "Certain Sunbringer's skills and <Term:3000039></Term> DMG dealt by any Agent in the squad cause enemies to accumulate <color=#FFFFFF>Embermark</color>.\nRemoving <color=#FFFFFF>Embermark</color> triggers <Term:1000062></Term>, directly reducing the target's HP by an equivalent amount.\nWhen Sunbringer's attacks hit Normal or Elite enemies, or when the heavy attack of an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Chain Attack</color> hits a Boss enemy, if the target's accumulated <color=#FFFFFF>Embermark</color> is equal to or greater than its remaining HP, the target is executed.",
     "Skill": "Core Passive: Dream Manifestation = Genesis Reconstruction"
   },
   "1000062": {
-    "Name": "[Emberburst]",
+    "Name": "Emberburst",
     "Title": "Emberburst",
-    "Desc": "When the Finishing Move of Eldreda's <color=#FFFFFF>[EX Special Attack: Kindled Light - Torch of Eternal Day]</color> or <color=#FFFFFF>[Ultimate: \"This Wish, Shall Reshape the World\"]</color> hits an enemy, it removes all <Term:1000061></Term> from the target and triggers <color=#FFFFFF>[Emberburst]</color> once, directly deducting an equal amount of HP.",
+    "Desc": "When the Finishing Move of Eldreda's <color=#FFFFFF>EX Special Attack: Kindled Light - Torch of Eternal Day</color> or <color=#FFFFFF>Ultimate: \"This Wish, Shall Reshape the World\"</color> hits an enemy, all <Term:1000061></Term> on the target is removed to trigger one instance of <color=#FFFFFF>Emberburst</color>, directly reducing the target's HP by an equivalent amount.",
     "Skill": "Core Passive: Dream Manifestation = Genesis Reconstruction"
   },
   "1000063": {
-    "Name": "[Eternal Day]",
+    "Name": "Eternal Day",
     "Title": "Eternal Day",
-    "Desc": "When Sunbringer enters combat, she gains <color=#FFFFFF>[Eternal Day]</color>, which increases CRIT Rate and makes her DMG ignore part of the target's DEF;\nWhenever Sunbringer uses any <color=#FFFFFF>[EX Special Attack]</color> or <color=#FFFFFF>[Basic Attack: Flagbearer - Gathering Blades]</color>, she regains <color=#FFFFFF>[Eternal Day]</color>;\nWhen Dracaene or other squad members are the active Character, the duration of <color=#FFFFFF>[Eternal Day]</color> no longer decreases.",
+    "Desc": "Upon entering combat, Sunbringer gains the <color=#FFFFFF>Eternal Day</color> effect, increasing CRIT Rate and causing DMG dealt to ignore a portion of the target's DEF.\nSunbringer regains the <color=#FFFFFF>Eternal Day</color> effect when using any <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Basic Attack: Flagbearer - Gathering Blades</color>.\nWhile controlling Dracaene or when another squad member is the active Agent, the duration of <color=#FFFFFF>Eternal Day</color> stops decreasing.",
     "Skill": "Core Passive: Dream Manifestation = Genesis Reconstruction"
   },
   "1000064": {
-    "Name": "[All Wishes United]",
+    "Name": "All Wishes United",
     "Title": "All Wishes United",
-    "Desc": "When Sunbringer triggers <color=#FFFFFF>[Additional Ability: Mark of a Leader]</color>, all <color=#FFFFFF>[Armorer]</color> Agents on the squad enter the <color=#FFFFFF>[All Wishes United]</color> state.\nWhile in the <color=#FFFFFF>[All Wishes United]</color> state, <Term:3000015></Term> is increased. Re-entering the state refreshes its duration.",
+    "Desc": "When Sunbringer triggers <color=#FFFFFF>Additional Ability: Mark of a Leader</color>, all <color=#FFFFFF>Armorer</color> Agents in the squad enter the <color=#FFFFFF>All Wishes United</color> state.\nWhile in the <color=#FFFFFF>All Wishes United</color> state, <Term:3000015></Term> is increased. Entering this state again resets its duration.",
     "Skill": "Additional Ability: Mark of a Leader"
   },
   "1000065": {
-    "Name": "[Tune-Up]",
-    "Title": "",
-    "Desc": "When Sunbringer lands <color=#FFFFFF>[Ultimate: \"Face the Road Ahead, Together\"]</color> on a Stunned enemy while not holding <Term:1000059></Term>, she gains the <color=#FFFFFF>[Prep]</color> effect;\nWhile Sunbringer has the <color=#FFFFFF>[Prep]</color> effect, the next time she gains a <color=#FFFFFF>[Flag Order]</color>, the <color=#FFFFFF>[Prep]</color> effect is consumed and the <color=#FFFFFF>[Flag Order]</color> is converted into <Term:1000060></Term>.",
+    "Name": "Preparation",
+    "Title": "Preparations",
+    "Desc": "When Sunbringer hits a Stunned enemy with <color=#FFFFFF>Ultimate: \"Face the Road Ahead, Together\"</color>, if Sunbringer does not have <Term:1000059></Term>, the <color=#FFFFFF>Preparation</color> effect is gained.\nWhile Sunbringer has the <color=#FFFFFF>Preparation</color> effect, the next time <color=#FFFFFF>Flag Order</color> is gained, the <color=#FFFFFF>Preparation</color> effect is consumed, converting <color=#FFFFFF>Flag Order</color> into <Term:1000060></Term>. This effect does not stack.",
     "Skill": "Ultimate: \"Face the Road Ahead, Together\""
   },
   "2000001": {
@@ -638,7 +638,7 @@
   "3000043": {
     "Name": "Blade Etiquette",
     "Title": "Blade Etiquette",
-    "Desc": "Alice's exclusive combat resource.\nWhen Alice's attacks hit enemies or she triggers <Term:3000006></Term> via Attribute Anomaly buildup, Blade Etiquette is accumulated. With <color=#FFAF2C>at least 1 bar of</color> Blade Etiquette, hold <IconMap:Icon_Normal> to unleash Basic Attack: Starshine Waltz. Continuously <color=#FFAF2C>hold</color> to charge, consuming Blade Etiquette in the process, up to a <color=#FFAF2C>maximum of 3 bars</color>. The higher the charge level, the more powerful the final slash.",
+    "Desc": "Alice's exclusive combat resource.\nWhen Alice's attacks hit enemies, or when she triggers <Term:3000006></Term> via Attribute Anomaly Buildup, Blade Etiquette is accumulated. With <color=#FFAF2C>at least 1 bar of</color> Blade Etiquette, hold <IconMap:Icon_Normal> to unleash Basic Attack: Starshine Waltz. Continuously <color=#FFAF2C>hold</color> to charge, consuming Blade Etiquette in the process, up to a <color=#FFAF2C>maximum of 3 bars</color>. The higher the charge level, the more powerful the final slash.",
     "Skill": ""
   },
   "3000044": {
@@ -806,7 +806,7 @@
   "4000027": {
     "Name": "Disorder",
     "Title": "Disorder",
-    "Desc": "After triggering Disorder, this Agent's DMG ignores <color=#2BAD00>6%</color> of the target's All-Attribute RES for <color=#2BAD00>12</color>s. Repeated triggers reset the duration.",
+    "Desc": "After triggering Disorder, this Agent's DMG ignore <color=#2BAD00>6%</color> of the target's All-Attribute DMG RES for <color=#2BAD00>12</color>s. Repeated triggers reset the duration.",
     "Skill": ""
   },
   "4000028": {
@@ -978,8 +978,8 @@
     "Skill": ""
   },
   "4000056": {
-    "Name": "Class",
-    "Title": "Class",
+    "Name": "Specialty",
+    "Title": "Specialty",
     "Desc": "An Agent's combat role. Deploying Agents with eligible roles activates the corresponding Bonds.",
     "Skill": ""
   },

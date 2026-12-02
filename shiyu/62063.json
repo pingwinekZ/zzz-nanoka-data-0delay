@@ -1,0 +1,1011 @@
+{
+  "Id": 62063,
+  "Name": "Critical Node",
+  "Priority": 1,
+  "Zone": {
+    "6206301": {
+      "Name": "Critical Node: First Frontier",
+      "StageNum": 1,
+      "MonsterLevel": 50,
+      "LayerBuff": {
+        "62001631": {
+          "Title": "Molten Edge Inferno",
+          "Desc": "· Agent DEF increases by 15%, and Sharp DMG increases by 20%.\n· When an <color=#FFFFFF>Armorer</color> specialty Agent's attack hits an enemy, it ignores 20% of the enemy's <color=#FF5521>Fire DMG RES</color>. After <color=#FFFFFF>Defensive Assist</color> hits an enemy, it also builds up 5% Daze on the target."
+        }
+      },
+      "Child": [],
+      "LayerRoom": {
+        "62063011": {
+          "MonsterIcon": "",
+          "MonsterList": {
+            "11253": {
+              "Id": 10006,
+              "Name": "Light Jaeger",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_LightJaeger.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": 0,
+                "Physical": 1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 206881.8675,
+                "Attack": 1718,
+                "Defence": 473.6,
+                "Stun": 1068,
+                "AttributeInfliction": 0
+              }
+            },
+            "11274": {
+              "Id": 10007,
+              "Name": "Rookie Jaeger",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster-MeleeJaeger.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": 0,
+                "Physical": 1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 252937.4925,
+                "Attack": 1718,
+                "Defence": 473.6,
+                "Stun": 1602,
+                "AttributeInfliction": 0
+              }
+            },
+            "11443": {
+              "Id": 20008,
+              "Name": "Lightfoot Rover",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_LightfootRover.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": -1,
+                "Physical": 1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 1307427.0825,
+                "Attack": 2056.3939393939395,
+                "Defence": 639.36,
+                "Stun": 6233.56,
+                "AttributeInfliction": 0
+              }
+            },
+            "11454": {
+              "Id": 20007,
+              "Name": "Heavy Striker",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_HeavyStriker.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": -1,
+                "Physical": 1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 1550048.115,
+                "Attack": 2394.787878787879,
+                "Defence": 639.36,
+                "Stun": 5936.3,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "200": "Physical", "201": "Fire" },
+          "MonsterResistance": { "205": "Ether" },
+          "WavesNum": 3
+        },
+        "62063012": {
+          "MonsterIcon": "",
+          "MonsterList": {
+            "11381": {
+              "Id": 20010,
+              "Name": "Tarasque Mixer",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_TarasqueMixer.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 0,
+                "Electric": 1,
+                "Ether": 1,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 1627605.7874999999,
+                "Attack": 2290.666666666667,
+                "Defence": 639.36,
+                "Stun": 6233.56,
+                "AttributeInfliction": 0
+              }
+            },
+            "31151": {
+              "Id": 10033,
+              "Name": "Miasmic Trooper - Shieldguard",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_MiasmaWalkerGuardJaeger.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 299914.23,
+                "Attack": 1874.1818181818182,
+                "Defence": 544.64,
+                "Stun": 1174.8,
+                "AttributeInfliction": 0
+              }
+            },
+            "31161": {
+              "Id": 10034,
+              "Name": "Miasmic Trooper - Cannoneer",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_MiasmaWalkerGrenadierJaeger.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 299914.23,
+                "Attack": 1691.969696969697,
+                "Defence": 473.6,
+                "Stun": 1174.8,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "203": "Electric" },
+          "MonsterResistance": {},
+          "WavesNum": 4
+        }
+      },
+      "GoalType": 0,
+      "SsRankGoal": 0,
+      "SRankGoal": 300,
+      "ARankGoal": 420,
+      "BRankGoal": 600
+    },
+    "6206302": {
+      "Name": "Critical Node: Second Frontier",
+      "StageNum": 2,
+      "MonsterLevel": 55,
+      "LayerBuff": {
+        "62001631": {
+          "Title": "Molten Edge Inferno",
+          "Desc": "· Agent DEF increases by 15%, and Sharp DMG increases by 20%.\n· When an <color=#FFFFFF>Armorer</color> specialty Agent's attack hits an enemy, it ignores 20% of the enemy's <color=#FF5521>Fire DMG RES</color>. After <color=#FFFFFF>Defensive Assist</color> hits an enemy, it also builds up 5% Daze on the target."
+        }
+      },
+      "Child": [],
+      "LayerRoom": {
+        "62063021": {
+          "MonsterIcon": "",
+          "MonsterList": {
+            "11482": {
+              "Id": 100271,
+              "Name": "Vicious Striker",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_ViciousStrikerPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 376438.84249999997,
+                "Attack": 1494,
+                "Defence": 551.1999999999999,
+                "Stun": 1728,
+                "AttributeInfliction": 0
+              }
+            },
+            "11492": {
+              "Id": 100281,
+              "Name": "Greedy Ranger",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_GreedyRangerPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 376438.84249999997,
+                "Attack": 1826,
+                "Defence": 551.1999999999999,
+                "Stun": 1728,
+                "AttributeInfliction": 0
+              }
+            },
+            "11512": {
+              "Id": 200131,
+              "Name": "Wicked Wraith",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_WickedWraithPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": -1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 2491679.6799999997,
+                "Attack": 2794.3333333333335,
+                "Defence": 689,
+                "Stun": 7626.24,
+                "AttributeInfliction": 0
+              }
+            },
+            "11522": {
+              "Id": 200141,
+              "Name": "Ruthless Fiend",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_RuthlessFiendPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": -1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 2395170.96,
+                "Attack": 2628.3333333333335,
+                "Defence": 620.1,
+                "Stun": 9125.76,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "201": "Fire" },
+          "MonsterResistance": { "203": "Electric" },
+          "WavesNum": 4
+        },
+        "62063022": {
+          "MonsterIcon": "",
+          "MonsterList": {
+            "11046": {
+              "Id": 20020,
+              "Name": "Enraged Sweeper",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_RagingGuy.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 0,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": -1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 1853131.9274999998,
+                "Attack": 2324,
+                "Defence": 744.12,
+                "Stun": 6403.2,
+                "AttributeInfliction": 0
+              }
+            },
+            "11052": {
+              "Id": 300021,
+              "Name": "Guardian MK II",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_GuardianPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": -1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 2395170.96,
+                "Attack": 2932.666666666667,
+                "Defence": 744.12,
+                "Stun": 9125.76,
+                "AttributeInfliction": 0
+              }
+            },
+            "11162": {
+              "Id": 100051,
+              "Name": "Harrier Jaeger",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_StrikeJaegerPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 0,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 442788.58749999997,
+                "Attack": 1826,
+                "Defence": 551.1999999999999,
+                "Stun": 1728,
+                "AttributeInfliction": 0
+              }
+            },
+            "11252": {
+              "Id": 100061,
+              "Name": "Scout Jaeger",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_LightJaegerPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 0,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 376438.84249999997,
+                "Attack": 1826,
+                "Defence": 551.1999999999999,
+                "Stun": 1728,
+                "AttributeInfliction": 0
+              }
+            },
+            "11282": {
+              "Id": 100081,
+              "Name": "Patrol Jaeger",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_HeavyJaeger_Pro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 0,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 376438.84249999997,
+                "Attack": 1660,
+                "Defence": 633.88,
+                "Stun": 1728,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "203": "Electric" },
+          "MonsterResistance": { "201": "Fire" },
+          "WavesNum": 4
+        }
+      },
+      "GoalType": 0,
+      "SsRankGoal": 0,
+      "SRankGoal": 300,
+      "ARankGoal": 420,
+      "BRankGoal": 600
+    },
+    "6206303": {
+      "Name": "Critical Node: Third Frontier",
+      "StageNum": 3,
+      "MonsterLevel": 60,
+      "LayerBuff": {
+        "62001631": {
+          "Title": "Molten Edge Inferno",
+          "Desc": "· Agent DEF increases by 15%, and Sharp DMG increases by 20%.\n· When an <color=#FFFFFF>Armorer</color> specialty Agent's attack hits an enemy, it ignores 20% of the enemy's <color=#FF5521>Fire DMG RES</color>. After <color=#FFFFFF>Defensive Assist</color> hits an enemy, it also builds up 5% Daze on the target."
+        }
+      },
+      "Child": [],
+      "LayerRoom": {
+        "62063031": {
+          "MonsterIcon": "",
+          "MonsterList": {
+            "11332": {
+              "Id": 100161,
+              "Name": "Arsonist",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_ThugPyromaniacPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": 0,
+                "Physical": 1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 559043.037,
+                "Attack": 1583.181818181818,
+                "Defence": 635.2,
+                "Stun": 1854,
+                "AttributeInfliction": 0
+              }
+            },
+            "11342": {
+              "Id": 100151,
+              "Name": "Looter",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_ThugRaiderPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": 0,
+                "Physical": 1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 657577.9349999999,
+                "Attack": 1847.0454545454545,
+                "Defence": 635.2,
+                "Stun": 1854,
+                "AttributeInfliction": 0
+              }
+            },
+            "11352": {
+              "Id": 200171,
+              "Name": "Wanted Enforcer",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_ThugBulkyEnforcerPro.png",
+              "Element": {
+                "Ice": -1,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": 0,
+                "Physical": 1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 3524047.695,
+                "Attack": 2814.5454545454545,
+                "Defence": 794,
+                "Stun": 7792.9800000000005,
+                "AttributeInfliction": 0
+              }
+            },
+            "31322": {
+              "Id": 20031,
+              "Name": "Miasmic - Wicked Wraith",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_MiasmaWickedWraith.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": -1,
+                "Ether": 0,
+                "Physical": 1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 6882377.607,
+                "Attack": 3899.3181818181815,
+                "Defence": 794,
+                "Stun": 11045.720000000001,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "200": "Physical", "201": "Fire" },
+          "MonsterResistance": { "203": "Electric" },
+          "WavesNum": 3
+        },
+        "62063032": {
+          "MonsterIcon": "",
+          "MonsterList": {
+            "11261": {
+              "Id": 200091,
+              "Name": "Assault Gunner",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_HeavyFirepowerPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": -1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 2703602.1599999997,
+                "Attack": 2726.590909090909,
+                "Defence": 857.5200000000001,
+                "Stun": 5465.18,
+                "AttributeInfliction": 0
+              }
+            },
+            "11442": {
+              "Id": 200081,
+              "Name": "Lightfoot Rover MK II",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_LightfootRoverPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": -1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 2993099.3189999997,
+                "Attack": 2667.9545454545455,
+                "Defence": 857.5200000000001,
+                "Stun": 8182.320000000001,
+                "AttributeInfliction": 0
+              }
+            },
+            "11452": {
+              "Id": 200071,
+              "Name": "Heavy Striker MK II",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_HeavyStrikerPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": -1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 3700351.8719999995,
+                "Attack": 3254.3181818181815,
+                "Defence": 857.5200000000001,
+                "Stun": 8182.320000000001,
+                "AttributeInfliction": 0
+              }
+            },
+            "31151": {
+              "Id": 10033,
+              "Name": "Miasmic Trooper - Shieldguard",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_MiasmaWalkerGuardJaeger.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 662871.132,
+                "Attack": 2110.909090909091,
+                "Defence": 730.48,
+                "Stun": 1359.6000000000001,
+                "AttributeInfliction": 0
+              }
+            },
+            "31161": {
+              "Id": 10034,
+              "Name": "Miasmic Trooper - Cannoneer",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_MiasmaWalkerGrenadierJaeger.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 662871.132,
+                "Attack": 1905.681818181818,
+                "Defence": 635.2,
+                "Stun": 1359.6000000000001,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "203": "Electric" },
+          "MonsterResistance": { "201": "Fire" },
+          "WavesNum": 3
+        }
+      },
+      "GoalType": 0,
+      "SsRankGoal": 0,
+      "SRankGoal": 300,
+      "ARankGoal": 420,
+      "BRankGoal": 600
+    },
+    "6206304": {
+      "Name": "Critical Node: Fourth Frontier",
+      "StageNum": 4,
+      "MonsterLevel": 65,
+      "LayerBuff": {
+        "62001631": {
+          "Title": "Molten Edge Inferno",
+          "Desc": "· Agent DEF increases by 15%, and Sharp DMG increases by 20%.\n· When an <color=#FFFFFF>Armorer</color> specialty Agent's attack hits an enemy, it ignores 20% of the enemy's <color=#FF5521>Fire DMG RES</color>. After <color=#FFFFFF>Defensive Assist</color> hits an enemy, it also builds up 5% Daze on the target."
+        }
+      },
+      "Child": [],
+      "LayerRoom": {
+        "62063041": {
+          "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Hayyot.png",
+          "MonsterList": {
+            "31192": {
+              "Id": 30039,
+              "Name": "Haytor",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_Hayyot.png",
+              "Element": {
+                "Ice": 1,
+                "Fire": 1,
+                "Electric": -1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 15916155,
+                "Attack": 4457.454545454545,
+                "Defence": 1588,
+                "Stun": 15243.800000000001,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "201": "Fire", "202": "Ice" },
+          "MonsterResistance": { "203": "Electric" },
+          "WavesNum": 1
+        },
+        "62063042": {
+          "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Harvester.png",
+          "MonsterList": {
+            "11791": {
+              "Id": 30027,
+              "Name": "Lumberjack",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_Harvester.png",
+              "Element": {
+                "Ice": -1,
+                "Fire": 0,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 10611121.35,
+                "Attack": 4457.454545454545,
+                "Defence": 952.8000000000001,
+                "Stun": 13413.400000000001,
+                "AttributeInfliction": 0
+              }
+            },
+            "31152": {
+              "Id": 10033,
+              "Name": "Miasmic Trooper - Shieldguard",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_MiasmaWalkerGuardJaeger.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 881417.6910000001,
+                "Attack": 2228.7272727272725,
+                "Defence": 730.48,
+                "Stun": 2178,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "203": "Electric" },
+          "MonsterResistance": { "202": "Ice" },
+          "WavesNum": 2
+        }
+      },
+      "GoalType": 0,
+      "SsRankGoal": 0,
+      "SRankGoal": 300,
+      "ARankGoal": 420,
+      "BRankGoal": 600
+    },
+    "6206305": {
+      "Name": "",
+      "StageNum": 5,
+      "MonsterLevel": 0,
+      "LayerBuff": {
+        "62001631": {
+          "Title": "Molten Edge Inferno",
+          "Desc": "· Agent DEF increases by 15%, and Sharp DMG increases by 20%.\n· When an <color=#FFFFFF>Armorer</color> specialty Agent's attack hits an enemy, it ignores 20% of the enemy's <color=#FF5521>Fire DMG RES</color>. After <color=#FFFFFF>Defensive Assist</color> hits an enemy, it also builds up 5% Daze on the target."
+        },
+        "62001632": {
+          "Title": "Burning Embers Chain",
+          "Desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents' <color=#FF5521>Fire Anomaly Buildup Rate</color> increases by 10%, and <color=#FF5521>Fire Anomaly DMG</color> dealt increases by 10%.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad recovers 20 Energy and their Anomaly Proficiency increases by 60 for 20s. This effect can trigger once every 20s."
+        },
+        "62001633": {
+          "Title": "Gale-Riding Breakthrough",
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30%, and their ATK increases by 10%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind DMG RES</color> on hit, and <color=#FFFFFF>Basic Attack</color> DMG increases by 40%, lasting 15s. Repeated triggers reset the duration."
+        }
+      },
+      "Child": [62063051, 62063052, 62063053],
+      "LayerRoom": {},
+      "GoalType": 3,
+      "SsRankGoal": 0,
+      "SRankGoal": 1270001003,
+      "ARankGoal": 1270001002,
+      "BRankGoal": 1270001001
+    },
+    "62063051": {
+      "Name": "Room 1",
+      "StageNum": 5,
+      "MonsterLevel": 70,
+      "LayerBuff": {
+        "62001001": {
+          "Title": "",
+          "Desc": "· In this stage, dealing DMG to enemies earns you <color=#FFAF2C>DMG Score</color>. Defeating a single <color=#FFFFFF>normal/elite enemy</color> will grant you an instance of <color=#FFAF2C>Elimination Score</color>.\n· In this stage, scores earned at different times will receive additional <color=#FFAF2C>multiplier bonuses</color>. The earlier in the challenge, the higher the multiplier. The <color=#FFAF2C>total score cap (including bonus) is 50,000</color>."
+        },
+        "62001002": { "Title": "", "Desc": "" },
+        "62001631": {
+          "Title": "Molten Edge Inferno",
+          "Desc": "· Agent DEF increases by 15%, and Sharp DMG increases by 20%.\n· When an <color=#FFFFFF>Armorer</color> specialty Agent's attack hits an enemy, it ignores 20% of the enemy's <color=#FF5521>Fire DMG RES</color>. After <color=#FFFFFF>Defensive Assist</color> hits an enemy, it also builds up 5% Daze on the target."
+        }
+      },
+      "Child": [],
+      "LayerRoom": {
+        "62063051": {
+          "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_EvolvedTepes.png",
+          "MonsterList": {
+            "31782": {
+              "Id": 10046,
+              "Name": "Special Offensive - Strike Jaeger",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_EvolvedBlader.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 0,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 2264304.195,
+                "Attack": 1931.909090909091,
+                "Defence": 635.2,
+                "Stun": 2855.25,
+                "AttributeInfliction": 0
+              }
+            },
+            "31832": {
+              "Id": 20037,
+              "Name": "Special Offensive - Lightfoot Rover",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_EvolvedFootRover.png",
+              "Element": {
+                "Ice": -1,
+                "Fire": 1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 7464162.824999999,
+                "Attack": 2665.545454545455,
+                "Defence": 857.5200000000001,
+                "Stun": 12600.7,
+                "AttributeInfliction": 0
+              }
+            },
+            "32001": {
+              "Id": 30056,
+              "Name": "Metamorphosed - Tepes",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_EvolvedTepes.png",
+              "Element": {
+                "Ice": -1,
+                "Fire": 1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 51698070.9,
+                "Attack": 3521.454545454546,
+                "Defence": 952.8000000000001,
+                "Stun": 17585.05,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "201": "Fire", "203": "Electric" },
+          "MonsterResistance": { "202": "Ice" },
+          "WavesNum": 2
+        }
+      },
+      "GoalType": 2,
+      "SsRankGoal": 0,
+      "SRankGoal": 25000,
+      "ARankGoal": 16000,
+      "BRankGoal": 8000
+    },
+    "62063052": {
+      "Name": "Room 2",
+      "StageNum": 5,
+      "MonsterLevel": 70,
+      "LayerBuff": {
+        "62001001": {
+          "Title": "",
+          "Desc": "· In this stage, dealing DMG to enemies earns you <color=#FFAF2C>DMG Score</color>. Defeating a single <color=#FFFFFF>normal/elite enemy</color> will grant you an instance of <color=#FFAF2C>Elimination Score</color>.\n· In this stage, scores earned at different times will receive additional <color=#FFAF2C>multiplier bonuses</color>. The earlier in the challenge, the higher the multiplier. The <color=#FFAF2C>total score cap (including bonus) is 50,000</color>."
+        },
+        "62001002": { "Title": "", "Desc": "" },
+        "62001632": {
+          "Title": "Burning Embers Chain",
+          "Desc": "· <color=#FFFFFF>Anomaly</color> specialty Agents' <color=#FF5521>Fire Anomaly Buildup Rate</color> increases by 10%, and <color=#FF5521>Fire Anomaly DMG</color> dealt increases by 10%.\n· When an Agent deals <color=#FFFFFF>Attribute Anomaly</color> DMG and triggers a critical hit, the whole squad recovers 20 Energy and their Anomaly Proficiency increases by 60 for 20s. This effect can trigger once every 20s."
+        }
+      },
+      "Child": [],
+      "LayerRoom": {
+        "62063052": {
+          "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Avarus.png",
+          "MonsterList": {
+            "11502": {
+              "Id": 200121,
+              "Name": "Frenzied Maniac",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_FrenziedManiacPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": -1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 4843232.1450000005,
+                "Attack": 2592.1818181818185,
+                "Defence": 794,
+                "Stun": 7111.1,
+                "AttributeInfliction": 0
+              }
+            },
+            "11512": {
+              "Id": 200131,
+              "Name": "Wicked Wraith",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_WickedWraithPro.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": -1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 6985445.76,
+                "Attack": 2469.909090909091,
+                "Defence": 794,
+                "Stun": 9334.2,
+                "AttributeInfliction": 0
+              }
+            },
+            "31012": {
+              "Id": 930169,
+              "Name": "Miasma Ravager - Avarus",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_Avarus.png",
+              "Element": {
+                "Ice": -1,
+                "Fire": 1,
+                "Electric": 0,
+                "Ether": 1,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 65369339.64,
+                "Attack": 3179.0909090909095,
+                "Defence": 952.8000000000001,
+                "Stun": 15486.5,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "201": "Fire", "205": "Ether" },
+          "MonsterResistance": { "202": "Ice" },
+          "WavesNum": 2
+        }
+      },
+      "GoalType": 2,
+      "SsRankGoal": 0,
+      "SRankGoal": 25000,
+      "ARankGoal": 16000,
+      "BRankGoal": 8000
+    },
+    "62063053": {
+      "Name": "Room 3",
+      "StageNum": 5,
+      "MonsterLevel": 70,
+      "LayerBuff": {
+        "62001001": {
+          "Title": "",
+          "Desc": "· In this stage, dealing DMG to enemies earns you <color=#FFAF2C>DMG Score</color>. Defeating a single <color=#FFFFFF>normal/elite enemy</color> will grant you an instance of <color=#FFAF2C>Elimination Score</color>.\n· In this stage, scores earned at different times will receive additional <color=#FFAF2C>multiplier bonuses</color>. The earlier in the challenge, the higher the multiplier. The <color=#FFAF2C>total score cap (including bonus) is 50,000</color>."
+        },
+        "62001002": { "Title": "", "Desc": "" },
+        "62001633": {
+          "Title": "Gale-Riding Breakthrough",
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30%, and their ATK increases by 10%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind DMG RES</color> on hit, and <color=#FFFFFF>Basic Attack</color> DMG increases by 40%, lasting 15s. Repeated triggers reset the duration."
+        }
+      },
+      "Child": [],
+      "LayerRoom": {
+        "62063053": {
+          "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_Sentinel.png",
+          "MonsterList": {
+            "31303": {
+              "Id": 20026,
+              "Name": "Miasmic - Frenzied Maniac",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_MiasmaFrenziedManiac.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 0,
+                "Electric": 0,
+                "Ether": 1,
+                "Physical": -1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 5463900.585,
+                "Attack": 2836.727272727273,
+                "Defence": 857.5200000000001,
+                "Stun": 10285.95,
+                "AttributeInfliction": 0
+              }
+            },
+            "31313": {
+              "Id": 20027,
+              "Name": "Miasmic - Trinox",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv02/Monster_MiasmaTrinox.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 0,
+                "Electric": 0,
+                "Ether": 1,
+                "Physical": -1,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 7892174.114999999,
+                "Attack": 2836.727272727273,
+                "Defence": 857.5200000000001,
+                "Stun": 11829.9,
+                "AttributeInfliction": 0
+              }
+            },
+            "31531": {
+              "Id": 30048,
+              "Name": "Airspace Sentinel",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_Sentinel.png",
+              "Element": {
+                "Ice": 1,
+                "Fire": 0,
+                "Electric": 0,
+                "Ether": -1,
+                "Physical": 0,
+                "Wind": 1
+              },
+              "Stats": {
+                "Hp": 52724088,
+                "Attack": 3179.0909090909095,
+                "Defence": 952.8000000000001,
+                "Stun": 21119.45,
+                "AttributeInfliction": 0
+              }
+            }
+          },
+          "MonsterWeakness": { "202": "Ice", "204": "Wind" },
+          "MonsterResistance": { "205": "Ether" },
+          "WavesNum": 2
+        }
+      },
+      "GoalType": 2,
+      "SsRankGoal": 0,
+      "SRankGoal": 25000,
+      "ARankGoal": 16000,
+      "BRankGoal": 8000
+    }
+  },
+  "BeginTime": "2026-12-11 04:00:00",
+  "EndTime": "2026-12-25 03:59:59"
+}

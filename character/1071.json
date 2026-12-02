@@ -1960,7 +1960,7 @@
     "1": {
       "Level": 1,
       "Name": "Spearhead Advance",
-      "Desc": "When Caesar becomes the active character in combat, she instantly buffs all squad members with a <color=#FFFFFF>Radiant Aegis</color> shield. This effect can trigger once every 300s. While <color=#FFFFFF>Radiant Aegis</color> is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute RES reduction.",
+      "Desc": "When Caesar becomes the active character in combat, she instantly buffs all squad members with a <color=#FFFFFF>Radiant Aegis</color> shield. This effect can trigger once every 300s. While <color=#FFFFFF>Radiant Aegis</color> is active, enemies within a 5m radius of the shield bearer suffer a 15% All-Attribute DMG RES reduction.",
       "Desc2": "\"Big Daddy taught me that this is when you form a spearheaded formation with overwhelming force and strike at the enemy's weakest point—\"\n\"And I'll be leading the charge, of course!\""
     },
     "2": {

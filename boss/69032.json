@@ -158,36 +158,6 @@
     "401313": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401314": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401315": { "Hp": 1000, "Atk": 0, "Points": 100000 },
-    "900101": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900102": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900103": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900104": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900105": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900106": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900107": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900108": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900109": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900110": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900111": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900112": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900113": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900114": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900115": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900116": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900117": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900118": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900119": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900120": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900121": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900122": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900123": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900124": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900125": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900126": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900127": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900128": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900129": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900130": { "Hp": 3000, "Atk": 0, "Points": 3000 },
     "900201": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900202": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900203": { "Hp": 3400, "Atk": 0, "Points": 3400 }
@@ -262,7 +232,7 @@
             },
             "69013202": {
               "Title": "Psychics",
-              "Desc": "· After an Agent inflicts an Attribute Anomaly on an enemy, the enemy's All-Attribute RES is reduced by <color=#2BAD00>10%</color>, and <color=#FE437E>Ether RES</color> is reduced by <color=#2BAD00>15%</color> for 15s. Repeated triggers refresh the duration.\n· Agent EX Special Attack, Chain Attack, and Ultimate Anomaly Buildup increases by <color=#2BAD00>15%</color>. Agent Attribute Anomaly DMG increases by <color=#2BAD00>15%</color>, and Abloom DMG increases by <color=#2BAD00>20%</color>."
+              "Desc": "· After an Agent inflicts an Attribute Anomaly on an enemy, the enemy's All-Attribute DMG RES is reduced by <color=#2BAD00>10%</color>, and <color=#FE437E>Ether DMG RES</color> is reduced by <color=#2BAD00>15%</color> for 15s. Repeated triggers refresh the duration.\n· Agent EX Special Attack, Chain Attack, and Ultimate Anomaly Buildup increases by <color=#2BAD00>15%</color>. Agent Attribute Anomaly DMG increases by <color=#2BAD00>15%</color>, and Abloom DMG increases by <color=#2BAD00>20%</color>."
             }
           }
         },
@@ -334,7 +304,7 @@
             },
             "69013202": {
               "Title": "Psychics",
-              "Desc": "· After an Agent inflicts an Attribute Anomaly on an enemy, the enemy's All-Attribute RES is reduced by <color=#2BAD00>10%</color>, and <color=#FE437E>Ether RES</color> is reduced by <color=#2BAD00>15%</color> for 15s. Repeated triggers refresh the duration.\n· Agent EX Special Attack, Chain Attack, and Ultimate Anomaly Buildup increases by <color=#2BAD00>15%</color>. Agent Attribute Anomaly DMG increases by <color=#2BAD00>15%</color>, and Abloom DMG increases by <color=#2BAD00>20%</color>."
+              "Desc": "· After an Agent inflicts an Attribute Anomaly on an enemy, the enemy's All-Attribute DMG RES is reduced by <color=#2BAD00>10%</color>, and <color=#FE437E>Ether DMG RES</color> is reduced by <color=#2BAD00>15%</color> for 15s. Repeated triggers refresh the duration.\n· Agent EX Special Attack, Chain Attack, and Ultimate Anomaly Buildup increases by <color=#2BAD00>15%</color>. Agent Attribute Anomaly DMG increases by <color=#2BAD00>15%</color>, and Abloom DMG increases by <color=#2BAD00>20%</color>."
             }
           }
         },
@@ -397,11 +367,13 @@
             },
             "69013202": {
               "Title": "Psychics",
-              "Desc": "· After an Agent inflicts an Attribute Anomaly on an enemy, the enemy's All-Attribute RES is reduced by <color=#2BAD00>10%</color>, and <color=#FE437E>Ether RES</color> is reduced by <color=#2BAD00>15%</color> for 15s. Repeated triggers refresh the duration.\n· Agent EX Special Attack, Chain Attack, and Ultimate Anomaly Buildup increases by <color=#2BAD00>15%</color>. Agent Attribute Anomaly DMG increases by <color=#2BAD00>15%</color>, and Abloom DMG increases by <color=#2BAD00>20%</color>."
+              "Desc": "· After an Agent inflicts an Attribute Anomaly on an enemy, the enemy's All-Attribute DMG RES is reduced by <color=#2BAD00>10%</color>, and <color=#FE437E>Ether DMG RES</color> is reduced by <color=#2BAD00>15%</color> for 15s. Repeated triggers refresh the duration.\n· Agent EX Special Attack, Chain Attack, and Ultimate Anomaly Buildup increases by <color=#2BAD00>15%</color>. Agent Attribute Anomaly DMG increases by <color=#2BAD00>15%</color>, and Abloom DMG increases by <color=#2BAD00>20%</color>."
             }
           }
         }
       }
     }
-  ]
+  ],
+  "BeginTime": "2026-03-13 04:00:00",
+  "EndTime": "2026-03-27 03:59:59"
 }

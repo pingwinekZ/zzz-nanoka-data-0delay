@@ -1648,7 +1648,7 @@
     "04",
     "<IconMap:Icon_GeneralBuff_Thunder>Electric, <IconMap:Icon_AvatarClass_Support> off-field Support",
     "Increases teammate PEN Ratio, ATK, DEF",
-    "Sends Bangboo out for Coordinated Attacks"
+    "Sends dolls out for Coordinated Attacks"
   ],
   "Potential": [121100, 121101, 121102, 121103, 121104, 121105],
   "PotentialDetail": {

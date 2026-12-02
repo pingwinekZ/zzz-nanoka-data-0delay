@@ -10,7 +10,7 @@
       "LayerBuff": {
         "62001611": {
           "Title": "Tempest Flames",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind DMG RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -245,7 +245,7 @@
       "LayerBuff": {
         "62001611": {
           "Title": "Tempest Flames",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind DMG RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -460,7 +460,7 @@
       "LayerBuff": {
         "62001611": {
           "Title": "Tempest Flames",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind DMG RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -675,7 +675,7 @@
       "LayerBuff": {
         "62001611": {
           "Title": "Tempest Flames",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind DMG RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -770,11 +770,11 @@
       "LayerBuff": {
         "62001611": {
           "Title": "Tempest Flames",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind DMG RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
         },
         "62001612": {
           "Title": "Blazing Nightfire",
-          "Desc": "· Agents with the <color=#FFFFFF>Anomaly</color> specialty that deal <color=#FFFFFF>Attribute Anomaly</color> DMG and trigger a CRIT increase the whole squad's ATK by 10% and Attribute Anomaly DMG by 20% for 15s; repeated triggers reset the duration.\n· When an Agent inflicts an enemy with <color=#FF5521>Fire Anomaly</color>, the target's <color=#FF5521>Fire RES</color> is reduced by 10% for 15s; repeated triggers reset the duration."
+          "Desc": "· Agents with the <color=#FFFFFF>Anomaly</color> specialty that deal <color=#FFFFFF>Attribute Anomaly</color> DMG and trigger a CRIT increase the whole squad's ATK by 10% and Attribute Anomaly DMG by 20% for 15s; repeated triggers reset the duration.\n· When an Agent inflicts an enemy with <color=#FF5521>Fire Anomaly</color>, the target's <color=#FF5521>Fire DMG RES</color> is reduced by 10% for 15s; repeated triggers reset the duration."
         },
         "62001613": {
           "Title": "Glacial Realmshatter",
@@ -801,7 +801,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001611": {
           "Title": "Tempest Flames",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' ATK increases by 35%, and <color=#A6C5FD>Wind DMG</color> increases by 20%.\n· When an Agent's <color=#FFFFFF>Ultimate</color> hits an enemy, the enemy's <color=#A6C5FD>Wind DMG RES</color> reduces by 15% for 30s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -893,7 +893,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001612": {
           "Title": "Blazing Nightfire",
-          "Desc": "· Agents with the <color=#FFFFFF>Anomaly</color> specialty that deal <color=#FFFFFF>Attribute Anomaly</color> DMG and trigger a CRIT increase the whole squad's ATK by 10% and Attribute Anomaly DMG by 20% for 15s; repeated triggers reset the duration.\n· When an Agent inflicts an enemy with <color=#FF5521>Fire Anomaly</color>, the target's <color=#FF5521>Fire RES</color> is reduced by 10% for 15s; repeated triggers reset the duration."
+          "Desc": "· Agents with the <color=#FFFFFF>Anomaly</color> specialty that deal <color=#FFFFFF>Attribute Anomaly</color> DMG and trigger a CRIT increase the whole squad's ATK by 10% and Attribute Anomaly DMG by 20% for 15s; repeated triggers reset the duration.\n· When an Agent inflicts an enemy with <color=#FF5521>Fire Anomaly</color>, the target's <color=#FF5521>Fire DMG RES</color> is reduced by 10% for 15s; repeated triggers reset the duration."
         }
       },
       "Child": [],

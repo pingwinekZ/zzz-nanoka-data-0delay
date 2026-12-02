@@ -1839,7 +1839,7 @@
     "2": {
       "Level": 2,
       "Name": "\"Stormy Night, Stormy Night\"",
-      "Desc": "Vivian's <color=#FE437E>Ether Anomaly Buildup Rate</color> increases by 25%. The benefits of <color=#FFFFFF>Abloom</color> from Anomaly Proficiency are raised to 130% of the original value, and 15% of the target's All-Attribute RES is ignored.",
+      "Desc": "Vivian's <color=#FE437E>Ether Anomaly Buildup Rate</color> increases by 25%. The benefits of <color=#FFFFFF>Abloom</color> from Anomaly Proficiency are raised to 130% of the original value, and 15% of the target's All-Attribute DMG RES is ignored.",
       "Desc2": "\"If I had never seen the sun, I could have endured the darkness.\"\nThe word \"savior\" feels too heavy, and \"good person\" seems too light.\nSo, perhaps it's better to say, you were once her boatman.\nIn that storm called malice and self-regret, you were a ray of light, guiding her through the flood.\nFrom that moment on, she could no longer bear the curse or the nightmares. She set out on a journey to find you."
     },
     "3": {
@@ -1923,7 +1923,7 @@
     "133101": {
       "Id": 133101,
       "Name": "Potential Awakening: Ballad of Stars and Moonlight",
-      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>11%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>2</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>20%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>11%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <color=#2BAD00>2</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG ratio increases by <color=#2BAD00>20%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by 15%.",
       "Image": "Vivian",
       "LevelShowName": "Silhouette of Longing II",
       "Level": 2,
@@ -1933,7 +1933,7 @@
     "133102": {
       "Id": 133102,
       "Name": "Potential Awakening: Ballad of Stars and Moonlight",
-      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>17%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>3</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>31%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>17%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <color=#2BAD00>3</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG ratio increases by <color=#2BAD00>31%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by 15%.",
       "Image": "Vivian",
       "LevelShowName": "Silhouette of Longing III",
       "Level": 3,
@@ -1943,7 +1943,7 @@
     "133103": {
       "Id": 133103,
       "Name": "Potential Awakening: Ballad of Stars and Moonlight",
-      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>23%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>4</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>42%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>23%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <color=#2BAD00>4</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG ratio increases by <color=#2BAD00>42%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by 15%.",
       "Image": "Vivian",
       "LevelShowName": "Silhouette of Longing IV",
       "Level": 4,
@@ -1953,7 +1953,7 @@
     "133104": {
       "Id": 133104,
       "Name": "Potential Awakening: Ballad of Stars and Moonlight",
-      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>29%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>5</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>53%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>29%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <color=#2BAD00>5</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG ratio increases by <color=#2BAD00>53%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by 15%.",
       "Image": "Vivian",
       "LevelShowName": "Silhouette of Longing V",
       "Level": 5,
@@ -1963,7 +1963,7 @@
     "133105": {
       "Id": 133105,
       "Name": "Potential Awakening: Ballad of Stars and Moonlight",
-      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>35%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by <color=#2BAD00>8%</color>, and Vivian's Anomaly Mastery increases by <color=#2BAD00>6</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG increases by <color=#2BAD00>65%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by <color=#2BAD00>25%</color>.",
+      "Desc": "<color=#FFFFFF>Basic Attack: Featherbloom</color>'s Anomaly Buildup Rate increases by <color=#2BAD00>35%</color>. Each time <color=#FFFFFF>Basic Attack: Featherbloom</color> is used, damage dealt by the whole squad increases by 7%, and Vivian's Anomaly Mastery increases by <color=#2BAD00>6</color>, stacking up to 3 times and lasting 30s. Repeated triggers reset the duration.\nVivian's <color=#FFFFFF>Abloom</color> DMG ratio increases by <color=#2BAD00>65%</color>. The whole squad's <color=#FFFFFF>Disorder</color> DMG increases by 15%.",
       "Image": "Vivian",
       "LevelShowName": "Silhouette of Longing VI",
       "Level": 6,

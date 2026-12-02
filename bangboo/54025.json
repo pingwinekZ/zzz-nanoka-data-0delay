@@ -157,61 +157,61 @@
     "A": {
       "Level": {
         "1": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
         },
         "2": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
         },
         "3": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
         },
         "4": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
         },
         "5": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
         },
         "6": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
         },
         "7": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
         },
         "8": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
         },
         "9": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
         },
         "10": {
-          "Name": "Active Skill",
+          "Name": "Leave No Corner Untouched",
           "Desc": "<color=#FFFFFF>Active Skill</color>\nCharges toward enemies. Upon successfully hitting a target, an explosion is triggered that deals <color=#F0D12B>Physical DMG</color> to enemies in the area and inflicts <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier", "Cooldown"],
           "Param": "{Skill:5402501, Prop:1001}|{Skill:5402501, Prop:1002}|24s"
@@ -221,7 +221,7 @@
     "B": {
       "Level": {
         "1": {
-          "Name": "Additional Ability",
+          "Name": "Master Analyst",
           "Desc": "<color=#FFFFFF>Additional Ability</color>\nWhen <color=#FFFFFF>Kafka</color> or <color=#FFFFFF>Robin</color> is in your squad: Pom-Pom applies the <color=#FFFFFF>Boo-sted Power</color> state to <color=#FFFFFF>Kafka</color> and <color=#FFFFFF>Robin</color>. While in the <color=#FFFFFF>Boo-sted Power</color> state, all DMG dealt by the character is increased by 1% (this DMG Bonus is calculated independently). Anomaly Buildup from <color=#FFFFFF>Active Skills</color> is increased by 40%.",
           "Property": [
             "Boo-sted Power DMG Increase",
@@ -230,7 +230,7 @@
           "Param": "1%|40%"
         },
         "2": {
-          "Name": "Additional Ability",
+          "Name": "Master Analyst",
           "Desc": "<color=#FFFFFF>Additional Ability</color>\nWhen <color=#FFFFFF>Kafka</color> or <color=#FFFFFF>Robin</color> is in your squad: Pom-Pom applies the <color=#FFFFFF>Boo-sted Power</color> state to <color=#FFFFFF>Kafka</color> and <color=#FFFFFF>Robin</color>. While in the <color=#FFFFFF>Boo-sted Power</color> state, all DMG dealt by the character is increased by 1.2% (this DMG Bonus is calculated independently). Anomaly Buildup from <color=#FFFFFF>Active Skills</color> is increased by 50%.",
           "Property": [
             "Boo-sted Power DMG Increase",
@@ -239,7 +239,7 @@
           "Param": "1.2%|50%"
         },
         "3": {
-          "Name": "Additional Ability",
+          "Name": "Master Analyst",
           "Desc": "<color=#FFFFFF>Additional Ability</color>\nWhen <color=#FFFFFF>Kafka</color> or <color=#FFFFFF>Robin</color> is in your squad: Pom-Pom applies the <color=#FFFFFF>Boo-sted Power</color> state to <color=#FFFFFF>Kafka</color> and <color=#FFFFFF>Robin</color>. While in the <color=#FFFFFF>Boo-sted Power</color> state, all DMG dealt by the character is increased by 1.4% (this DMG Bonus is calculated independently). Anomaly Buildup from <color=#FFFFFF>Active Skills</color> is increased by 60%.",
           "Property": [
             "Boo-sted Power DMG Increase",
@@ -248,7 +248,7 @@
           "Param": "1.4%|60%"
         },
         "4": {
-          "Name": "Additional Ability",
+          "Name": "Master Analyst",
           "Desc": "<color=#FFFFFF>Additional Ability</color>\nWhen <color=#FFFFFF>Kafka</color> or <color=#FFFFFF>Robin</color> is in your squad: Pom-Pom applies the <color=#FFFFFF>Boo-sted Power</color> state to <color=#FFFFFF>Kafka</color> and <color=#FFFFFF>Robin</color>. While in the <color=#FFFFFF>Boo-sted Power</color> state, all DMG dealt by the character is increased by 1.6% (this DMG Bonus is calculated independently). Anomaly Buildup from <color=#FFFFFF>Active Skills</color> is increased by 70%.",
           "Property": [
             "Boo-sted Power DMG Increase",
@@ -257,7 +257,7 @@
           "Param": "1.6%|70%"
         },
         "5": {
-          "Name": "Additional Ability",
+          "Name": "Master Analyst",
           "Desc": "<color=#FFFFFF>Additional Ability</color>\nWhen <color=#FFFFFF>Kafka</color> or <color=#FFFFFF>Robin</color> is in your squad: Pom-Pom applies the <color=#FFFFFF>Boo-sted Power</color> state to <color=#FFFFFF>Kafka</color> and <color=#FFFFFF>Robin</color>. While in the <color=#FFFFFF>Boo-sted Power</color> state, all DMG dealt by the character is increased by 2% (this DMG Bonus is calculated independently). Anomaly Buildup from <color=#FFFFFF>Active Skills</color> is increased by 80%.",
           "Property": [
             "Boo-sted Power DMG Increase",
@@ -270,61 +270,61 @@
     "C": {
       "Level": {
         "1": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"
         },
         "2": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"
         },
         "3": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"
         },
         "4": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"
         },
         "5": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"
         },
         "6": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"
         },
         "7": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"
         },
         "8": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"
         },
         "9": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"
         },
         "10": {
-          "Name": "Bangboo Chain Attack",
+          "Name": "Dust-Busting Barrage",
           "Desc": "<color=#FFFFFF>Bangboo Chain Attack</color>\nRepeatedly hits enemies with a broom, dealing <color=#F0D12B>Physical DMG</color> and inflicting <color=#F0D12B>Physical Anomaly Buildup</color>.",
           "Property": ["DMG Multiplier", "Daze Multiplier"],
           "Param": "{Skill:5402502, Prop:1001}|{Skill:5402502, Prop:1002}"

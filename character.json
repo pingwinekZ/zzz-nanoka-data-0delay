@@ -1611,19 +1611,19 @@
     "spelement": "UI/Sprite/A1DynamicLoad/IconGeneralBuff/Packer/IconGenesisFlare.png",
     "skin": {
       "3116010": {
-        "Name": "AvatarSkin_Sunbringer_Name_000",
-        "Desc": "AvatarSkin_Sunbringer_Desc_000",
+        "Name": "Sunbringer: Vestiges of Dawn",
+        "Desc": "She who brought the sun once fell into a place devoid of light. But fear not, for a glimmer of dawn remains, and she shall one day illuminate the darkness once more.",
         "ObtainDesc": "",
         "Image": "IconRole1601"
       },
       "3116011": {
-        "Name": "AvatarSkin_Sunbringer_Name_001",
-        "Desc": "AvatarSkin_Sunbringer_Desc_001",
+        "Name": "Sunbringer: Moonlit Promenade",
+        "Desc": "The streets wind on endlessly, aglow with inviting lights.\nThe guardian descends from the towering lighthouse and into the lively streets below.\nNot out of duty, nor burdened by responsibility.\nThey simply strolled on, somehow wishing they could remember a night like this — so bright, so ordinary, beneath the stars and the moon.",
         "ObtainDesc": "",
         "Image": "IconRole1601_01"
       }
     },
-    "desc": "",
+    "desc": "Eldreda Sunbringer, Administrative Director of Roscaelifer's Administrative Affairs Department, and the highest authority in Roscaelifer.\n\nOf the three Sunbringers, Eldreda undoubtedly bears the closest resemblance to the original Sunbringer, whether in appearance, leadership, or her somewhat stern demeanor. Unsurprisingly, the residents of Roscaelifer regard her as the original Sunbringer's most direct successor.\n\nAccording to her two sisters, Eldreda is strong, disciplined, and trusted by those around her. As a result, she tends to see everything concerning Roscaelifer as her personal responsibility, including the safety of Lindverne and Dracaene, whom she feels duty-bound to protect.\n\nFor the longest time, the Sunbringers believed they had only one secret to protect: their true identities as Enchainers. That was until Eldreda became the first to uncover another truth. They weren't copies of the original Sunbringer, but three entirely new lives born when she divided her Karma Core into three. The Hive Lord Hollow had never truly dissipated, either. Instead, through the original Sunbringer's sacrifice, it had become the source of Rosetta Data.\n\nEldreda once tried to follow in the original Sunbringer's footsteps, sacrificing herself to save Roscaelifer from disaster. But now, she's found a new answer. Perhaps seeking a future of her own alongside her sisters is what their mother truly wanted for them all along.",
     "KO": "태양을 가져온 자",
     "CHS": "挽昼",
     "JA": "サンブリンガー"
@@ -1747,7 +1747,7 @@
     "JA": "フィオニー"
   },
   "1651": {
-    "code": "Avatar_Female_Size03_Kafka_En",
+    "code": "Kafka",
     "rank": 4,
     "type": 3,
     "element": 203,
@@ -1760,19 +1760,19 @@
     "EN": "Kafka",
     "skin": {
       "3116510": {
-        "Name": "AvatarSkin_Kafka_Name_000",
-        "Desc": "AvatarSkin_Kafka_Desc_000",
+        "Name": "Kafka: Miststalker",
+        "Desc": "Expertly tailored and made from the finest materials, this is the outfit the Stellaron Hunter always wears when moving between hunting grounds.",
         "ObtainDesc": "",
         "Image": "IconRole1651"
       }
     },
-    "desc": "",
+    "desc": "Kafka, a mysterious \"hunter\" and beautiful assassin who rarely goes without a smile.\n\nShe's proficient with an extensive range of weapons, including knives, swords, and firearms, and excels at taking on multiple enemies at once. Rumor has it she also possesses an ability known as \"Spirit Whisper,\" which allows her to manipulate people's minds, ensnaring her prey like a spider weaving its web. Few can escape her clutches.\n\nEnigmatic, elegant, and ruthless. It's as though these words were made to describe Kafka. Even upon first meeting her, people can sense just how dangerous she is. Yet none of this diminishes her allure. Wherever she goes, she effortlessly commands everyone's attention. Some call it playing with people's hearts, while others believe it's simply how this \"hunter\" lures her prey into her web.",
     "KO": "카프카",
     "CHS": "卡芙卡",
     "JA": "カフカ"
   },
   "1661": {
-    "code": "Avatar_Female_Size02_Robin_En",
+    "code": "Robin",
     "rank": 4,
     "type": 5,
     "element": 205,
@@ -1785,19 +1785,19 @@
     "EN": "Robin",
     "skin": {
       "3116610": {
-        "Name": "AvatarSkin_Robin_Name_000",
-        "Desc": "AvatarSkin_Robin_Desc_000",
+        "Name": "Robin: Featherlight Harmony",
+        "Desc": "Birds are born with no shackles, then what fetters my fate...\nSoaring past the night, gently wipe the sorrow off my life.",
         "ObtainDesc": "",
         "Image": "IconRole1661"
       },
       "3116611": {
-        "Name": "AvatarSkin_Robin_Name_001",
-        "Desc": "AvatarSkin_Robin_Desc_001",
+        "Name": "Robin: Cosmic Beat",
+        "Desc": "Look, stars are near when you feel the beat.\nWe're bound for a greater height, no more ties.",
         "ObtainDesc": "",
         "Image": "IconRole1661_01"
       }
     },
-    "desc": "",
+    "desc": "Robin, a renowned actress in New Eridu, best known for her role in \"Ere Prophecy Ends.\" (Unverified: No information about her can be found in any of New Eridu's publicly accessible databases.)\n\nUpon meeting her for the first time, most people might find themselves a little puzzled. Despite having no recollection of anything she's ever appeared in, they somehow have no doubt that she's a \"big star.\"\n\nYet those doubts tend to fade as they get to know her better. Whether it's the professionalism she displays on set or the warmth and composure she brings to every interaction, Robin always seems to win over everyone around her with ease. And that perfectly measured smile of hers? It's simply irresistible.\n\nPerhaps that's what star power is all about.",
     "KO": "로빈",
     "CHS": "知更鸟",
     "JA": "ロビン"

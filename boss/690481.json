@@ -158,36 +158,6 @@
     "401313": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401314": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401315": { "Hp": 1000, "Atk": 0, "Points": 100000 },
-    "900101": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900102": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900103": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900104": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900105": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900106": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900107": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900108": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900109": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900110": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900111": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900112": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900113": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900114": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900115": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900116": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900117": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900118": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900119": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900120": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900121": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900122": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900123": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900124": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900125": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900126": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900127": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900128": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900129": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900130": { "Hp": 3000, "Atk": 0, "Points": 3000 },
     "900201": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900202": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900203": { "Hp": 3400, "Atk": 0, "Points": 3400 }
@@ -208,7 +178,7 @@
               "Desc": "· Successfully <color=#FFAF2C>inflicting Impaired</color> grants <color=#FFAF2C>1000 Performance Points</color>; successfully <color=#FFAF2C>countering <Term:2000003></Term></color> grants <color=#FFAF2C>500 Performance Points</color> each time; <color=#FFAF2C>preventing an enemy's Corruptive Barrier from completing its charge</color> and rendering them Impaired grants <color=#FFAF2C>1,500 Performance Points</color>.  During the <Term:2000003></Term>, when triggering <color=#FFAF2C>Shutdown</color> via <color=#FFAF2C><Term:2000006></Term></color>, obtain the remaining Performance Points available from the current <color=#FFAF2C>Control Skill</color>. Maximum obtainable Performance Points: 5,000."
             },
             "69014804": {
-              "Title": "TBD",
+              "Title": "69014804_Title",
               "Desc": "· When an Agent inflicts an Attribute Anomaly on an enemy, the target enemy gains 1 stack of Blight Mark of the corresponding attribute. When an enemy's Gash is removed upon Maim DMG settlement, they gain 2 stacks of non-Attribute Blight Marks, lasting 10s. Blight Marks can stack up to 3 times, and reapplying a Blight Mark of the same Attribute resets its duration.\n· For each Blight Mark an enemy has, <color=#FFAF2C>Anomaly DMG they take is increased by 15%</color>, <color=#FFAF2C>DMG from <Term:2000001></Term> is increased by 15%</color>, and <color=#FFAF2C>Sharp DMG is increased by 35%</color>.\n· When Impaired or Shutdown is inflicted on an enemy, <color=#FFAF2C>the whole squad's Anomaly Proficiency increases by 50</color> for 15s. Repeated triggers reset the duration."
             },
             "69014807": { "Title": "", "Desc": "" }
@@ -254,7 +224,7 @@
             },
             "69014802": {
               "Title": "Radiant Sky",
-              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric RES</color> and <color=#FE437E>Ether RES</color> for 15s; repeated triggers reset the duration."
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric DMG RES</color> and <color=#FE437E>Ether DMG RES</color> for 15s; repeated triggers reset the duration."
             },
             "69014803": {
               "Title": "Perfect Rhythm",
@@ -269,7 +239,7 @@
       "ZoneType": 1001,
       "Zone": {
         "69048101": {
-          "Name": "僭越者",
+          "Name": "Etheric Other - Truvia",
           "StageNum": 1,
           "MonsterLevel": 70,
           "LayerBuff": {
@@ -292,7 +262,7 @@
               "MonsterList": {
                 "31734": {
                   "Id": 40012,
-                  "Name": "僭越者",
+                  "Name": "Etheric Other - Truvia",
                   "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowVenger.png",
                   "Element": {
                     "Ice": -1,
@@ -327,7 +297,7 @@
             },
             "69014802": {
               "Title": "Radiant Sky",
-              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric RES</color> and <color=#FE437E>Ether RES</color> for 15s; repeated triggers reset the duration."
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric DMG RES</color> and <color=#FE437E>Ether DMG RES</color> for 15s; repeated triggers reset the duration."
             },
             "69014803": {
               "Title": "Perfect Rhythm",
@@ -391,7 +361,7 @@
             },
             "69014802": {
               "Title": "Radiant Sky",
-              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric RES</color> and <color=#FE437E>Ether RES</color> for 15s; repeated triggers reset the duration."
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric DMG RES</color> and <color=#FE437E>Ether DMG RES</color> for 15s; repeated triggers reset the duration."
             },
             "69014803": {
               "Title": "Perfect Rhythm",
@@ -414,7 +384,7 @@
             },
             "69013104": {
               "Title": "",
-              "Desc": "During a <color=#FFAF2C>Control Skill</color>, every successful counter of a Boss attack grants <color=#FFAF2C>350 Performance Points</color>. A <color=#FFAF2C>Shutdown</color> of the Boss's <color=#FFAF2C>Control Skill</color> or counter of the final strike of certain skills inflicts on the Boss the <color=#FFAF2C>Impaired</color> effect and grants <color=#FFAF2C>750 Performance Points</color>. During the <Term:2000003></Term>, when triggering <color=#FFAF2C>Shutdown</color> via <color=#FFAF2C>Counter Assists</color>, obtain the remaining Performance Points available from the current <color=#FFAF2C>Control Skill</color>. Maximum obtainable Performance Points: 5,000."
+              "Desc": "During a <color=#FFAF2C>Control Skill</color>, every successful counter of a Boss attack grants <color=#FFAF2C>350 Performance Points</color>. A <color=#FFAF2C>Shutdown</color> of the Boss's <color=#FFAF2C>Control Skill</color> or counter of the final strike of certain skills inflicts on the Boss the <color=#FFAF2C>Impaired</color> effect and grants <color=#FFAF2C>750 Performance Points</color>. During the <Term:2000003></Term>, when triggering <color=#FFAF2C>Shutdown</color> via <color=#FFAF2C><Term:2000006>Counter Assists</Term></color>, obtain the remaining Performance Points available from the current <color=#FFAF2C>Control Skill</color>. Maximum obtainable Performance Points: 5,000."
             }
           },
           "LayerRoom": {
@@ -458,7 +428,7 @@
             },
             "69014802": {
               "Title": "Radiant Sky",
-              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric RES</color> and <color=#FE437E>Ether RES</color> for 15s; repeated triggers reset the duration."
+              "Desc": "· <color=#FFFFFF>Stun</color> specialty Agents' Daze <color=#2BAD00>increases by 20%</color>, and Energy generation efficiency <color=#2BAD00>increases by 20%</color>.\n· After the Agent uses an <color=#FFFFFF>EX Special Attack</color> or <color=#FFFFFF>Special Attack</color>, Sharp DMG <color=#2BAD00>increases by 30%</color>, and attacks that hit enemies ignore <color=#2BAD00>20%</color> of their <color=#2EB6FF>Electric DMG RES</color> and <color=#FE437E>Ether DMG RES</color> for 15s; repeated triggers reset the duration."
             },
             "69014803": {
               "Title": "Perfect Rhythm",
@@ -468,5 +438,7 @@
         }
       }
     }
-  ]
+  ],
+  "BeginTime": "2026-10-23 04:00:00",
+  "EndTime": "2026-11-06 03:59:59"
 }

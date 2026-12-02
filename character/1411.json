@@ -1833,7 +1833,7 @@
     "1": {
       "Level": 1,
       "Name": "Lucky Constitution",
-      "Desc": "Yuzuha regains 30 Energy when she enters the battlefield. In Investigation Zone Mode, this effect can trigger at most once every 180s. Enemies in the <color=#FFFFFF>Sweet Scare</color> state have their All-Attribute RES reduced by 10%. The Attribute Anomaly DMG and <color=#FFFFFF>Disorder</color> DMG buff from her <color=#FFFFFF>Additional Ability</color> is increased to 130% of its original value.",
+      "Desc": "Yuzuha regains 30 Energy when she enters the battlefield. In Investigation Zone Mode, this effect can trigger at most once every 180s. Enemies in the <color=#FFFFFF>Sweet Scare</color> state have their All-Attribute DMG RES reduced by 10%. The Attribute Anomaly DMG and <color=#FFFFFF>Disorder</color> DMG buff from her <color=#FFFFFF>Additional Ability</color> is increased to 130% of its original value.",
       "Desc2": "\"Ugh, I'm done for!\"\n\"Yuzuha, you failed too? ...Hold up, a 92?! Are you seriously telling me you guessed your way to that score? You're just showing off!\"\n\"No, seriously! Luck only works if you don't overdo it. I had no reason to get such a high score on this one... I can feel it — there's no way the next test will have multiple choice!\""
     },
     "2": {

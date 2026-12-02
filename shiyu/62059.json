@@ -10,7 +10,7 @@
       "LayerBuff": {
         "62001591": {
           "Title": "Master of Wind & Lightning",
-          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric RES</color>."
+          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric DMG RES</color>."
         }
       },
       "Child": [],
@@ -245,7 +245,7 @@
       "LayerBuff": {
         "62001591": {
           "Title": "Master of Wind & Lightning",
-          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric RES</color>."
+          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric DMG RES</color>."
         }
       },
       "Child": [],
@@ -460,7 +460,7 @@
       "LayerBuff": {
         "62001591": {
           "Title": "Master of Wind & Lightning",
-          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric RES</color>."
+          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric DMG RES</color>."
         }
       },
       "Child": [],
@@ -695,7 +695,7 @@
       "LayerBuff": {
         "62001591": {
           "Title": "Master of Wind & Lightning",
-          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric RES</color>."
+          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric DMG RES</color>."
         }
       },
       "Child": [],
@@ -834,11 +834,11 @@
         },
         "62001591": {
           "Title": "Master of Wind & Lightning",
-          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric RES</color>."
+          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric DMG RES</color>."
         },
         "62001593": {
           "Title": "Fleeting Blaze",
-          "Desc": "· Agent <color=#FF5521>Fire DMG</color> and <color=#FE437E>Ether DMG</color> increase by 15%, and Sheer DMG increases by 15%.\n· Agent <color=#FFFFFF>Ultimate</color> DMG increases by 30%. When an Ultimate attack hits an enemy, it ignores 10% of the target's All-Attribute RES."
+          "Desc": "· Agent <color=#FF5521>Fire DMG</color> and <color=#FE437E>Ether DMG</color> increase by 15%, and Sheer DMG increases by 15%.\n· Agent <color=#FFFFFF>Ultimate</color> DMG increases by 30%. When an Ultimate attack hits an enemy, it ignores 10% of the target's All-Attribute DMG RES."
         }
       },
       "Child": [62059051, 62059052, 62059053],
@@ -861,7 +861,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001591": {
           "Title": "Master of Wind & Lightning",
-          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric RES</color>."
+          "Desc": "· Agent Sharp DMG increases by 20%. After defeating normal enemies, Agents with the <color=#FFFFFF>Stun</color> specialty restore 15 Energy.\n· When Agents' <color=#FFFFFF>Basic Attack</color>, <color=#FFFFFF>Special Attack</color>, and <color=#FFFFFF>Ultimate</color> hit enemies, PEN Ratio increases by 10%. If the enemy is Stunned, ignore 15% of their <color=#2EB6FF>Electric DMG RES</color>."
         }
       },
       "Child": [],
@@ -1065,7 +1065,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001593": {
           "Title": "Fleeting Blaze",
-          "Desc": "· Agent <color=#FF5521>Fire DMG</color> and <color=#FE437E>Ether DMG</color> increase by 15%, and Sheer DMG increases by 15%.\n· Agent <color=#FFFFFF>Ultimate</color> DMG increases by 30%. When an Ultimate attack hits an enemy, it ignores 10% of the target's All-Attribute RES."
+          "Desc": "· Agent <color=#FF5521>Fire DMG</color> and <color=#FE437E>Ether DMG</color> increase by 15%, and Sheer DMG increases by 15%.\n· Agent <color=#FFFFFF>Ultimate</color> DMG increases by 30%. When an Ultimate attack hits an enemy, it ignores 10% of the target's All-Attribute DMG RES."
         }
       },
       "Child": [],

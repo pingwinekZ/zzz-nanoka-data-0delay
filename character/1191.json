@@ -2415,7 +2415,7 @@
     "119101": {
       "Id": 119101,
       "Name": "Potential Awakening: Permafrost Zone",
-      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>1.6%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>3.3%</color> of the target's <color=#98EFF0>Ice RES</color>.",
+      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>1.6%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>3.3%</color> of the target's <color=#98EFF0>Ice DMG RES</color>.",
       "Image": "Ellen",
       "LevelShowName": "Shark's Rage II",
       "Level": 2,
@@ -2425,7 +2425,7 @@
     "119102": {
       "Id": 119102,
       "Name": "Potential Awakening: Permafrost Zone",
-      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>2.4%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>5%</color> of the target's <color=#98EFF0>Ice RES</color>.",
+      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>2.4%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>5%</color> of the target's <color=#98EFF0>Ice DMG RES</color>.",
       "Image": "Ellen",
       "LevelShowName": "Shark's Rage III",
       "Level": 3,
@@ -2435,7 +2435,7 @@
     "119103": {
       "Id": 119103,
       "Name": "Potential Awakening: Permafrost Zone",
-      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>3.2%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>6.7%</color> of the target's <color=#98EFF0>Ice RES</color>.",
+      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>3.2%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>6.7%</color> of the target's <color=#98EFF0>Ice DMG RES</color>.",
       "Image": "Ellen",
       "LevelShowName": "Shark's Rage IV",
       "Level": 4,
@@ -2445,7 +2445,7 @@
     "119104": {
       "Id": 119104,
       "Name": "Potential Awakening: Permafrost Zone",
-      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>4%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>8.3%</color> of the target's <color=#98EFF0>Ice RES</color>.",
+      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>4%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>8.3%</color> of the target's <color=#98EFF0>Ice DMG RES</color>.",
       "Image": "Ellen",
       "LevelShowName": "Shark's Rage V",
       "Level": 5,
@@ -2455,7 +2455,7 @@
     "119105": {
       "Id": 119105,
       "Name": "Potential Awakening: Permafrost Zone",
-      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>4.8%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>10%</color> of the target's <color=#98EFF0>Ice RES</color>.",
+      "Desc": "Ellen 's Additional Ability: Rising Storm CRIT DMG increases by <color=#2BAD00>4.8%</color> per stack. At 10 stacks, the attack ignores <color=#2BAD00>10%</color> of the target's <color=#98EFF0>Ice DMG RES</color>.",
       "Image": "Ellen",
       "LevelShowName": "Shark's Rage VI",
       "Level": 6,

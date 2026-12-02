@@ -758,7 +758,7 @@
         },
         "62001562": {
           "Title": "Lightning Piercer",
-          "Desc": "· Agent DEF increases by 15%, and attacks against enemies ignore 20% of their <color=#2EB6FF>Electric RES</color>. \n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, their CRIT Rate increases by 5% and CRIT DMG increases by 20% for 15s. Repeated triggers reset the duration."
+          "Desc": "· Agent DEF increases by 15%, and attacks against enemies ignore 20% of their <color=#2EB6FF>Electric DMG RES</color>. \n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, their CRIT Rate increases by 5% and CRIT DMG increases by 20% for 15s. Repeated triggers reset the duration."
         }
       },
       "Child": [62056051, 62056052, 62056053],
@@ -985,7 +985,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001562": {
           "Title": "Lightning Piercer",
-          "Desc": "· Agent DEF increases by 15%, and attacks against enemies ignore 20% of their <color=#2EB6FF>Electric RES</color>. \n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, their CRIT Rate increases by 5% and CRIT DMG increases by 20% for 15s. Repeated triggers reset the duration."
+          "Desc": "· Agent DEF increases by 15%, and attacks against enemies ignore 20% of their <color=#2EB6FF>Electric DMG RES</color>. \n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, their CRIT Rate increases by 5% and CRIT DMG increases by 20% for 15s. Repeated triggers reset the duration."
         }
       },
       "Child": [],

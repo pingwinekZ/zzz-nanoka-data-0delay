@@ -714,7 +714,7 @@
         },
         "62001532": {
           "Title": "Chain Circuit",
-          "Desc": "· Agent's Anomaly Proficiency increases by 20 points, and Attribute Anomaly DMG increases by 15%.\n· When there are 1/2 Agents with the <color=#FFFFFF>Anomaly</color> specialty in the squad, Attribute Anomaly DMG dealt to enemies ignores 5%/15% of their All-Attribute RES."
+          "Desc": "· Agent's Anomaly Proficiency increases by 20 points, and Attribute Anomaly DMG increases by 15%.\n· When there are 1/2 Agents with the <color=#FFFFFF>Anomaly</color> specialty in the squad, Attribute Anomaly DMG dealt to enemies ignores 5%/15% of their All-Attribute DMG RES."
         },
         "62001533": {
           "Title": "Operation Zero",
@@ -813,7 +813,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001532": {
           "Title": "Chain Circuit",
-          "Desc": "· Agent's Anomaly Proficiency increases by 20 points, and Attribute Anomaly DMG increases by 15%.\n· When there are 1/2 Agents with the <color=#FFFFFF>Anomaly</color> specialty in the squad, Attribute Anomaly DMG dealt to enemies ignores 5%/15% of their All-Attribute RES."
+          "Desc": "· Agent's Anomaly Proficiency increases by 20 points, and Attribute Anomaly DMG increases by 15%.\n· When there are 1/2 Agents with the <color=#FFFFFF>Anomaly</color> specialty in the squad, Attribute Anomaly DMG dealt to enemies ignores 5%/15% of their All-Attribute DMG RES."
         }
       },
       "Child": [],

@@ -734,7 +734,7 @@
         },
         "62001433": {
           "Title": "Mecha Wings",
-          "Desc": "· Agent <color=#FE437E>Ether DMG</color> increases by 20%. \n· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 30%, and attacks ignore 10% of enemy <color=#FE437E>Ether RES</color>."
+          "Desc": "· Agent <color=#FE437E>Ether DMG</color> increases by 20%. \n· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 30%, and attacks ignore 10% of enemy <color=#FE437E>Ether DMG RES</color>."
         },
         "62001463": {
           "Title": "Frostbound Radiance",
@@ -761,7 +761,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001433": {
           "Title": "Mecha Wings",
-          "Desc": "· Agent <color=#FE437E>Ether DMG</color> increases by 20%. \n· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 30%, and attacks ignore 10% of enemy <color=#FE437E>Ether RES</color>."
+          "Desc": "· Agent <color=#FE437E>Ether DMG</color> increases by 20%. \n· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 30%, and attacks ignore 10% of enemy <color=#FE437E>Ether DMG RES</color>."
         }
       },
       "Child": [],

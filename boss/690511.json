@@ -158,36 +158,6 @@
     "401313": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401314": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401315": { "Hp": 1000, "Atk": 0, "Points": 100000 },
-    "900101": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900102": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900103": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900104": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900105": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900106": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900107": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900108": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900109": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900110": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900111": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900112": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900113": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900114": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900115": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900116": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900117": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900118": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900119": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900120": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900121": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900122": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900123": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900124": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900125": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900126": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900127": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900128": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900129": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900130": { "Hp": 3000, "Atk": 0, "Points": 3000 },
     "900201": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900202": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900203": { "Hp": 3400, "Atk": 0, "Points": 3400 }
@@ -273,7 +243,7 @@
       "ZoneType": 1001,
       "Zone": {
         "69051101": {
-          "Name": "新生之结·？？？",
+          "Name": "Newborn Chain - Nameless Kelim",
           "StageNum": 1,
           "MonsterLevel": 70,
           "LayerBuff": {
@@ -283,11 +253,11 @@
             },
             "69015107": {
               "Title": "",
-              "Desc": "· Parrying and breaking a Boss's enhanced part or stunning its clone grants 1 stack of Fracture Core. Each stack increases the Boss's <color=#2BAD00>Stun DMG Multiplier by 10%</color> and grants the whole squad <color=#2BAD00>15% bonus Sharp DMG</color>. 2 stacks max.\nThe Boss takes <color=#2BAD00>40% less Anomaly DMG</color>."
+              "Desc": "· Using Defensive Assist to break the Boss's enhanced part or stunning its split clones grants 1 stack of Fractured Core. Each stack increases the Boss's <color=#2BAD00>Stun DMG Multiplier by 10%</color> and grants the whole squad <color=#2BAD00>15% bonus Sharp DMG</color>. 2 stacks max.\nThe Boss takes <color=#2BAD00>40% less Anomaly DMG</color>."
             },
             "69015108": {
               "Title": "",
-              "Desc": "· Successfully <color=#FFAF2C>stunning a split cline</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Performing <color=#FFAF2C>Shutdown</color> on a Boss's <color=#FFAF2C>Control Skill</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Successfully <color=#FFAF2C>breaking a Creator's Ritual Sword$$</color> grants <color=#FFAF2C>1500 Performance Points</color>, up to a maximum of 5000 Performance Points."
+              "Desc": "· Successfully <color=#FFAF2C>stunning a split cline</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Performing <color=#FFAF2C>Shutdown</color> on a Boss's <color=#FFAF2C>Control Skill</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Successfully <color=#FFAF2C>breaking a Creator Ritual Sword</color> grants <color=#FFAF2C>1500 Performance Points</color>, up to a maximum of 5000 Performance Points."
             }
           },
           "LayerRoom": {
@@ -407,7 +377,7 @@
           }
         },
         "69051103": {
-          "Name": "僭越者",
+          "Name": "Etheric Other - Truvia",
           "StageNum": 3,
           "MonsterLevel": 70,
           "LayerBuff": {
@@ -430,7 +400,7 @@
               "MonsterList": {
                 "31734": {
                   "Id": 40012,
-                  "Name": "僭越者",
+                  "Name": "Etheric Other - Truvia",
                   "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_HollowVenger.png",
                   "Element": {
                     "Ice": -1,
@@ -476,6 +446,6 @@
       }
     }
   ],
-  "BeginTime": "2026-10-21 04:00:00",
+  "BeginTime": "2026-12-02 04:00:00",
   "EndTime": "2026-12-18 03:59:59"
 }

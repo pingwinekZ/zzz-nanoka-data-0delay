@@ -133,12 +133,12 @@
       "Tag": ["Ether", "Demote", "Middle", "Grey", "Stalker_Prison_Tag"],
       "Type": "Monster",
       "Element": {
-        "Ice": 1,
+        "Ice": 0,
         "Fire": 0,
         "Electric": 0,
         "Ether": 0,
-        "Physical": -1,
-        "Wind": 1
+        "Physical": 0,
+        "Wind": 0
       },
       "Stats": {
         "Hp": 91830,

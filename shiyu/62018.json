@@ -10,7 +10,7 @@
       "LayerBuff": {
         "62001181": {
           "Title": "United in Spirit",
-          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire RES</color> and <color=#2EB6FF>Electric RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
+          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire DMG RES</color> and <color=#2EB6FF>Electric DMG RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -205,7 +205,7 @@
       "LayerBuff": {
         "62001181": {
           "Title": "United in Spirit",
-          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire RES</color> and <color=#2EB6FF>Electric RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
+          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire DMG RES</color> and <color=#2EB6FF>Electric DMG RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -440,7 +440,7 @@
       "LayerBuff": {
         "62001181": {
           "Title": "United in Spirit",
-          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire RES</color> and <color=#2EB6FF>Electric RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
+          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire DMG RES</color> and <color=#2EB6FF>Electric DMG RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -655,7 +655,7 @@
       "LayerBuff": {
         "62001181": {
           "Title": "United in Spirit",
-          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire RES</color> and <color=#2EB6FF>Electric RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
+          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire DMG RES</color> and <color=#2EB6FF>Electric DMG RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -870,7 +870,7 @@
       "LayerBuff": {
         "62001181": {
           "Title": "United in Spirit",
-          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire RES</color> and <color=#2EB6FF>Electric RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
+          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire DMG RES</color> and <color=#2EB6FF>Electric DMG RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -1085,7 +1085,7 @@
       "LayerBuff": {
         "62001181": {
           "Title": "United in Spirit",
-          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire RES</color> and <color=#2EB6FF>Electric RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
+          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire DMG RES</color> and <color=#2EB6FF>Electric DMG RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -1260,7 +1260,7 @@
       "LayerBuff": {
         "62001181": {
           "Title": "United in Spirit",
-          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire RES</color> and <color=#2EB6FF>Electric RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
+          "Desc": "· Enemy Stun DMG Multiplier is increased by 30%.\n· When an Agent's <color=#FFFFFF>Aftershock</color> hits an enemy, the enemy's <color=#FF5521>Fire DMG RES</color> and <color=#2EB6FF>Electric DMG RES</color> are reduced by 20%, lasting for 15s. Repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -1408,5 +1408,7 @@
       "ARankGoal": 420,
       "BRankGoal": 600
     }
-  }
+  },
+  "BeginTime": "2025-03-28 04:00:00",
+  "EndTime": "2025-04-11 03:59:59"
 }

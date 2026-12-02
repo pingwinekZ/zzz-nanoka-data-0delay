@@ -582,7 +582,7 @@
     "rarity": 1,
     "group": 201,
     "EN": "Metamorphosed - Huskron",
-    "desc": "...",
+    "desc": "A rebel that sheds its old shell in the gloom, emerging anew amidst corruption, forsaking the body that once sank into depravity.\n\nThe Huskron's dual forms — pre and post-hatching — have been giving headaches to new and veteran investigators alike. The Hollow Investigative Association offers this advice: Always watch for Miasmic substances at your feet. If you spot any rock-like spherical objects, attack immediately! Don't hesitate! Don't hesitate!\nAccording to insiders, the advice originally didn't have that repetition — until some clever Hollow Investigators still tried stepping around Huskrons even after reading it. That strategy worked about as well as trying to quietly open the fridge late at night without alerting one's dog.\n\n\"I prefer how it looks before hatching — all round and rolly.\"\n\"Is that why you didn't attack it first...?\"",
     "KO": "탈피·허스크론",
     "CHS": "蜕生·赫斯克龙",
     "JA": "羽化・ハスクロン"
@@ -594,7 +594,7 @@
     "rarity": 1,
     "group": 201,
     "EN": "Metamorphosed - Blastcrawler",
-    "desc": "...",
+    "desc": "A rebel that sheds its old shell in the gloom, emerging anew amidst corruption, forsaking the body that once sank into depravity.\n\nAccording to research reports conducted by the Hollow Investigative Association, Blastcrawlers, with their low mobility and causing only small explosions, are classified as a \"low-threat,\" \"non-concern\" lower-tier Ethereal.\nHowever, astute businessmen have recognized the opportunities presented by their rounded bodies and short legs.\nA film titled \"Roll Over, Little Blastcrawler\" gained significant popularity, leading to the sale of merchandise like Blastcrawler dolls and pillows at remarkably high prices.\n\n\"I didn't expect their dolls to be more deadly than the real deal... On your wallet at least. Looks like I'll be surviving on instant noodles next month, Billy...\"",
     "KO": "탈피·블라스트크롤러",
     "CHS": "蜕生·雷蛛",
     "JA": "羽化・ブラストスパイダー"
@@ -1769,11 +1769,11 @@
     "tag2": null,
     "rarity": 3,
     "group": 201,
-    "EN": "复写体·僭越者",
-    "desc": "...",
-    "KO": "复写体·僭越者",
-    "CHS": "复写体·僭越者",
-    "JA": "复写体·僭越者"
+    "EN": "Rewritten - Truvia",
+    "desc": "Using stolen, incomplete Helios research, High Ambitions Corp. implanted the secretly mass-produced Truvia clones with severely flawed, watered-down Etheric Others. For years, the clones competed against each other under the survival-of-the-fittest rule. The lone winner, with Youkai's help, achieved the full evolution as an Etheric Other and became the one true Truvia. The losers were written off as pawns, left to gamble their lives stalling Phaethon in the Hive Lord Hollow.\nAll Truvia clones share the same personality and memories, yet for everyone except the winner, those memories bring nothing but humiliation and sadness. In their Etheric Other state, they appear in pairs, with barely a trace of reason or humanity left. Orders make them fight together and coordinate, but instinct makes it hard for them to resist turning on each other.\nEvery one of them wants to be the Icarus who chases the sun, even though they've long known they're nothing but a feather on a wax wing, burned to nothing by the blazing sun.\n\n\"When any researcher senses that an Etheric Other is at risk of going berserk, immediately duck behind another one and get them to attack each other. Doing so maximizes your survival rate.\"",
+    "KO": "레플리카·트루비아",
+    "CHS": "复写体·特里薇亚",
+    "JA": "レプリカ・トリヴィア"
   },
   "30058": {
     "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_Outlander.png",
@@ -1782,7 +1782,7 @@
     "rarity": 3,
     "group": 290,
     "EN": "Prophet",
-    "desc": "...",
+    "desc": "\"Listen to me...\"\n\"The enigmatic Prophet is about to uncover everything there is to know about the Hollows in this doomed city, using that knowledge to manipulate everyone's fate.\"\n\"And you, alongside your brave companions, will embark on a journey to defy him. You will keep searching for a future beyond the reach of calculation, tearing through every dangerous thorn that stands in the way of everyone...\"\n\"The ending has already been written... unless you truly break free of it all and make a different choice.\"\n\"If anything in this world can still surprise me, perhaps we won't have to meet again... Otherwise, I'll see you at the end.\"\nFormidable enemies, cryptic puzzles, dangerous adversaries... Only by overcoming them all will you earn the reward known as \"the truth.\"",
     "KO": "「예언자」",
     "CHS": "「预言家」",
     "JA": "「予言者」"
@@ -1794,7 +1794,7 @@
     "rarity": 3,
     "group": 201,
     "EN": "Doppelganger - Kafka",
-    "desc": "...",
+    "desc": "Even among Ionized enemies renowned for their strange and uncanny qualities, Ionized Doppelgangers are exceptionally unique.\n\nThese entities can coat their bodies with a layer of special active Ether ions, enabling them to accurately replicate their target's form, often to a degree that makes it hard to tell the difference. Both in detail and texture, it is almost impossible to tell apart from the original.\n\nEven more challenging is their ability to mimic the powerful and intimidating combat techniques of their targets.\n\nNo one knows where they obtain the information about the subjects they mimic. Some rumors suggest they can read minds, picking out the most suitable challengers from their opponent's memories, and then attack in that form.\n\n\"Nonsense! If it could really read my deepest fears, it would turn into a fierce middle-aged woman wielding a clothes hanger! That's right, I'm most afraid of my mom!\"",
     "KO": "도플갱어·카프카",
     "CHS": "多佩冈亚·卡芙卡",
     "JA": "ドッペルゲンガー・カフカ"
@@ -1973,11 +1973,11 @@
     "tag2": null,
     "rarity": 4,
     "group": 201,
-    "EN": "僭越者",
+    "EN": "Etheric Other - Truvia",
     "desc": "A hollow shell filled with hatred and paranoia. A sinner whose soul was crushed beneath the weight of a twisted past. A fanatic who lost her god. She burns everything in her path with ambitions born from wrongdoing — yet she herself was reduced to ash long before any of it.\nArmed with an Etheric Other sourced from Helios Academy, Blasphemer seized tremendous power, crafted singularity leakages, and entangled herself in every conspiracy surrounding Roscaelifer. Shackled by obsessions rooted in the past, she claimed the top floor of the Airspace Control Tower as her stage — lying in wait for an \"old friend,\" and for one final reckoning.\n\nChasing the sun, yet long since swallowed by shadow. When the wings are weighed down by too many sins and delusions, the only place they can carry you is not the sky — but the hopeless fires of damnation.\n\n\"The type of enemy I hate the most — heads full of grand grudges and ideals, and in the name of their own self-deceiving obsessions, they commit nothing but unforgivable sins.\"",
-    "KO": "僭越者",
-    "CHS": "僭越者",
-    "JA": "僭越者"
+    "KO": "에테르 이형체·트루비아",
+    "CHS": "以太异体·特里薇亚",
+    "JA": "エーテル特異体・トリヴィア"
   },
   "40013": {
     "icon": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv04/Monster_Transgressor.png",
@@ -1986,7 +1986,7 @@
     "rarity": 4,
     "group": 201,
     "EN": "Newborn Chain",
-    "desc": "...",
+    "desc": "When Their gaze fell upon the world once more, fear, despair, nihility, destruction, and other concepts forgotten for over a century stirred awake again in every human being.\nThe Creator had descended upon this world once more through Hollow fissures. Their gaze lingered on the remains of Incomplete Chain - Truvia, granting her a new life and the power to become an Enchainer. Though she holds no Karma Core, and has long since lost her life, as long as Their gaze endures, those remains can exist as one of Their followers, as a newly born Enchainer.\nAfter over a hundred years, a new Enchainer came, and she is wiping out everything within sight using uncanny powers never heard of before. Though she still has her intellect, she is no longer Truvia... but a puppet on strings controlled by the Lord of the Hollow to sound the funeral bell for New Eridu.\n\n\"Tenet seven: Supreme, almighty Lord of the Beyond, forsake this world. On the day of Their coming, They shall stand above all within it.\"",
     "KO": "재탄생의 매듭",
     "CHS": "新生之结",
     "JA": "再誕の結"
@@ -2046,7 +2046,7 @@
     "rarity": 4,
     "group": 201,
     "EN": "Integrated - Kusarikku",
-    "desc": "...",
+    "desc": "A high-risk simulation unit based on real-combat data. Through deep reconstruction and overfitting of the prototype's combat logic, some individuals have broken past standard performance thresholds, posing an extremely lethal threat in battle.\n\nAn armored titan born from the void, drawn by primal whispers into the abyss, with sheer space-rending brutality, it peers at the Enchainer's power — desperate to forge an unripe vessel into a container for supreme evil.\nKusarikku, a newborn Enchainer larvae, moves under Youkai's guidance in an attempt to seize the Karma Core dwelling within Lindverne Sunbringer.\nIt wields an oversized greatsword and warhammer far beyond all reason — its ferocious onslaught churning Ether Vortexes and leaving brief, unstable spatial fissures in its wake. Yet a hunter's instinct lets it slip through that tangled web of fissures, its hulking frame dissolving into a ghostly phantom that devours lives.\n\n\"Gotta love spatial abilities — great for running when you're losing a fight... not that it ever needs to run.\"",
     "KO": "융합·쿠사리쿠",
     "CHS": "异构·库萨里库",
     "JA": "異性体・クサリク"
@@ -2058,8 +2058,8 @@
     "rarity": 4,
     "group": 201,
     "EN": "Incomplete Chain",
-    "desc": "...",
-    "KO": "이루지 못한 매듭",
+    "desc": "The sun is within arm's reach. Why must the rebels fall? Ambition and obsession will become her new wings. Though they're a gift from hell, her eyes can see nothing but that scorching light, so close she could touch it.\nHaving seized one-third of the Karma Cores from both Dracaene and Eldreda, Truvia forcibly began fusing with them, shifting into a form on the brink of becoming an Enchainer. Her monstrous, towering body gave off deeply ominous Ether fluctuations, eager to claim Lindverne's Karma Core as well and be fully reborn as an Enchainer.\nBut she overlooked one thing: the law of survival of the fittest applies just as much to the two incomplete Karma Cores inside her. She will slip up in the very arena she's best at, and plummet for good from the closest point to the sun.\n\n\"Rest in peace, my dear little sister. We didn't have much time together... but I really did like the way you fought tooth and nail, no matter the cost. Feel honored! From here on out, I'll make sure this world you couldn't conquer gets the full dose of chaos and fear.\"",
+    "KO": "미완의 매듭",
     "CHS": "未成之结",
     "JA": "未成の結"
   },

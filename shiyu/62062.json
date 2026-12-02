@@ -10,7 +10,7 @@
       "LayerBuff": {
         "62001621": {
           "Title": "Rending Gale",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind RES</color> on hit for 15s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind DMG RES</color> on hit for 15s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -245,7 +245,7 @@
       "LayerBuff": {
         "62001621": {
           "Title": "Rending Gale",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind RES</color> on hit for 15s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind DMG RES</color> on hit for 15s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -460,7 +460,7 @@
       "LayerBuff": {
         "62001621": {
           "Title": "Rending Gale",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind RES</color> on hit for 15s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind DMG RES</color> on hit for 15s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -695,7 +695,7 @@
       "LayerBuff": {
         "62001621": {
           "Title": "Rending Gale",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind RES</color> on hit for 15s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind DMG RES</color> on hit for 15s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -790,15 +790,15 @@
       "LayerBuff": {
         "62001621": {
           "Title": "Rending Gale",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind RES</color> on hit for 15s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind DMG RES</color> on hit for 15s; repeated triggers reset the duration."
         },
         "62001622": {
           "Title": "Thunderfire Starburn",
-          "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF increases by 15%, and Sharp DMG increases by 15%.\n· When an Agent's attack hits an enemy, it ignores 10% of the enemy's <color=#FF5521>Fire RES</color> and <color=#2EB6FF>Electric RES</color>."
+          "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF increases by 15%, and Sharp DMG increases by 15%.\n· When an Agent's attack hits an enemy, it ignores 10% of the enemy's <color=#FF5521>Fire DMG RES</color> and <color=#2EB6FF>Electric DMG RES</color>."
         },
         "62001623": {
           "Title": "Spirit Realm Wallbreaker",
-          "Desc": "· Agents' Anomaly Proficiency increases by 30. After Stunning an enemy, their Stun recovery rate decreases by 10% for 15s; repeated triggers reset the duration.\n· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 15%, and attacks ignore 20% of the enemy's <color=#FE437E>Ether RES</color>."
+          "Desc": "· Agents' Anomaly Proficiency increases by 30. After Stunning an enemy, their Stun recovery rate decreases by 10% for 15s; repeated triggers reset the duration.\n· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 15%, and attacks ignore 20% of the enemy's <color=#FE437E>Ether DMG RES</color>."
         }
       },
       "Child": [62062051, 62062052, 62062053],
@@ -821,7 +821,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001621": {
           "Title": "Rending Gale",
-          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind RES</color> on hit for 15s; repeated triggers reset the duration."
+          "Desc": "· <color=#FFFFFF>Attack</color> specialty Agents' <color=#A6C5FD>Wind DMG</color> increases by 30% and CRIT DMG increases by 40%.\n· After an Agent uses <color=#FFFFFF>EX Special Attack</color>, attacks ignore 20% of the enemy's <color=#A6C5FD>Wind DMG RES</color> on hit for 15s; repeated triggers reset the duration."
         }
       },
       "Child": [],
@@ -933,7 +933,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001622": {
           "Title": "Thunderfire Starburn",
-          "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF increases by 15%, and Sharp DMG increases by 15%.\n· When an Agent's attack hits an enemy, it ignores 10% of the enemy's <color=#FF5521>Fire RES</color> and <color=#2EB6FF>Electric RES</color>."
+          "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents' DEF increases by 15%, and Sharp DMG increases by 15%.\n· When an Agent's attack hits an enemy, it ignores 10% of the enemy's <color=#FF5521>Fire DMG RES</color> and <color=#2EB6FF>Electric DMG RES</color>."
         }
       },
       "Child": [],
@@ -941,23 +941,43 @@
         "62062052": {
           "MonsterIcon": "Assets/NapResources/UI/Sprite/A1DynamicLoad/IconBossGeneral/UnPacker/IconMonster_MiasmaTerrorBird.png",
           "MonsterList": {
-            "11623": {
-              "Id": 200241,
-              "Name": "Doppelganger - Pulchra",
-              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_Doppelganger_Pulchra.png",
+            "31152": {
+              "Id": 10033,
+              "Name": "Miasmic Trooper - Shieldguard",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_MiasmaWalkerGuardJaeger.png",
               "Element": {
-                "Ice": -1,
+                "Ice": 0,
                 "Fire": 1,
-                "Electric": 0,
+                "Electric": 1,
                 "Ether": 0,
-                "Physical": 1,
+                "Physical": 0,
                 "Wind": 0
               },
               "Stats": {
-                "Hp": 7348742.1,
-                "Attack": 2836.727272727273,
-                "Defence": 794,
-                "Stun": 14001.300000000001,
+                "Hp": 1431638.505,
+                "Attack": 1760.727272727273,
+                "Defence": 730.48,
+                "Stun": 2326.5,
+                "AttributeInfliction": 0
+              }
+            },
+            "31162": {
+              "Id": 10034,
+              "Name": "Miasmic Trooper - Cannoneer",
+              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv01/Monster_MiasmaWalkerGrenadierJaeger.png",
+              "Element": {
+                "Ice": 0,
+                "Fire": 1,
+                "Electric": 1,
+                "Ether": 0,
+                "Physical": 0,
+                "Wind": 0
+              },
+              "Stats": {
+                "Hp": 1431638.505,
+                "Attack": 1589.5454545454547,
+                "Defence": 635.2,
+                "Stun": 2326.5,
                 "AttributeInfliction": 0
               }
             },
@@ -978,26 +998,6 @@
                 "Attack": 3521.454545454546,
                 "Defence": 952.8000000000001,
                 "Stun": 14327.95,
-                "AttributeInfliction": 0
-              }
-            },
-            "31462": {
-              "Id": 30051,
-              "Name": "Doppelganger - Starlight - Billy",
-              "Image": "UI/Sprite/A1DynamicLoad/BossCard/UnPacker/BossCardLv03/Monster_InnerKnightSlime.png",
-              "Element": {
-                "Ice": 0,
-                "Fire": 1,
-                "Electric": 1,
-                "Ether": 0,
-                "Physical": -1,
-                "Wind": 0
-              },
-              "Stats": {
-                "Hp": 59088468.599999994,
-                "Attack": 3521.454545454546,
-                "Defence": 952.8000000000001,
-                "Stun": 19540.25,
                 "AttributeInfliction": 0
               }
             },
@@ -1045,7 +1045,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001623": {
           "Title": "Spirit Realm Wallbreaker",
-          "Desc": "· Agents' Anomaly Proficiency increases by 30. After Stunning an enemy, their Stun recovery rate decreases by 10% for 15s; repeated triggers reset the duration.\n· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 15%, and attacks ignore 20% of the enemy's <color=#FE437E>Ether RES</color>."
+          "Desc": "· Agents' Anomaly Proficiency increases by 30. After Stunning an enemy, their Stun recovery rate decreases by 10% for 15s; repeated triggers reset the duration.\n· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 15%, and attacks ignore 20% of the enemy's <color=#FE437E>Ether DMG RES</color>."
         }
       },
       "Child": [],

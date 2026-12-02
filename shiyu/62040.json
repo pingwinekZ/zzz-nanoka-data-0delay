@@ -10,7 +10,7 @@
       "LayerBuff": {
         "62001401": {
           "Title": "Fleeting Glory",
-          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical RES</color>."
+          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical DMG RES</color>."
         }
       },
       "Child": [],
@@ -165,7 +165,7 @@
       "LayerBuff": {
         "62001401": {
           "Title": "Fleeting Glory",
-          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical RES</color>."
+          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical DMG RES</color>."
         }
       },
       "Child": [],
@@ -420,7 +420,7 @@
       "LayerBuff": {
         "62001401": {
           "Title": "Fleeting Glory",
-          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical RES</color>."
+          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical DMG RES</color>."
         }
       },
       "Child": [],
@@ -655,7 +655,7 @@
       "LayerBuff": {
         "62001401": {
           "Title": "Fleeting Glory",
-          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical RES</color>."
+          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical DMG RES</color>."
         }
       },
       "Child": [],
@@ -770,7 +770,7 @@
       "LayerBuff": {
         "62001401": {
           "Title": "Fleeting Glory",
-          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical RES</color>."
+          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical DMG RES</color>."
         },
         "62001402": {
           "Title": "Piercing Blade Abyss",
@@ -801,7 +801,7 @@
         "62001002": { "Title": "", "Desc": "" },
         "62001401": {
           "Title": "Fleeting Glory",
-          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical RES</color>."
+          "Desc": "· While in <color=#FFFFFF>Ether Veil</color>, Agent ATK increases by 25% and CRIT DMG increases by 20%.\n· When Agents hit enemies, they ignore 10% of enemy <color=#F0D12B>Physical DMG RES</color>."
         }
       },
       "Child": [],

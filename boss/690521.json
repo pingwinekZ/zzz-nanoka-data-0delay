@@ -158,36 +158,6 @@
     "401313": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401314": { "Hp": 1000, "Atk": 0, "Points": 100000 },
     "401315": { "Hp": 1000, "Atk": 0, "Points": 100000 },
-    "900101": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900102": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900103": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900104": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900105": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900106": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900107": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900108": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900109": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900110": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900111": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900112": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900113": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900114": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900115": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900116": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900117": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900118": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900119": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900120": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900121": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900122": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900123": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900124": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900125": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900126": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900127": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900128": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900129": { "Hp": 3000, "Atk": 0, "Points": 3000 },
-    "900130": { "Hp": 3000, "Atk": 0, "Points": 3000 },
     "900201": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900202": { "Hp": 3300, "Atk": 0, "Points": 3300 },
     "900203": { "Hp": 3400, "Atk": 0, "Points": 3400 }
@@ -210,7 +180,7 @@
             "69015204": { "Title": "", "Desc": "" },
             "69015205": {
               "Title": "",
-              "Desc": "· When an Agent inflicts an <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the target gains 1 stack of the corresponding attribute's <color=#FFFFFF>[Withering Mark]</color> for 10s. <color=#FFFFFF>[Withering Mark]</color> can stack up to 3 times. Repeated triggers of the same attribute's <color=#FFFFFF>[Withering Mark]</color> reset the duration.\n· For each stack of <color=#FFFFFF>[Withering Mark]</color> an enemy has, Attribute Anomaly DMG taken increases by <color=#2BAD00>10%</color>, and DMG taken by <Term:2000001>Corruptive Barrier</Term> increases by <color=#2BAD00>25%</color>.\n· When an enemy's Gash is removed by <color=#FFFFFF>[Maim]</color> resolution, Sharp DMG dealt by the whole squad increases by <color=#2BAD00>40%</color>, and DMG taken by <Term:2000001>Corruptive Barrier</Term> increases by <color=#2BAD00>25%</color>. Stacks up to 2 times and lasts 60s. Repeated triggers reset the duration.\n· When <color=#FFFFFF>[Impaired]</color> or <color=#FFFFFF>[Shutdown]</color> is inflicted on an enemy, the whole squad's Anomaly Proficiency increases by <color=#2BAD00>40</color> and Laceration DMG increases by <color=#2BAD00>15%</color> for 15s. Repeated triggers reset the duration."
+              "Desc": "· When an Agent inflicts an <color=#FFFFFF>Attribute Anomaly</color> on an enemy, the target enemy gains 1 stack of <color=#FFFFFF>Blight Mark</color> of the corresponding attribute for 10s. <color=#FFFFFF>Blight Mark</color> can stack up to 3 times, and repeated triggers of the same attribute's <color=#FFFFFF>Blight Mark</color> reset the duration.\n· For each stack of <color=#FFFFFF>Blight Mark</color> an enemy has, Attribute Anomaly DMG they take <color=#2BAD00> increases by 10%</color>, and DMG taken by <Term:2000001>Corruptive Barrier</Term> <color=#2BAD00> increases by 25%</color>.\n· When an enemy's Gash is removed upon <color=#FFFFFF>Maim</color> finalization, Sharp DMG dealt by the whole squad <color=#2BAD00> increases by 40%</color>, and DMG taken by <Term:2000001>Corruptive Barrier</Term> <color=#2BAD00> increases by 25%</color>, stacking up to 2 times and lasting 60s. Repeated triggers reset the duration.\n· When <color=#FFFFFF>Impaired</color> or <color=#FFFFFF>Shutdown</color> is inflicted on an enemy, the whole squad's Anomaly Proficiency <color=#2BAD00>increases by 40</color> and Laceration DMG <color=#2BAD00> increases by 15%</color> for 15s. Repeated triggers reset the duration."
             }
           },
           "LayerRoom": {
@@ -250,7 +220,7 @@
           "SelectableBuff": {
             "69015201": {
               "Title": "Pierce",
-              "Desc": "· <color=#FFFFFF>[Armorer]</color> specialty Agents gain <color=#2BAD00>20%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>20%</color> Sharp DMG. After an attack hits an enemy, the enemy's Daze Vulnerability multiplier is <color=#2BAD00>increased by 15%</color> for 10s. Repeated triggers reset the duration, and the effect does not stack.\n· When an Agent triggers <color=#FFFFFF>[Maim]</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
+              "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents gain <color=#2BAD00>20%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>20%</color> Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by <color=#2BAD00>15%</color> for 10s. Repeated triggers reset the duration, and this effect cannot stack.\n· When an Agent triggers <color=#FFFFFF>Maim</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
             },
             "69015202": {
               "Title": "Ruinveil",
@@ -269,7 +239,7 @@
       "ZoneType": 1001,
       "Zone": {
         "69052101": {
-          "Name": "新生之结·？？？",
+          "Name": "Newborn Chain - Nameless Kelim",
           "StageNum": 1,
           "MonsterLevel": 70,
           "LayerBuff": {
@@ -279,11 +249,11 @@
             },
             "69015107": {
               "Title": "",
-              "Desc": "· Parrying and breaking a Boss's enhanced part or stunning its clone grants 1 stack of Fracture Core. Each stack increases the Boss's <color=#2BAD00>Stun DMG Multiplier by 10%</color> and grants the whole squad <color=#2BAD00>15% bonus Sharp DMG</color>. 2 stacks max.\nThe Boss takes <color=#2BAD00>40% less Anomaly DMG</color>."
+              "Desc": "· Using Defensive Assist to break the Boss's enhanced part or stunning its split clones grants 1 stack of Fractured Core. Each stack increases the Boss's <color=#2BAD00>Stun DMG Multiplier by 10%</color> and grants the whole squad <color=#2BAD00>15% bonus Sharp DMG</color>. 2 stacks max.\nThe Boss takes <color=#2BAD00>40% less Anomaly DMG</color>."
             },
             "69015108": {
               "Title": "",
-              "Desc": "· Successfully <color=#FFAF2C>stunning a split cline</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Performing <color=#FFAF2C>Shutdown</color> on a Boss's <color=#FFAF2C>Control Skill</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Successfully <color=#FFAF2C>breaking a Creator's Ritual Sword$$</color> grants <color=#FFAF2C>1500 Performance Points</color>, up to a maximum of 5000 Performance Points."
+              "Desc": "· Successfully <color=#FFAF2C>stunning a split cline</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Performing <color=#FFAF2C>Shutdown</color> on a Boss's <color=#FFAF2C>Control Skill</color> grants <color=#FFAF2C>2000 Performance Points</color>.\n· Successfully <color=#FFAF2C>breaking a Creator Ritual Sword</color> grants <color=#FFAF2C>1500 Performance Points</color>, up to a maximum of 5000 Performance Points."
             }
           },
           "LayerRoom": {
@@ -323,7 +293,7 @@
           "SelectableBuff": {
             "69015201": {
               "Title": "Pierce",
-              "Desc": "· <color=#FFFFFF>[Armorer]</color> specialty Agents gain <color=#2BAD00>20%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>20%</color> Sharp DMG. After an attack hits an enemy, the enemy's Daze Vulnerability multiplier is <color=#2BAD00>increased by 15%</color> for 10s. Repeated triggers reset the duration, and the effect does not stack.\n· When an Agent triggers <color=#FFFFFF>[Maim]</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
+              "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents gain <color=#2BAD00>20%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>20%</color> Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by <color=#2BAD00>15%</color> for 10s. Repeated triggers reset the duration, and this effect cannot stack.\n· When an Agent triggers <color=#FFFFFF>Maim</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
             },
             "69015202": {
               "Title": "Ruinveil",
@@ -395,7 +365,7 @@
           "SelectableBuff": {
             "69015201": {
               "Title": "Pierce",
-              "Desc": "· <color=#FFFFFF>[Armorer]</color> specialty Agents gain <color=#2BAD00>20%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>20%</color> Sharp DMG. After an attack hits an enemy, the enemy's Daze Vulnerability multiplier is <color=#2BAD00>increased by 15%</color> for 10s. Repeated triggers reset the duration, and the effect does not stack.\n· When an Agent triggers <color=#FFFFFF>[Maim]</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
+              "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents gain <color=#2BAD00>20%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>20%</color> Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by <color=#2BAD00>15%</color> for 10s. Repeated triggers reset the duration, and this effect cannot stack.\n· When an Agent triggers <color=#FFFFFF>Maim</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
             },
             "69015202": {
               "Title": "Ruinveil",
@@ -462,7 +432,7 @@
           "SelectableBuff": {
             "69015201": {
               "Title": "Pierce",
-              "Desc": "· <color=#FFFFFF>[Armorer]</color> specialty Agents gain <color=#2BAD00>20%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>20%</color> Sharp DMG. After an attack hits an enemy, the enemy's Daze Vulnerability multiplier is <color=#2BAD00>increased by 15%</color> for 10s. Repeated triggers reset the duration, and the effect does not stack.\n· When an Agent triggers <color=#FFFFFF>[Maim]</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
+              "Desc": "· <color=#FFFFFF>Armorer</color> specialty Agents gain <color=#2BAD00>20%</color> <color=#FF5521>Fire DMG</color> and <color=#2BAD00>20%</color> Sharp DMG. After an attack hits an enemy, it increases their Stun DMG Multiplier by <color=#2BAD00>15%</color> for 10s. Repeated triggers reset the duration, and this effect cannot stack.\n· When an Agent triggers <color=#FFFFFF>Maim</color>, they restore <color=#2BAD00>300 Decibels</color>. This effect can trigger once every 10s."
             },
             "69015202": {
               "Title": "Ruinveil",
@@ -477,6 +447,6 @@
       }
     }
   ],
-  "BeginTime": "2026-10-21 04:00:00",
-  "EndTime": "2026-12-18 03:59:59"
+  "BeginTime": "2026-12-18 04:00:00",
+  "EndTime": "2027-01-01 03:59:59"
 }
